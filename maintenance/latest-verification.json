@@ -1,13 +1,25 @@
 {
-  "source_run": "46163616557",
-  "verified_at": "2026-11-28T16:10:43.053148+00:00",
+  "source_run": "46196872297",
+  "verified_at": "2026-11-28T22:48:17.795622+00:00",
   "videos": [],
-  "errors": [],
+  "errors": [
+    {
+      "index": 1,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 3,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    }
+  ],
   "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
-  "skipped": "daily_target_already_accepted",
-  "target_count": 0,
-  "daily_existing_count": 3,
-  "accepted_complete": true
+  "target_count": 3,
+  "published_count": 0,
+  "accepted_complete": false
 }
