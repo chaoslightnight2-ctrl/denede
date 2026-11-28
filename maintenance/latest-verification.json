@@ -1,41 +1,13 @@
 {
-  "source_run": "46101382475",
-  "verified_at": "2026-11-28T03:12:57.723221+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "JtOwSCzuiK4",
-      "youtube_url": "https://youtu.be/JtOwSCzuiK4",
-      "title": "Akıllı çamaşır makinesi ev işlerini yüzde on azaltır",
-      "narration": "Akıllı çamaşır makinesi ne kadar zaman tasarrufu sağlar Domestik teknoloji ev işlerine harcanan süreyi yüzde on azaltır haftada iki saat tasarruf sağlar Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler için tasarlanmıştır Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-11-28T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-11-28T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 20.166667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/JtOwSCzuiK4.jpg"
-    }
-  ],
+  "source_run": "46163616557",
+  "verified_at": "2026-11-28T16:10:43.053148+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 1,
-  "published_count": 0,
+  "skipped": "daily_target_already_accepted",
+  "target_count": 0,
+  "daily_existing_count": 3,
   "accepted_complete": true
 }
