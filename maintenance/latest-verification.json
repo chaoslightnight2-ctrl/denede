@@ -1,23 +1,72 @@
 {
-  "source_run": "46196872297",
-  "verified_at": "2026-11-28T22:48:17.795622+00:00",
-  "videos": [],
-  "errors": [
+  "source_run": "46213284684",
+  "verified_at": "2026-11-29T02:15:58.679511+00:00",
+  "videos": [
     {
       "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "video_id": "7x0gJ7PWaa0",
+      "youtube_url": "https://youtu.be/7x0gJ7PWaa0",
+      "title": "İlk Cep Telefonu Kaç Kilogramdı? İki Kilogram",
+      "narration": "İlk cep telefonu ne kadar ağırdı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogram ağırlığında bir cihazla tanıttı Demonstrasyon New Yorkta radyo frekansı üzerinden ilk kez yapıldı Siz hangi telefonu tercih edersiniz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-11-29T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-29T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 18.2,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/7x0gJ7PWaa0.jpg"
     },
     {
       "index": 2,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    },
-    {
-      "index": 3,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "video_id": "vhwkS_Rmt7A",
+      "youtube_url": "https://youtu.be/vhwkS_Rmt7A",
+      "title": "Domestik teknoloji ev işlerini nasıl kısaltıyor?",
+      "narration": "Ev işleri artık çok daha hızlı Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia ediyor ancak kanıtları tartışmalı Çamaşır makinesi ve bulaşık makinesi gibi cihazlar iş yükünü büyük ölçüde hafifletir Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-11-29T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-11-29T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 19.3,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/vhwkS_Rmt7A.jpg"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "errors": [
+    {
+      "index": 3,
+      "error": "No described asset matches scene 2: attention focus"
+    }
+  ],
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
   "target_count": 3,
   "published_count": 0,
