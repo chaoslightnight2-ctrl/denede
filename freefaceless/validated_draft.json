@@ -1,88 +1,88 @@
 {
-  "focus": "Psikoloji ve insan davranışları",
+  "focus": "Günlük hayatta bilimin açıklamaları",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-11-29T02:15:13.081205+00:00",
+  "saved_at": "2026-11-29T22:43:11.589316+00:00",
   "data": {
-    "source_id": "25140",
+    "source_id": "54176",
+    "title": "İnsülin Nasıl Kan Şekerini Dengeler? İşte Açıklama",
+    "description": "Vücudumuz kan şekerini insülin sayesinde dengeler. Bu hormon, pankreas tarafından üretilir ve kan şekerini belirli bir aralıkta tutar.\n\n#shorts #bilim #sağlık",
+    "topic": "günlükbilim",
+    "tags": [
+      "insülin",
+      "kan şekeri",
+      "homeostaz",
+      "pankreas",
+      "vücut"
+    ],
+    "hashtags": {
+      "primary": "bilim",
+      "secondary": "sağlık"
+    },
     "scenes": [
       {
-        "text": "Gözlerimiz dünyayı nasıl yorumlar gerçek zamanlı günlük yaşamda",
-        "visual_query": "eye closeup"
+        "text": "Kan şekeriniz nasıl kontrol altında tutulur",
+        "visual_query": "blood test"
       },
       {
-        "text": "Algı ışık retinaya çarpar beyin sinyalleri yorumlayarak nesneleri tanır ve geçmiş deneyimlerimizle şekillenir",
-        "visual_query": "brain scan"
+        "text": "İnsülin hormonu pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler",
+        "visual_query": "pancreas diagram"
       },
       {
-        "text": "Dikkat algıyı yönlendirerek hangi detayları fark ettiğimizi belirler ve odaklanma",
-        "visual_query": "attention focus"
+        "text": "Bu denge glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder",
+        "visual_query": "liver cells"
       },
       {
-        "text": "Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-        "visual_query": "eye view"
+        "text": "Kan şekerinizi kontrol edebiliyor musunuz İlginç Gerçekler kanalına abone ol",
+        "visual_query": "glucose meter"
       }
     ],
-    "closing_question": "Siz de fark ettiniz mi?",
-    "closing_visual_query": "eye view",
+    "closing_question": "Kan şekerinizi kontrol edebiliyor musunuz?",
+    "closing_visual_query": "glucose meter",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "algı",
-    "title": "Gözlerimiz Dünyayı Nasıl Yorumlar? Işık Retinaya Çarpar",
-    "description": "Algı, ışığın retinaya çarpmasıyla başlar. Beyin bu sinyalleri işleyerek nesneleri tanır.\n\n#shorts #psikoloji #algı",
-    "hashtags": {
-      "primary": "psikoloji",
-      "secondary": "algı"
-    },
-    "tags": [
-      "algı",
-      "görme",
-      "beyin",
-      "duyular",
-      "psikoloji"
-    ],
-    "spoken_text": "Gözlerimiz dünyayı nasıl yorumlar gerçek zamanlı günlük yaşamda Algı ışık retinaya çarpar beyin sinyalleri yorumlayarak nesneleri tanır ve geçmiş deneyimlerimizle şekillenir Dikkat algıyı yönlendirerek hangi detayları fark ettiğimizi belirler ve odaklanma Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "full_text": "Gözlerimiz dünyayı nasıl yorumlar gerçek zamanlı günlük yaşamda Algı ışık retinaya çarpar beyin sinyalleri yorumlayarak nesneleri tanır ve geçmiş deneyimlerimizle şekillenir Dikkat algıyı yönlendirerek hangi detayları fark ettiğimizi belirler ve odaklanma Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Gözlerimiz dünyayı nasıl yorumlar gerçek zamanlı günlük yaşamda. Algı ışık retinaya çarpar beyin sinyalleri yorumlayarak nesneleri tanır ve geçmiş deneyimlerimizle şekillenir. Dikkat algıyı yönlendirerek hangi detayları fark ettiğimizi belirler ve odaklanma. Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "human_behavior",
+    "spoken_text": "Kan şekeriniz nasıl kontrol altında tutulur İnsülin hormonu pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler Bu denge glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder Kan şekerinizi kontrol edebiliyor musunuz İlginç Gerçekler kanalına abone ol",
+    "full_text": "Kan şekeriniz nasıl kontrol altında tutulur İnsülin hormonu pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler Bu denge glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder Kan şekerinizi kontrol edebiliyor musunuz İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Kan şekeriniz nasıl kontrol altında tutulur. İnsülin hormonu pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler. Bu denge glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder. Kan şekerinizi kontrol edebiliyor musunuz İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
     "hook_style": "direct_change",
     "reference_source": {
-      "id": "25140",
-      "title": "Perception",
-      "url": "https://en.wikipedia.org/wiki/Perception",
-      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
+      "id": "54176",
+      "title": "Human body",
+      "url": "https://en.wikipedia.org/wiki/Human_body",
+      "text": "The human body is composed of many different types of cells that together create tissues and subsequently organs and then organ systems. The external human body consists of a head, hair, neck, torso (which includes the thorax and abdomen), genitals, arms, hands, legs, and feet. The internal human body includes organs, teeth, bones, muscles, tendons, ligaments, blood vessels and blood, lymphatic vessels and lymph. The study of the human body includes anatomy, physiology, histology, and embryology. The body varies anatomically in known ways. Physiology focuses on the systems and organs of the human body and their functions. Many systems and mechanisms interact in order to maintain homeostasis, with safe levels of substances such as sugar, iron, and oxygen in the blood. The human body is studied by health professionals, physiologists, anatomists, and artists to assist them in their work."
     },
     "raw_groq_package": {
-      "source_id": "25140",
+      "source_id": "54176",
+      "title": "İnsülin Nasıl Kan Şekerini Dengeler? İşte Açıklama",
+      "description": "Vücudumuz kan şekerini insülin sayesinde dengeler. Bu hormon, pankreas tarafından üretilir ve kan şekerini belirli bir aralıkta tutar.",
+      "topic": "günlükbilim",
+      "tags": [
+        "insülin",
+        "kan şekeri",
+        "homeostaz",
+        "pankreas",
+        "vücut"
+      ],
+      "hashtags": {
+        "primary": "bilim",
+        "secondary": "sağlık"
+      },
       "scenes": [
         {
-          "text": "Gözlerimiz dünyayı nasıl yorumlar, gerçek zamanlı, günlük yaşamda?",
-          "visual_query": "eye closeup"
+          "text": "Kan şekeriniz nasıl kontrol altında tutulur?",
+          "visual_query": "blood test"
         },
         {
-          "text": "Algı, ışık retinaya çarpar, beyin sinyalleri yorumlayarak nesneleri tanır ve geçmiş deneyimlerimizle şekillenir.",
-          "visual_query": "brain scan"
+          "text": "İnsülin hormonu, pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler.",
+          "visual_query": "pancreas diagram"
         },
         {
-          "text": "Dikkat, algıyı yönlendirerek hangi detayları fark ettiğimizi belirler, ve odaklanma.",
-          "visual_query": "attention focus"
+          "text": "Bu denge, glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder.",
+          "visual_query": "liver cells"
         }
       ],
-      "closing_question": "Siz de fark ettiniz mi?",
-      "closing_visual_query": "eye view",
-      "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "algı",
-      "title": "Gözlerimiz Dünyayı Nasıl Yorumlar? Işık Retinaya Çarpar",
-      "description": "Algı, ışığın retinaya çarpmasıyla başlar. Beyin bu sinyalleri işleyerek nesneleri tanır.",
-      "hashtags": {
-        "primary": "psikoloji",
-        "secondary": "algı"
-      },
-      "tags": [
-        "algı",
-        "görme",
-        "beyin",
-        "duyular",
-        "psikoloji"
-      ]
+      "closing_question": "Kan şekerinizi kontrol edebiliyor musunuz?",
+      "closing_visual_query": "glucose meter",
+      "cta": "İlginç Gerçekler kanalına abone ol"
     },
     "generation_mode": "prompt_first_v1"
   }
