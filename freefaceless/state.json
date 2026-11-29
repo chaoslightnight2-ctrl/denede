@@ -50,7 +50,8 @@
     "Duyular",
     "batarya",
     "yarıiletkenler",
-    "davranış"
+    "davranış",
+    "günlükbilim"
   ],
   "published": [
     {
@@ -1325,6 +1326,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "46213284684",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261129_224312",
+      "topic": "günlükbilim",
+      "audience_bucket": "daily_life",
+      "hook_style": "direct_change",
+      "title": "İnsülin Nasıl Kan Şekerini Dengeler? İşte Açıklama",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261129_224312_g-nl-kbilim/final.mp4",
+      "video_id": "c7JcXjiDD9w",
+      "publish_at": "2026-11-30T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "46319067928"
     }
   ]
 }
