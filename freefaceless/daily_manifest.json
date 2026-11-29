@@ -1,9 +1,19 @@
 [
   {
-    "run_id": "46282797425",
-    "slot": "2300",
-    "niche": "Psikoloji ve insan davranışları",
-    "ok": false,
-    "error": "No described asset matches scene 2: attention focus"
+    "run_id": "46319067928",
+    "slot": "1900",
+    "niche": "Günlük hayatta bilimin açıklamaları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-11-30T19:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-11-30T16:00:00Z",
+    "video_id": "c7JcXjiDD9w",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261129_224312_g-nl-kbilim/final.mp4",
+    "topic": "günlükbilim",
+    "title": "İnsülin Nasıl Kan Şekerini Dengeler? İşte Açıklama",
+    "narration": "Kan şekeriniz nasıl kontrol altında tutulur İnsülin hormonu pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler Bu denge glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder Kan şekerinizi kontrol edebiliyor musunuz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-11-30T16:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
