@@ -1323,7 +1323,8 @@
       "video_id": "vhwkS_Rmt7A",
       "publish_at": "2026-11-29T18:00:00Z",
       "upload_status": "api_insert_confirmed",
-      "run_id": "46213284684"
+      "run_id": "46213284684",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }

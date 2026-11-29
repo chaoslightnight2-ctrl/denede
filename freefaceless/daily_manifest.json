@@ -15,5 +15,22 @@
     "publish_at": "2026-11-29T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "46213284684",
+    "slot": "2100",
+    "niche": "Günlük hayat ve eşyalar",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-11-29T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-11-29T18:00:00Z",
+    "video_id": "vhwkS_Rmt7A",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261129_020712_ev-teknolojisi/final.mp4",
+    "topic": "ev teknolojisi",
+    "title": "Domestik teknoloji ev işlerini nasıl kısaltıyor?",
+    "narration": "Ev işleri artık çok daha hızlı Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia ediyor ancak kanıtları tartışmalı Çamaşır makinesi ve bulaşık makinesi gibi cihazlar iş yükünü büyük ölçüde hafifletir Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-11-29T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
