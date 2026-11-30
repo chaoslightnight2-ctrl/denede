@@ -1,19 +1,44 @@
 {
-  "source_run": "46341364607",
-  "verified_at": "2026-11-30T02:47:47.161727+00:00",
-  "videos": [],
+  "source_run": "46503635949",
+  "verified_at": "2026-11-30T20:21:31.779230+00:00",
+  "videos": [
+    {
+      "index": 2,
+      "video_id": "cwxxoqq6ACM",
+      "youtube_url": "https://youtu.be/cwxxoqq6ACM",
+      "title": "Algı Neden Sadece Duyusal Verilerle Oluşmaz?",
+      "narration": "Gözlerimiz dünyayı nasıl yorumlar merak ediyor musun Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil zihinsel süreçler de etkili Beklenti ve dikkat algıyı şekillendiren önemli faktörlerdir beyin bunu aktif olarak yönetir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-01T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-01T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 20.066667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/cwxxoqq6ACM.jpg"
+    }
+  ],
   "errors": [
     {
       "index": 1,
       "error": "visual_query 2-6 İngilizce kelime olmalı"
-    },
-    {
-      "index": 2,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "target_count": 2,
   "published_count": 0,
