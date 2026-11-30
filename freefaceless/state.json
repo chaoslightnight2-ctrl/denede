@@ -51,7 +51,8 @@
     "batarya",
     "yarıiletkenler",
     "davranış",
-    "günlükbilim"
+    "günlükbilim",
+    "algı"
   ],
   "published": [
     {
@@ -1339,6 +1340,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "46319067928",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261130_201913",
+      "topic": "algı",
+      "audience_bucket": "human_behavior",
+      "hook_style": "concrete_question",
+      "title": "Algı Neden Sadece Duyusal Verilerle Oluşmaz?",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261130_201913_alg/final.mp4",
+      "video_id": "cwxxoqq6ACM",
+      "publish_at": "2026-12-01T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "46503635949"
     }
   ]
 }
