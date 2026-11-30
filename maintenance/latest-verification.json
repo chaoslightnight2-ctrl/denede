@@ -1,44 +1,19 @@
 {
-  "source_run": "46319067928",
-  "verified_at": "2026-11-29T22:55:46.293926+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "c7JcXjiDD9w",
-      "youtube_url": "https://youtu.be/c7JcXjiDD9w",
-      "title": "İnsülin Nasıl Kan Şekerini Dengeler? İşte Açıklama",
-      "narration": "Kan şekeriniz nasıl kontrol altında tutulur İnsülin hormonu pankreasın beta hücreleri tarafından üretilir ve kan şekerini her zaman dengeler Bu denge glikozun karaciğerde depolanmasını ve serbest bırakılmasını kontrol eder Kan şekerinizi kontrol edebiliyor musunuz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-11-30T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-11-30T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 21.433333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/c7JcXjiDD9w.jpg"
-    }
-  ],
+  "source_run": "46341364607",
+  "verified_at": "2026-11-30T02:47:47.161727+00:00",
+  "videos": [],
   "errors": [
     {
+      "index": 1,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
       "index": 2,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
   "target_count": 2,
   "published_count": 0,
