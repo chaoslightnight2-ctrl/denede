@@ -1,26 +1,9 @@
 [
   {
-    "run_id": "46503635949",
+    "run_id": "46619733465",
     "slot": "1900",
-    "niche": "Günlük hayat ve eşyalar",
+    "niche": "Günlük hayatta bilimin açıklamaları",
     "ok": false,
     "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "46503635949",
-    "slot": "2100",
-    "niche": "Psikoloji ve insan davranışları",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-01T21:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-01T18:00:00Z",
-    "video_id": "cwxxoqq6ACM",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261130_201913_alg/final.mp4",
-    "topic": "algı",
-    "title": "Algı Neden Sadece Duyusal Verilerle Oluşmaz?",
-    "narration": "Gözlerimiz dünyayı nasıl yorumlar merak ediyor musun Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil zihinsel süreçler de etkili Beklenti ve dikkat algıyı şekillendiren önemli faktörlerdir beyin bunu aktif olarak yönetir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-01T18:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
   }
 ]
