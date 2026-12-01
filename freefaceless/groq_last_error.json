@@ -1,9 +1,9 @@
 {
-  "run_id": "46341364607",
+  "run_id": "46619733465",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
-  "observed_at": 1796006590.0619953,
-  "failed_generation_excerpt": "{\"source_id\":\"68753\",\"scenes\":[{\"text\":\"Dikkatiniz neden bir \u015feye tamamen odaklan\u0131r, ger\u00e7ekten merak?\",\"visual_query\":\"person thinking\"},{\"text\":\"Dikkat, s\u0131n\u0131rl\u0131 bili\u015fsel kaynaklar\u0131 bilgi, d\u00fc\u015f\u00fcnce ya da g\u00f6rev alt k\u00fcmesine tahsis eder.\",\"visual_query\":\"brain diagram\"},{\"text\":\"Dikkat, se\u00e7ici, s\u00fcrd\u00fcr\u00fclebilir, b\u00f6l\u00fcnm\u00fc\u015f ve y\u00f6nlendirici gibi s\u00fcre\u00e7leri beyinde kapsar.\",\"visual_query\":\"neuron network\"}]}",
+  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1796118669.9834871,
+  "failed_generation_excerpt": "",
   "retry_after": null
 }
