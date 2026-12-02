@@ -1,87 +1,87 @@
 {
-  "focus": "Psikoloji ve insan davranışları",
+  "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-11-30T20:19:12.205585+00:00",
+  "saved_at": "2026-12-02T04:35:11.893244+00:00",
   "data": {
-    "source_id": "25140",
+    "source_id": "33978",
     "scenes": [
       {
-        "text": "Gözlerimiz dünyayı nasıl yorumlar merak ediyor musun",
-        "visual_query": "eye closeup"
+        "text": "Sabah kahveni yağmurda içmek nasıl hissettirir",
+        "visual_query": "morning coffee rain"
       },
       {
-        "text": "Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil zihinsel süreçler de etkili",
-        "visual_query": "brain diagram"
+        "text": "Yağmurun serinliği ve nemi kahvenin sıcaklığını vurgular duyusal bir kontrast yaratır tamamen",
+        "visual_query": "steam coffee contrast"
       },
       {
-        "text": "Beklenti ve dikkat algıyı şekillendiren önemli faktörlerdir beyin bunu aktif olarak yönetir",
-        "visual_query": "neuron network"
+        "text": "Havanın basınç farkı yağmur damlalarını yere hızla çeker",
+        "visual_query": "cloud pressure droplets"
       },
       {
-        "text": "Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-        "visual_query": "question mark"
+        "text": "Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+        "visual_query": "rain coffee"
       }
     ],
-    "closing_question": "Siz de fark ettiniz mi?",
-    "closing_visual_query": "question mark",
+    "closing_question": "Siz de denediniz mi?",
+    "closing_visual_query": "rain coffee",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "algı",
-    "title": "Algı Neden Sadece Duyusal Verilerle Oluşmaz?",
-    "description": "Algı, sadece dışarıdan gelen ışık ve ses gibi duyusal sinyallerle sınırlı değildir. Öğrenme, bellek, beklenti ve dikkat gibi zihinsel süreçler algıyı şekillendirir.\n\n#shorts #algı #psikoloji",
+    "topic": "günlük yaşam",
+    "title": "Yağmurda Kahve İçmek Neden Daha Keyifli? İşte Sebebi",
+    "description": "Yağmurun serinliği kahvenin sıcaklığıyla kontrast oluşturur. Bu duyusal fark, içimi daha keyifli kılar.\n\n#shorts #hava #kahve",
     "hashtags": {
-      "primary": "algı",
-      "secondary": "psikoloji"
+      "primary": "hava",
+      "secondary": "kahve"
     },
     "tags": [
-      "algı",
+      "yağmur",
+      "kahve",
+      "hava",
       "duyusal",
-      "bellek",
-      "beklenti",
-      "dikkat"
+      "kontrast"
     ],
-    "spoken_text": "Gözlerimiz dünyayı nasıl yorumlar merak ediyor musun Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil zihinsel süreçler de etkili Beklenti ve dikkat algıyı şekillendiren önemli faktörlerdir beyin bunu aktif olarak yönetir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "full_text": "Gözlerimiz dünyayı nasıl yorumlar merak ediyor musun Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil zihinsel süreçler de etkili Beklenti ve dikkat algıyı şekillendiren önemli faktörlerdir beyin bunu aktif olarak yönetir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Gözlerimiz dünyayı nasıl yorumlar merak ediyor musun. Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil zihinsel süreçler de etkili. Beklenti ve dikkat algıyı şekillendiren önemli faktörlerdir beyin bunu aktif olarak yönetir. Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "human_behavior",
-    "hook_style": "concrete_question",
+    "spoken_text": "Sabah kahveni yağmurda içmek nasıl hissettirir Yağmurun serinliği ve nemi kahvenin sıcaklığını vurgular duyusal bir kontrast yaratır tamamen Havanın basınç farkı yağmur damlalarını yere hızla çeker Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Sabah kahveni yağmurda içmek nasıl hissettirir Yağmurun serinliği ve nemi kahvenin sıcaklığını vurgular duyusal bir kontrast yaratır tamamen Havanın basınç farkı yağmur damlalarını yere hızla çeker Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Sabah kahveni yağmurda içmek nasıl hissettirir. Yağmurun serinliği ve nemi kahvenin sıcaklığını vurgular duyusal bir kontrast yaratır tamamen. Havanın basınç farkı yağmur damlalarını yere hızla çeker. Siz de denediniz mi İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
+    "hook_style": "direct_change",
     "reference_source": {
-      "id": "25140",
-      "title": "Perception",
-      "url": "https://en.wikipedia.org/wiki/Perception",
-      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
+      "id": "33978",
+      "title": "Weather",
+      "url": "https://en.wikipedia.org/wiki/Weather",
+      "text": "Weather is the state of the Earth's atmosphere at a specific place and time, typically described in terms of temperature, humidity, cloud cover, and stability. On Earth, most weather phenomena occur in the lowest layer of the planet's atmosphere, the troposphere, just below the stratosphere. Weather refers to day-to-day temperature, precipitation, and other atmospheric conditions, whereas climate is the term for the averaging of atmospheric conditions over longer periods of time. When used without qualification, \"weather\" is generally understood to mean the weather of Earth. Weather is driven by air pressure, temperature, and moisture differences between one place and another. These differences can occur due to the Sun's angle at any particular spot, which varies with latitude. The strong temperature contrast between polar and tropical air gives rise to the largest scale atmospheric circulations: the Hadley cell, the Ferrel cell, the polar cell, and the jet stream. Weather systems in the middle latitudes, such as extratropical cyclones, are caused by instabilities of the jet streamflow. Because Earth's axis is tilted relative to its orbital plane (called the ecliptic), sunlight is incident at different angles at different times of the year. On Earth's surface, temperatures usually range ±40 °C (−40 °F to 104 °F) annually. Over thousands of years, changes in Earth's orbit can affect the amount and distribution of solar energy received by Earth, thus influencing long-term climate and global climate change. Surface temperature differences in turn cause pressure differences."
     },
     "raw_groq_package": {
-      "source_id": "25140",
+      "source_id": "33978",
       "scenes": [
         {
-          "text": "Gözlerimiz dünyayı nasıl yorumlar, merak ediyor musun?",
-          "visual_query": "eye closeup"
+          "text": "Sabah kahveni yağmurda içmek nasıl hissettirir?",
+          "visual_query": "morning coffee rain"
         },
         {
-          "text": "Algı sadece ışık ve ses gibi duyusal sinyallerle sınırlı değil; zihinsel süreçler de etkili.",
-          "visual_query": "brain diagram"
+          "text": "Yağmurun serinliği ve nemi, kahvenin sıcaklığını vurgular, duyusal bir kontrast yaratır tamamen.",
+          "visual_query": "steam coffee contrast"
         },
         {
-          "text": "Beklenti ve dikkat, algıyı şekillendiren önemli faktörlerdir, beyin bunu aktif olarak yönetir.",
-          "visual_query": "neuron network"
+          "text": "Havanın basınç farkı, yağmur damlalarını yere hızla çeker.",
+          "visual_query": "cloud pressure droplets"
         }
       ],
-      "closing_question": "Siz de fark ettiniz mi?",
-      "closing_visual_query": "question mark",
+      "closing_question": "Siz de denediniz mi?",
+      "closing_visual_query": "rain coffee",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "algı",
-      "title": "Algı Neden Sadece Duyusal Verilerle Oluşmaz?",
-      "description": "Algı, sadece dışarıdan gelen ışık ve ses gibi duyusal sinyallerle sınırlı değildir. Öğrenme, bellek, beklenti ve dikkat gibi zihinsel süreçler algıyı şekillendirir.",
+      "topic": "günlük yaşam",
+      "title": "Yağmurda Kahve İçmek Neden Daha Keyifli? İşte Sebebi",
+      "description": "Yağmurun serinliği kahvenin sıcaklığıyla kontrast oluşturur. Bu duyusal fark, içimi daha keyifli kılar.",
       "hashtags": {
-        "primary": "algı",
-        "secondary": "psikoloji"
+        "primary": "hava",
+        "secondary": "kahve"
       },
       "tags": [
-        "algı",
+        "yağmur",
+        "kahve",
+        "hava",
         "duyusal",
-        "bellek",
-        "beklenti",
-        "dikkat"
+        "kontrast"
       ]
     },
     "generation_mode": "prompt_first_v1"
