@@ -1366,6 +1366,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "46809813160",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261202_043914",
+      "topic": "psikoloji",
+      "audience_bucket": "human_behavior",
+      "hook_style": "concrete_question",
+      "title": "Dikkatimizi bölerek aynı anda iki işi nasıl yaparız?",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261202_043914_psikoloji/final.mp4",
+      "video_id": "GessodasZ8c",
+      "publish_at": "2026-12-02T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "46809813160"
     }
   ]
 }
