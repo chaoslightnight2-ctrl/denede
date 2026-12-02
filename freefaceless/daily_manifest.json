@@ -15,5 +15,22 @@
     "publish_at": "2026-12-02T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "46809813160",
+    "slot": "2100",
+    "niche": "Psikoloji ve insan davranışları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-02T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-02T18:00:00Z",
+    "video_id": "GessodasZ8c",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261202_043914_psikoloji/final.mp4",
+    "topic": "psikoloji",
+    "title": "Dikkatimizi bölerek aynı anda iki işi nasıl yaparız?",
+    "narration": "Neden bazen aynı anda iki işi yapabiliyoruz Çünkü dikkat kaynaklarımızı bölerek sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz Bu bölünmüş dikkat aynı anda hem görsel hem işitsel bilgiyi işleyebilir Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-02T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]

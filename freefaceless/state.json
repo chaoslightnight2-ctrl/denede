@@ -1377,7 +1377,8 @@
       "video_id": "GessodasZ8c",
       "publish_at": "2026-12-02T18:00:00Z",
       "upload_status": "api_insert_confirmed",
-      "run_id": "46809813160"
+      "run_id": "46809813160",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
