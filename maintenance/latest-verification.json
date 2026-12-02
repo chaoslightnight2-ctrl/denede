@@ -1,21 +1,74 @@
 {
-  "source_run": "46619733465",
-  "verified_at": "2026-12-01T09:59:57.785646+00:00",
-  "videos": [],
-  "errors": [
+  "source_run": "46809813160",
+  "verified_at": "2026-12-02T04:43:52.622468+00:00",
+  "videos": [
     {
       "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "video_id": "jNW-DaleS-E",
+      "youtube_url": "https://youtu.be/jNW-DaleS-E",
+      "title": "Yağmurda Kahve İçmek Neden Daha Keyifli? İşte Sebebi",
+      "narration": "Sabah kahveni yağmurda içmek nasıl hissettirir Yağmurun serinliği ve nemi kahvenin sıcaklığını vurgular duyusal bir kontrast yaratır tamamen Havanın basınç farkı yağmur damlalarını yere hızla çeker Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-02T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-02T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 17.133333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/jNW-DaleS-E.jpg"
     },
     {
       "index": 2,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "video_id": "GessodasZ8c",
+      "youtube_url": "https://youtu.be/GessodasZ8c",
+      "title": "Dikkatimizi bölerek aynı anda iki işi nasıl yaparız?",
+      "narration": "Neden bazen aynı anda iki işi yapabiliyoruz Çünkü dikkat kaynaklarımızı bölerek sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz Bu bölünmüş dikkat aynı anda hem görsel hem işitsel bilgiyi işleyebilir Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-02T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-02T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 18.8,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/GessodasZ8c.jpg"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "errors": [
+    {
+      "index": 3,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    }
+  ],
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "target_count": 2,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
