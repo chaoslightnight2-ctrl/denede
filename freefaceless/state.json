@@ -1392,6 +1392,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "47200895553",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261203_210315",
+      "topic": "uyku",
+      "audience_bucket": "daily_life",
+      "hook_style": "concrete_question",
+      "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261203_210315_uyku/final.mp4",
+      "video_id": "EAfgI5pV7vk",
+      "publish_at": "2026-12-04T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "47200895553"
     }
   ]
 }
