@@ -1,87 +1,87 @@
 {
-  "focus": "Psikoloji ve insan davranışları",
+  "focus": "Teknoloji ve icatlar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-02T04:39:12.372063+00:00",
+  "saved_at": "2026-12-03T20:59:13.106369+00:00",
   "data": {
-    "source_id": "68753",
+    "source_id": "19174720",
     "scenes": [
       {
-        "text": "Neden bazen aynı anda iki işi yapabiliyoruz",
-        "visual_query": "office desk"
+        "text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek",
+        "visual_query": "battery label"
       },
       {
-        "text": "Çünkü dikkat kaynaklarımızı bölerek sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz",
-        "visual_query": "computer screen"
+        "text": "Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte",
+        "visual_query": "battery diagram"
       },
       {
-        "text": "Bu bölünmüş dikkat aynı anda hem görsel hem işitsel bilgiyi işleyebilir",
-        "visual_query": "brain diagram"
+        "text": "İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır",
+        "visual_query": "old battery"
       },
       {
-        "text": "Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
-        "visual_query": "home office"
+        "text": "Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
+        "visual_query": "battery terminals"
       }
     ],
-    "closing_question": "Siz de denediniz mi?",
-    "closing_visual_query": "home office",
+    "closing_question": "Sizce bataryalar nasıl evrimleşti?",
+    "closing_visual_query": "battery terminals",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "psikoloji",
-    "title": "Dikkatimizi bölerek aynı anda iki işi nasıl yaparız?",
-    "description": "Dikkat kaynaklarımızı bölerek birden fazla göreve odaklanabiliriz. Bu sayede aynı anda iki işi yürütmek mümkün olur.\n\n#shorts #dikkat #bilişsel",
+    "topic": "teknoloji",
+    "title": "Bataryada Pozitif Terminal Katot Olur: Neden?",
+    "description": "Bataryada pozitif terminal katot olarak adlandırılır. Bu, dış devrede elektronların anottan katoda akmasıyla ilgilidir.\n\n#shorts #batarya #teknoloji",
     "hashtags": {
-      "primary": "dikkat",
-      "secondary": "bilişsel"
+      "primary": "batarya",
+      "secondary": "teknoloji"
     },
     "tags": [
-      "dikkat",
-      "bölünmüş dikkat",
-      "bilişsel kaynak",
-      "çoklu görev",
-      "psikoloji"
+      "batarya",
+      "elektrik",
+      "enerji",
+      "kimya",
+      "cihaz"
     ],
-    "spoken_text": "Neden bazen aynı anda iki işi yapabiliyoruz Çünkü dikkat kaynaklarımızı bölerek sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz Bu bölünmüş dikkat aynı anda hem görsel hem işitsel bilgiyi işleyebilir Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
-    "full_text": "Neden bazen aynı anda iki işi yapabiliyoruz Çünkü dikkat kaynaklarımızı bölerek sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz Bu bölünmüş dikkat aynı anda hem görsel hem işitsel bilgiyi işleyebilir Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Neden bazen aynı anda iki işi yapabiliyoruz. Çünkü dikkat kaynaklarımızı bölerek sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz. Bu bölünmüş dikkat aynı anda hem görsel hem işitsel bilgiyi işleyebilir. Siz de denediniz mi İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "human_behavior",
+    "spoken_text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
+    "full_text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek. Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte. İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır. Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "technology_science",
     "hook_style": "concrete_question",
     "reference_source": {
-      "id": "68753",
-      "title": "Attention",
-      "url": "https://en.wikipedia.org/wiki/Attention",
-      "text": "Attention is the concentration of awareness directed at some task or phenomenon while mostly excluding others. Across disciplines, the nature of this directedness is conceptualized in different ways. In cognitive psychology, attention is often described as the allocation of limited cognitive processing resources to a subset of information, thoughts, or tasks. In neuropsychology, attention is understood as a set of mechanisms by which sensory cues and internal goals modulate neuronal tuning and orient behavioral and cognitive processes. Attention is not a unitary phenomenon but an umbrella term for multiple related processes, including selective attention (prioritizing some stimuli over others), sustained attention (maintaining focus), divided attention (sharing resources across tasks), and orienting (shifting focus in space or time). These processes are supported by distributed neural networks in frontal, parietal, and subcortical regions and are closely linked to working memory, executive functions, and consciousness. Patterns of attention also vary across cultures, especially in how individuals attend to context versus focal objects and how children are guided to manage attention in everyday activities."
+      "id": "19174720",
+      "title": "Electric battery",
+      "url": "https://en.wikipedia.org/wiki/Electric_battery",
+      "text": "An electric battery is a source of electric power consisting of one or more electrochemical cells with external connections for powering electrical devices. When a battery is supplying power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons. When a battery is connected to an external electric load, those negatively charged electrons flow through the circuit and reach the positive terminal, thus causing a redox reaction by attracting positively charged ions, or cations. Thus, higher energy reactants are converted to lower energy products, and the free-energy difference is delivered to the external circuit as electrical energy. Historically the term \"battery\" specifically referred to a device composed of multiple cells; however, the usage has evolved to include devices composed of a single cell. Primary (single-use or \"disposable\") batteries are used once and discarded, as the electrode materials are irreversibly changed during discharge; a common example is the alkaline battery used for flashlights and a multitude of portable electronic devices. Secondary (rechargeable) batteries can be discharged and recharged multiple times using an applied electric current; the original composition of the electrodes can be restored by reverse current. Examples include the lead–acid automotive battery used in internal combustion engine vehicles, and lithium-ion batteries used for portable electronics and electric cars."
     },
     "raw_groq_package": {
-      "source_id": "68753",
+      "source_id": "19174720",
       "scenes": [
         {
-          "text": "Neden bazen aynı anda iki işi yapabiliyoruz?",
-          "visual_query": "office desk"
+          "text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek?",
+          "visual_query": "battery label"
         },
         {
-          "text": "Çünkü dikkat kaynaklarımızı bölerek, sınırlı bilişsel işlem gücünü birden fazla göreve dağıtabiliriz.",
-          "visual_query": "computer screen"
+          "text": "Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur, gerçekte.",
+          "visual_query": "battery diagram"
         },
         {
-          "text": "Bu bölünmüş dikkat, aynı anda hem görsel hem işitsel bilgiyi işleyebilir.",
-          "visual_query": "brain diagram"
+          "text": "İlk bataryalar birden çok hücreden oluşurdu, tek hücreli de aynı adla anılır.",
+          "visual_query": "old battery"
         }
       ],
-      "closing_question": "Siz de denediniz mi?",
-      "closing_visual_query": "home office",
+      "closing_question": "Sizce bataryalar nasıl evrimleşti?",
+      "closing_visual_query": "battery terminals",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "psikoloji",
-      "title": "Dikkatimizi bölerek aynı anda iki işi nasıl yaparız?",
-      "description": "Dikkat kaynaklarımızı bölerek birden fazla göreve odaklanabiliriz. Bu sayede aynı anda iki işi yürütmek mümkün olur.",
+      "topic": "teknoloji",
+      "title": "Bataryada Pozitif Terminal Katot Olur: Neden?",
+      "description": "Bataryada pozitif terminal katot olarak adlandırılır. Bu, dış devrede elektronların anottan katoda akmasıyla ilgilidir.",
       "hashtags": {
-        "primary": "dikkat",
-        "secondary": "bilişsel"
+        "primary": "batarya",
+        "secondary": "teknoloji"
       },
       "tags": [
-        "dikkat",
-        "bölünmüş dikkat",
-        "bilişsel kaynak",
-        "çoklu görev",
-        "psikoloji"
+        "batarya",
+        "elektrik",
+        "enerji",
+        "kimya",
+        "cihaz"
       ]
     },
     "generation_mode": "prompt_first_v1"
