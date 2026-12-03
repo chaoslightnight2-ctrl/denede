@@ -1,9 +1,19 @@
 [
   {
-    "run_id": "47071635062",
+    "run_id": "47200895553",
     "slot": "1900",
     "niche": "Teknoloji ve icatlar",
-    "ok": false,
-    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-04T19:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-04T16:00:00Z",
+    "video_id": "64dd0ww8Oi8",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261203_205914_teknoloji/final.mp4",
+    "topic": "teknoloji",
+    "title": "Bataryada Pozitif Terminal Katot Olur: Neden?",
+    "narration": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-04T16:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
