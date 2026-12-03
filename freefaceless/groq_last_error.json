@@ -1,9 +1,9 @@
 {
-  "run_id": "47071635062",
+  "run_id": "47200895553",
   "http_status": 400,
   "code": "json_validate_failed",
   "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1796289070.0276055,
+  "observed_at": 1796332030.009498,
   "failed_generation_excerpt": "",
   "retry_after": null
 }
