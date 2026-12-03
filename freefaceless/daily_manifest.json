@@ -15,5 +15,22 @@
     "publish_at": "2026-12-04T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "47200895553",
+    "slot": "2100",
+    "niche": "Günlük hayat ve eşyalar",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-04T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-04T18:00:00Z",
+    "video_id": "EAfgI5pV7vk",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261203_210315_uyku/final.mp4",
+    "topic": "uyku",
+    "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
+    "narration": "Uykunun gizli temizlik gücünü biliyor musun Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-04T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]

@@ -1403,7 +1403,8 @@
       "video_id": "EAfgI5pV7vk",
       "publish_at": "2026-12-04T18:00:00Z",
       "upload_status": "api_insert_confirmed",
-      "run_id": "47200895553"
+      "run_id": "47200895553",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
