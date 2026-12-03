@@ -1,17 +1,74 @@
 {
-  "source_run": "47071635062",
-  "verified_at": "2026-12-03T09:11:59.354563+00:00",
-  "videos": [],
-  "errors": [
+  "source_run": "47200895553",
+  "verified_at": "2026-12-03T21:15:50.569515+00:00",
+  "videos": [
     {
       "index": 1,
+      "video_id": "64dd0ww8Oi8",
+      "youtube_url": "https://youtu.be/64dd0ww8Oi8",
+      "title": "Bataryada Pozitif Terminal Katot Olur: Neden?",
+      "narration": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-04T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-04T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 20.6,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/64dd0ww8Oi8.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "EAfgI5pV7vk",
+      "youtube_url": "https://youtu.be/EAfgI5pV7vk",
+      "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
+      "narration": "Uykunun gizli temizlik gücünü biliyor musun Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-04T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-04T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 21.933333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/EAfgI5pV7vk.jpg"
+    }
+  ],
+  "errors": [
+    {
+      "index": 3,
       "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
