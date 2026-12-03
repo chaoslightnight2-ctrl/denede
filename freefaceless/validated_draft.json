@@ -1,87 +1,87 @@
 {
-  "focus": "Teknoloji ve icatlar",
+  "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-03T20:59:13.106369+00:00",
+  "saved_at": "2026-12-03T21:03:13.959024+00:00",
   "data": {
-    "source_id": "19174720",
+    "source_id": "27834",
     "scenes": [
       {
-        "text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek",
-        "visual_query": "battery label"
+        "text": "Uykunun gizli temizlik gücünü biliyor musun",
+        "visual_query": "bedroom night"
       },
       {
-        "text": "Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte",
-        "visual_query": "battery diagram"
+        "text": "Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır",
+        "visual_query": "brain illustration"
       },
       {
-        "text": "İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır",
-        "visual_query": "old battery"
+        "text": "Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler",
+        "visual_query": "amyloid scan"
       },
       {
-        "text": "Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
-        "visual_query": "battery terminals"
+        "text": "Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
+        "visual_query": "sleep mask"
       }
     ],
-    "closing_question": "Sizce bataryalar nasıl evrimleşti?",
-    "closing_visual_query": "battery terminals",
+    "closing_question": "Siz de daha iyi uyuyacak mısınız?",
+    "closing_visual_query": "sleep mask",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "teknoloji",
-    "title": "Bataryada Pozitif Terminal Katot Olur: Neden?",
-    "description": "Bataryada pozitif terminal katot olarak adlandırılır. Bu, dış devrede elektronların anottan katoda akmasıyla ilgilidir.\n\n#shorts #batarya #teknoloji",
+    "topic": "uyku",
+    "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
+    "description": "Uykuda beyin, atık maddeleri temizleyerek kendini yeniler. Bu süreç, Alzheimer riskini azaltabilir.\n\n#shorts #uyku #beyin",
     "hashtags": {
-      "primary": "batarya",
-      "secondary": "teknoloji"
+      "primary": "uyku",
+      "secondary": "beyin"
     },
     "tags": [
-      "batarya",
-      "elektrik",
-      "enerji",
-      "kimya",
-      "cihaz"
+      "uyku",
+      "beyin",
+      "sağlık",
+      "bilim",
+      "temizlik"
     ],
-    "spoken_text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
-    "full_text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek. Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur gerçekte. İlk bataryalar birden çok hücreden oluşurdu tek hücreli de aynı adla anılır. Sizce bataryalar nasıl evrimleşti İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "technology_science",
+    "spoken_text": "Uykunun gizli temizlik gücünü biliyor musun Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
+    "full_text": "Uykunun gizli temizlik gücünü biliyor musun Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Uykunun gizli temizlik gücünü biliyor musun. Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır. Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler. Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
     "hook_style": "concrete_question",
     "reference_source": {
-      "id": "19174720",
-      "title": "Electric battery",
-      "url": "https://en.wikipedia.org/wiki/Electric_battery",
-      "text": "An electric battery is a source of electric power consisting of one or more electrochemical cells with external connections for powering electrical devices. When a battery is supplying power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons. When a battery is connected to an external electric load, those negatively charged electrons flow through the circuit and reach the positive terminal, thus causing a redox reaction by attracting positively charged ions, or cations. Thus, higher energy reactants are converted to lower energy products, and the free-energy difference is delivered to the external circuit as electrical energy. Historically the term \"battery\" specifically referred to a device composed of multiple cells; however, the usage has evolved to include devices composed of a single cell. Primary (single-use or \"disposable\") batteries are used once and discarded, as the electrode materials are irreversibly changed during discharge; a common example is the alkaline battery used for flashlights and a multitude of portable electronic devices. Secondary (rechargeable) batteries can be discharged and recharged multiple times using an applied electric current; the original composition of the electrodes can be restored by reverse current. Examples include the lead–acid automotive battery used in internal combustion engine vehicles, and lithium-ion batteries used for portable electronics and electric cars."
+      "id": "27834",
+      "title": "Sleep",
+      "url": "https://en.wikipedia.org/wiki/Sleep",
+      "text": "Sleep is a state of reduced mental and physical activity in which consciousness is altered and certain sensory activity is inhibited. During sleep, there is a marked decrease in muscle activity and interactions with the surrounding environment. While sleep differs from wakefulness in terms of the ability to react to stimuli, it still involves active brain patterns, making it more reactive than a coma or disorders of consciousness. Sleep occurs in repeating periods, during which the body alternates between two distinct modes: rapid eye movement sleep (REM) and non-REM sleep. Although REM stands for \"rapid eye movement\", this mode of sleep has many other aspects, including virtual paralysis of the body. Dreams are a succession of images, ideas, emotions, and sensations that usually occur involuntarily in the mind during certain stages of sleep. During sleep, most of the body's systems are in an anabolic state, helping to restore the immune, nervous, skeletal, and muscular systems; these are vital processes that maintain mood, memory, and cognitive function, and play a large role in the function of the endocrine and immune systems. The internal circadian clock promotes sleep daily at night, when it is dark. However, midday naps may also be necessary: current research is studying power naps. The diverse purposes and mechanisms of sleep are the subject of substantial ongoing research. Sleep is a highly conserved behavior across animal evolution, likely going back hundreds of millions of years, and originating as a means for the brain to cleanse itself of waste products. Researchers have found that cleansing, including the removal of amyloid, may be a core purpose of sleep."
     },
     "raw_groq_package": {
-      "source_id": "19174720",
+      "source_id": "27834",
       "scenes": [
         {
-          "text": "Bataryada pozitif terminalin adı neden şaşırtıcı gerçek?",
-          "visual_query": "battery label"
+          "text": "Uykunun gizli temizlik gücünü biliyor musun?",
+          "visual_query": "bedroom night"
         },
         {
-          "text": "Pozitif terminal katot olarak adlandırılır çünkü dış devrede elektron akışı anottan katoda doğru olur, gerçekte.",
-          "visual_query": "battery diagram"
+          "text": "Uykuda beyin, atık maddeleri temizleyerek kendini yeniler ve sağlığı korur, hafızayı güçlendirir, zihinsel performansı artırır.",
+          "visual_query": "brain illustration"
         },
         {
-          "text": "İlk bataryalar birden çok hücreden oluşurdu, tek hücreli de aynı adla anılır.",
-          "visual_query": "old battery"
+          "text": "Bu temizlik, amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler.",
+          "visual_query": "amyloid scan"
         }
       ],
-      "closing_question": "Sizce bataryalar nasıl evrimleşti?",
-      "closing_visual_query": "battery terminals",
+      "closing_question": "Siz de daha iyi uyuyacak mısınız?",
+      "closing_visual_query": "sleep mask",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "teknoloji",
-      "title": "Bataryada Pozitif Terminal Katot Olur: Neden?",
-      "description": "Bataryada pozitif terminal katot olarak adlandırılır. Bu, dış devrede elektronların anottan katoda akmasıyla ilgilidir.",
+      "topic": "uyku",
+      "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
+      "description": "Uykuda beyin, atık maddeleri temizleyerek kendini yeniler. Bu süreç, Alzheimer riskini azaltabilir.",
       "hashtags": {
-        "primary": "batarya",
-        "secondary": "teknoloji"
+        "primary": "uyku",
+        "secondary": "beyin"
       },
       "tags": [
-        "batarya",
-        "elektrik",
-        "enerji",
-        "kimya",
-        "cihaz"
+        "uyku",
+        "beyin",
+        "sağlık",
+        "bilim",
+        "temizlik"
       ]
     },
     "generation_mode": "prompt_first_v1"
