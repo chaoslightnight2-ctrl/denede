@@ -1,87 +1,87 @@
 {
-  "focus": "Günlük hayat ve eşyalar",
+  "focus": "Günlük hayatta bilimin açıklamaları",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-03T21:03:13.959024+00:00",
+  "saved_at": "2026-12-04T07:23:12.622860+00:00",
   "data": {
-    "source_id": "27834",
+    "source_id": "33306",
     "scenes": [
       {
-        "text": "Uykunun gizli temizlik gücünü biliyor musun",
-        "visual_query": "bedroom night"
+        "text": "Su neden her şeyi çözer merak ettiniz",
+        "visual_query": "glass water"
       },
       {
-        "text": "Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır",
-        "visual_query": "brain illustration"
+        "text": "Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur",
+        "visual_query": "molecule diagram"
       },
       {
-        "text": "Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler",
-        "visual_query": "amyloid scan"
+        "text": "Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur",
+        "visual_query": "cloud rain"
       },
       {
-        "text": "Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
-        "visual_query": "sleep mask"
+        "text": "Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
+        "visual_query": "hand drinking"
       }
     ],
-    "closing_question": "Siz de daha iyi uyuyacak mısınız?",
-    "closing_visual_query": "sleep mask",
+    "closing_question": "Siz de suyu nasıl kullanıyorsunuz?",
+    "closing_visual_query": "hand drinking",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "uyku",
-    "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
-    "description": "Uykuda beyin, atık maddeleri temizleyerek kendini yeniler. Bu süreç, Alzheimer riskini azaltabilir.\n\n#shorts #uyku #beyin",
+    "topic": "günlük bilim",
+    "title": "Su Neden Evrensel Çözücü? İşte Açıklaması",
+    "description": "Su, polar bir molekül olduğu için güçlü hidrojen bağları oluşturur. Bu özellik, suyu evrensel çözücü yapar.\n\n#shorts #bilim #su",
     "hashtags": {
-      "primary": "uyku",
-      "secondary": "beyin"
+      "primary": "bilim",
+      "secondary": "su"
     },
     "tags": [
-      "uyku",
-      "beyin",
-      "sağlık",
-      "bilim",
-      "temizlik"
+      "su",
+      "çözünürlük",
+      "hidrojenbağları",
+      "evrenselçözücü",
+      "günlükbilim"
     ],
-    "spoken_text": "Uykunun gizli temizlik gücünü biliyor musun Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
-    "full_text": "Uykunun gizli temizlik gücünü biliyor musun Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Uykunun gizli temizlik gücünü biliyor musun. Uykuda beyin atık maddeleri temizleyerek kendini yeniler ve sağlığı korur hafızayı güçlendirir zihinsel performansı artırır. Bu temizlik amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler. Siz de daha iyi uyuyacak mısınız İlginç Gerçekler kanalına abone ol.",
+    "spoken_text": "Su neden her şeyi çözer merak ettiniz Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
+    "full_text": "Su neden her şeyi çözer merak ettiniz Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Su neden her şeyi çözer merak ettiniz. Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur. Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur. Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol.",
     "audience_bucket": "daily_life",
     "hook_style": "concrete_question",
     "reference_source": {
-      "id": "27834",
-      "title": "Sleep",
-      "url": "https://en.wikipedia.org/wiki/Sleep",
-      "text": "Sleep is a state of reduced mental and physical activity in which consciousness is altered and certain sensory activity is inhibited. During sleep, there is a marked decrease in muscle activity and interactions with the surrounding environment. While sleep differs from wakefulness in terms of the ability to react to stimuli, it still involves active brain patterns, making it more reactive than a coma or disorders of consciousness. Sleep occurs in repeating periods, during which the body alternates between two distinct modes: rapid eye movement sleep (REM) and non-REM sleep. Although REM stands for \"rapid eye movement\", this mode of sleep has many other aspects, including virtual paralysis of the body. Dreams are a succession of images, ideas, emotions, and sensations that usually occur involuntarily in the mind during certain stages of sleep. During sleep, most of the body's systems are in an anabolic state, helping to restore the immune, nervous, skeletal, and muscular systems; these are vital processes that maintain mood, memory, and cognitive function, and play a large role in the function of the endocrine and immune systems. The internal circadian clock promotes sleep daily at night, when it is dark. However, midday naps may also be necessary: current research is studying power naps. The diverse purposes and mechanisms of sleep are the subject of substantial ongoing research. Sleep is a highly conserved behavior across animal evolution, likely going back hundreds of millions of years, and originating as a means for the brain to cleanse itself of waste products. Researchers have found that cleansing, including the removal of amyloid, may be a core purpose of sleep."
+      "id": "33306",
+      "title": "Water",
+      "url": "https://en.wikipedia.org/wiki/Water",
+      "text": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes strong intermolecular hydrogen bonding which is a large contributor to its physical and chemical properties. It is vital for all known forms of life, despite not providing food energy or being an organic micronutrient. Due to its presence in all organisms, its chemical stability, its worldwide abundance, and its strong polarity relative to its small molecular size, water is often referred to as the \"universal solvent\". Because Earth's surface temperature and pressure is relatively close to water's triple point, water exists on Earth as a solid, a liquid, and a gas. It forms precipitation in the form of rain and aerosols in the form of fog. Clouds consist of suspended droplets of water and ice, its solid state. When finely divided, crystalline ice may precipitate in the form of snow. The gaseous state of water is steam or water vapor. Water covers about 71% of the Earth's surface, with seas and oceans making up most of the water volume (about 96.5%). Small portions of water occur as groundwater (1.7%), in the glaciers and the ice caps of Antarctica and Greenland (1.7%), and in the air as vapor, clouds (consisting of ice and liquid water suspended in air), and precipitation (0.001%)."
     },
     "raw_groq_package": {
-      "source_id": "27834",
+      "source_id": "33306",
       "scenes": [
         {
-          "text": "Uykunun gizli temizlik gücünü biliyor musun?",
-          "visual_query": "bedroom night"
+          "text": "Su, neden her şeyi çözer merak ettiniz?",
+          "visual_query": "glass water"
         },
         {
-          "text": "Uykuda beyin, atık maddeleri temizleyerek kendini yeniler ve sağlığı korur, hafızayı güçlendirir, zihinsel performansı artırır.",
-          "visual_query": "brain illustration"
+          "text": "Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur.",
+          "visual_query": "molecule diagram"
         },
         {
-          "text": "Bu temizlik, amiloid birikimini önleyerek Alzheimer riskini azaltır ve beyin fonksiyonlarını destekler.",
-          "visual_query": "amyloid scan"
+          "text": "Bu özellik, suyun yüzde yetmiş bir'i buhar ve sıvı olarak bulunur.",
+          "visual_query": "cloud rain"
         }
       ],
-      "closing_question": "Siz de daha iyi uyuyacak mısınız?",
-      "closing_visual_query": "sleep mask",
+      "closing_question": "Siz de suyu nasıl kullanıyorsunuz?",
+      "closing_visual_query": "hand drinking",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "uyku",
-      "title": "Uykuda Beyin Nasıl Temizlenir? Şaşırtıcı Gerçek!",
-      "description": "Uykuda beyin, atık maddeleri temizleyerek kendini yeniler. Bu süreç, Alzheimer riskini azaltabilir.",
+      "topic": "günlük bilim",
+      "title": "Su Neden Evrensel Çözücü? İşte Açıklaması",
+      "description": "Su, polar bir molekül olduğu için güçlü hidrojen bağları oluşturur. Bu özellik, suyu evrensel çözücü yapar.",
       "hashtags": {
-        "primary": "uyku",
-        "secondary": "beyin"
+        "primary": "bilim",
+        "secondary": "su"
       },
       "tags": [
-        "uyku",
-        "beyin",
-        "sağlık",
-        "bilim",
-        "temizlik"
+        "su",
+        "çözünürlük",
+        "hidrojenbağları",
+        "evrenselçözücü",
+        "günlükbilim"
       ]
     },
     "generation_mode": "prompt_first_v1"
