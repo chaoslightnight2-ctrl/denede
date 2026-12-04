@@ -1,41 +1,13 @@
 {
-  "source_run": "47288215252",
-  "verified_at": "2026-12-04T07:24:36.660577+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "dBfkkZaW5Co",
-      "youtube_url": "https://youtu.be/dBfkkZaW5Co",
-      "title": "Su Neden Evrensel Çözücü? İşte Açıklaması",
-      "narration": "Su neden her şeyi çözer merak ettiniz Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-04T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-04T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 17.366667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/dBfkkZaW5Co.jpg"
-    }
-  ],
+  "source_run": "47316967107",
+  "verified_at": "2026-12-04T10:35:28.007348+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 1,
-  "published_count": 0,
+  "skipped": "daily_target_already_accepted",
+  "target_count": 0,
+  "daily_existing_count": 3,
   "accepted_complete": true
 }
