@@ -1,87 +1,87 @@
 {
-  "focus": "Günlük hayatta bilimin açıklamaları",
+  "focus": "Psikoloji ve insan davranışları",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-04T07:23:12.622860+00:00",
+  "saved_at": "2026-12-05T02:55:14.122258+00:00",
   "data": {
-    "source_id": "33306",
+    "source_id": "25140",
     "scenes": [
       {
-        "text": "Su neden her şeyi çözer merak ettiniz",
-        "visual_query": "glass water"
+        "text": "Gözlerimiz neden bazen gündüz bulanık görür",
+        "visual_query": "eye view"
       },
       {
-        "text": "Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur",
-        "visual_query": "molecule diagram"
+        "text": "Çünkü algı beyin ışık ve nesne bilgilerini birleştirip yorumlayarak oluşur ve aynı anda",
+        "visual_query": "brain process"
       },
       {
-        "text": "Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur",
-        "visual_query": "cloud rain"
+        "text": "Algı öğrenme beklenti ve dikkatle şekillenir beyin farklı bölgelerinde",
+        "visual_query": "neuron map"
       },
       {
-        "text": "Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-        "visual_query": "hand drinking"
+        "text": "Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+        "visual_query": "eye test"
       }
     ],
-    "closing_question": "Siz de suyu nasıl kullanıyorsunuz?",
-    "closing_visual_query": "hand drinking",
+    "closing_question": "Siz de fark ettiniz mi?",
+    "closing_visual_query": "eye test",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "günlük bilim",
-    "title": "Su Neden Evrensel Çözücü? İşte Açıklaması",
-    "description": "Su, polar bir molekül olduğu için güçlü hidrojen bağları oluşturur. Bu özellik, suyu evrensel çözücü yapar.\n\n#shorts #bilim #su",
+    "topic": "algı",
+    "title": "Gözlerimiz Neden Bulanık Görür? Algı Nasıl Çalışır",
+    "description": "Algı, gözden gelen ışığı beyinle birleştirerek görüntüyü oluşturur. Bu süreçte dikkat ve beklentiler de rol oynar.\n\n#shorts #algı #psikoloji",
     "hashtags": {
-      "primary": "bilim",
-      "secondary": "su"
+      "primary": "algı",
+      "secondary": "psikoloji"
     },
     "tags": [
-      "su",
-      "çözünürlük",
-      "hidrojenbağları",
-      "evrenselçözücü",
-      "günlükbilim"
+      "algı",
+      "görme",
+      "beyin",
+      "dikkat",
+      "psikoloji"
     ],
-    "spoken_text": "Su neden her şeyi çözer merak ettiniz Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-    "full_text": "Su neden her şeyi çözer merak ettiniz Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Su neden her şeyi çözer merak ettiniz. Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur. Bu özellik suyun yüzde yetmiş biri buhar ve sıvı olarak bulunur. Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "daily_life",
-    "hook_style": "concrete_question",
+    "spoken_text": "Gözlerimiz neden bazen gündüz bulanık görür Çünkü algı beyin ışık ve nesne bilgilerini birleştirip yorumlayarak oluşur ve aynı anda Algı öğrenme beklenti ve dikkatle şekillenir beyin farklı bölgelerinde Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Gözlerimiz neden bazen gündüz bulanık görür Çünkü algı beyin ışık ve nesne bilgilerini birleştirip yorumlayarak oluşur ve aynı anda Algı öğrenme beklenti ve dikkatle şekillenir beyin farklı bölgelerinde Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Gözlerimiz neden bazen gündüz bulanık görür. Çünkü algı beyin ışık ve nesne bilgilerini birleştirip yorumlayarak oluşur ve aynı anda. Algı öğrenme beklenti ve dikkatle şekillenir beyin farklı bölgelerinde. Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "human_behavior",
+    "hook_style": "direct_change",
     "reference_source": {
-      "id": "33306",
-      "title": "Water",
-      "url": "https://en.wikipedia.org/wiki/Water",
-      "text": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes strong intermolecular hydrogen bonding which is a large contributor to its physical and chemical properties. It is vital for all known forms of life, despite not providing food energy or being an organic micronutrient. Due to its presence in all organisms, its chemical stability, its worldwide abundance, and its strong polarity relative to its small molecular size, water is often referred to as the \"universal solvent\". Because Earth's surface temperature and pressure is relatively close to water's triple point, water exists on Earth as a solid, a liquid, and a gas. It forms precipitation in the form of rain and aerosols in the form of fog. Clouds consist of suspended droplets of water and ice, its solid state. When finely divided, crystalline ice may precipitate in the form of snow. The gaseous state of water is steam or water vapor. Water covers about 71% of the Earth's surface, with seas and oceans making up most of the water volume (about 96.5%). Small portions of water occur as groundwater (1.7%), in the glaciers and the ice caps of Antarctica and Greenland (1.7%), and in the air as vapor, clouds (consisting of ice and liquid water suspended in air), and precipitation (0.001%)."
+      "id": "25140",
+      "title": "Perception",
+      "url": "https://en.wikipedia.org/wiki/Perception",
+      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
     },
     "raw_groq_package": {
-      "source_id": "33306",
+      "source_id": "25140",
       "scenes": [
         {
-          "text": "Su, neden her şeyi çözer merak ettiniz?",
-          "visual_query": "glass water"
+          "text": "Gözlerimiz neden bazen gündüz bulanık görür?",
+          "visual_query": "eye view"
         },
         {
-          "text": "Su polar bir molekül olup güçlü hidrojen bağları sayesinde evrensel çözücü olur.",
-          "visual_query": "molecule diagram"
+          "text": "Çünkü algı, beyin ışık ve nesne bilgilerini birleştirip yorumlayarak oluşur ve aynı anda.",
+          "visual_query": "brain process"
         },
         {
-          "text": "Bu özellik, suyun yüzde yetmiş bir'i buhar ve sıvı olarak bulunur.",
-          "visual_query": "cloud rain"
+          "text": "Algı, öğrenme, beklenti ve dikkatle şekillenir beyin farklı bölgelerinde.",
+          "visual_query": "neuron map"
         }
       ],
-      "closing_question": "Siz de suyu nasıl kullanıyorsunuz?",
-      "closing_visual_query": "hand drinking",
+      "closing_question": "Siz de fark ettiniz mi?",
+      "closing_visual_query": "eye test",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "günlük bilim",
-      "title": "Su Neden Evrensel Çözücü? İşte Açıklaması",
-      "description": "Su, polar bir molekül olduğu için güçlü hidrojen bağları oluşturur. Bu özellik, suyu evrensel çözücü yapar.",
+      "topic": "algı",
+      "title": "Gözlerimiz Neden Bulanık Görür? Algı Nasıl Çalışır",
+      "description": "Algı, gözden gelen ışığı beyinle birleştirerek görüntüyü oluşturur. Bu süreçte dikkat ve beklentiler de rol oynar.",
       "hashtags": {
-        "primary": "bilim",
-        "secondary": "su"
+        "primary": "algı",
+        "secondary": "psikoloji"
       },
       "tags": [
-        "su",
-        "çözünürlük",
-        "hidrojenbağları",
-        "evrenselçözücü",
-        "günlükbilim"
+        "algı",
+        "görme",
+        "beyin",
+        "dikkat",
+        "psikoloji"
       ]
     },
     "generation_mode": "prompt_first_v1"
