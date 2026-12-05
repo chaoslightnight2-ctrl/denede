@@ -1,88 +1,88 @@
 {
-  "focus": "Günlük hayatta bilimin açıklamaları",
+  "focus": "Teknoloji ve icatlar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-05T02:59:13.160645+00:00",
+  "saved_at": "2026-12-05T16:31:12.262600+00:00",
   "data": {
-    "source_id": "27609",
+    "source_id": "19644137",
     "scenes": [
       {
-        "text": "Vücudumuzun gizli destek yapısı gerçekten nedir",
-        "visual_query": "human skeleton"
+        "text": "İlk cep telefonu ne kadar ağırdı",
+        "visual_query": "old handset"
       },
       {
-        "text": "İskelet organ ve yumuşak dokuları tutan iç çerçevedir vücudu şekillendirir ve korur",
-        "visual_query": "bone structure"
+        "text": "Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte yaklaşık iki kilogram ağırlığında cihaz gösterdi",
+        "visual_query": "handheld device"
       },
       {
-        "text": "İskelet ekzoskeleton ve endoskeleton gibi iki ana tipe ayrılır",
-        "visual_query": "skeleton types"
+        "text": "Modern telefonlar Bluetooth ve NFC gibi kısa mesafe teknolojileri içerir",
+        "visual_query": "bluetooth icon"
       },
       {
-        "text": "Sizin iskeletiniz nasıl İlginç Gerçekler kanalına abone ol",
-        "visual_query": "human body"
+        "text": "Siz hangi özelliği seversiniz İlginç Gerçekler kanalına abone ol",
+        "visual_query": "phone screen"
       }
     ],
-    "closing_question": "Sizin iskeletiniz nasıl?",
-    "closing_visual_query": "human body",
+    "closing_question": "Siz hangi özelliği seversiniz?",
+    "closing_visual_query": "phone screen",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "title": "İskeletimiz: Organ ve yumuşak dokuları tutan iç çerçeve",
-    "description": "İskelet, vücudumuzdaki organ ve yumuşak dokuları tutan iç çerçevedir. Bu yapı, vücudun şekil almasını ve korunmasını sağlar.\n\n#shorts #bilim #vücut",
+    "topic": "mobiltelefon",
+    "title": "İlk Cep Telefonu Kaç Kilogramdı? İşte Cevap!",
+    "description": "İlk cep telefonu bin dokuz yüz yetmiş üç'te Martin Cooper tarafından gösterildi. Yaklaşık iki kilogram ağırlığındaydı.\n\n#shorts #teknoloji #mobiltelefon",
     "hashtags": {
-      "primary": "bilim",
-      "secondary": "vücut"
+      "primary": "teknoloji",
+      "secondary": "mobiltelefon"
     },
     "tags": [
-      "iskelet",
-      "vücut",
-      "anatomi",
-      "bilim",
-      "günlük"
+      "cep telefonu",
+      "ilk telefon",
+      "martin cooper",
+      "mobil tarih",
+      "teknoloji tarihi"
     ],
-    "topic": "günlük bilim",
-    "spoken_text": "Vücudumuzun gizli destek yapısı gerçekten nedir İskelet organ ve yumuşak dokuları tutan iç çerçevedir vücudu şekillendirir ve korur İskelet ekzoskeleton ve endoskeleton gibi iki ana tipe ayrılır Sizin iskeletiniz nasıl İlginç Gerçekler kanalına abone ol",
-    "full_text": "Vücudumuzun gizli destek yapısı gerçekten nedir İskelet organ ve yumuşak dokuları tutan iç çerçevedir vücudu şekillendirir ve korur İskelet ekzoskeleton ve endoskeleton gibi iki ana tipe ayrılır Sizin iskeletiniz nasıl İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Vücudumuzun gizli destek yapısı gerçekten nedir. İskelet organ ve yumuşak dokuları tutan iç çerçevedir vücudu şekillendirir ve korur. İskelet ekzoskeleton ve endoskeleton gibi iki ana tipe ayrılır. Sizin iskeletiniz nasıl İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "daily_life",
+    "spoken_text": "İlk cep telefonu ne kadar ağırdı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte yaklaşık iki kilogram ağırlığında cihaz gösterdi Modern telefonlar Bluetooth ve NFC gibi kısa mesafe teknolojileri içerir Siz hangi özelliği seversiniz İlginç Gerçekler kanalına abone ol",
+    "full_text": "İlk cep telefonu ne kadar ağırdı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte yaklaşık iki kilogram ağırlığında cihaz gösterdi Modern telefonlar Bluetooth ve NFC gibi kısa mesafe teknolojileri içerir Siz hangi özelliği seversiniz İlginç Gerçekler kanalına abone ol",
+    "tts_text": "İlk cep telefonu ne kadar ağırdı. Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte yaklaşık iki kilogram ağırlığında cihaz gösterdi. Modern telefonlar Bluetooth ve NFC gibi kısa mesafe teknolojileri içerir. Siz hangi özelliği seversiniz İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "technology_science",
     "hook_style": "concrete_question",
     "reference_source": {
-      "id": "27609",
-      "title": "Skeleton",
-      "url": "https://en.wikipedia.org/wiki/Skeleton",
-      "text": "A skeleton is the structural frame that supports the body of most animals. There are several types of skeletons, including the exoskeleton, which is a rigid outer shell that holds up an organism's shape; the endoskeleton, a rigid internal frame to which the organs and soft tissues attach; and the hydroskeleton, a flexible internal structure supported by the hydrostatic pressure of body fluids. Vertebrates are animals with an endoskeleton centered around an axial vertebral column, and their skeletons are typically composed of bones and cartilages. Invertebrates are other animals that lack a vertebral column, and their skeletons vary, including hard-shelled exoskeleton (arthropods and most molluscs), plated internal shells (e.g. cuttlebones in some cephalopods) or rods (e.g. ossicles in echinoderms), hydrostatically supported body cavities (most), and spicules (sponges)."
+      "id": "19644137",
+      "title": "Mobile phone",
+      "url": "https://en.wikipedia.org/wiki/Mobile_phone",
+      "text": "A mobile phone or cell phone is a portable wireless telephone that allows users to make and receive calls over a radio frequency link while moving within a designated telephone service area, unlike fixed-location phones (landline phones). This radio frequency link connects to the switching systems of a mobile phone operator, providing access to the public switched telephone network (PSTN). Modern mobile telephony relies on a cellular network architecture, which is why mobile phones are often referred to as 'cell phones' in North America. Beyond traditional voice communication, digital mobile phones have evolved to support a wide range of additional services. These include text messaging, ad-hoc networking, multimedia messaging, email, and internet access (via LTE, 5G NR, or Wi-Fi), as well as short-range wireless technologies like Bluetooth, infrared, and ultra-wideband (UWB). Mobile phones also support a variety of multimedia capabilities, such as digital photography, video recording, and gaming. In addition, they enable multimedia playback and streaming, including video content, as well as radio and television streaming. Furthermore, mobile phones offer satellite-based services, such as navigation and messaging, as well as business applications and payment solutions (via scanning QR codes or near-field communication (NFC)). Mobile phones offering only basic features are often referred to as feature phones (slang: dumbphones), while those with advanced computing power are known as smartphones. The first handheld mobile phone was demonstrated by Martin Cooper of Motorola in New York City on 3 April 1973, using a handset weighing c. 2 kilograms (4.4 lbs)."
     },
     "raw_groq_package": {
-      "source_id": "27609",
+      "source_id": "19644137",
       "scenes": [
         {
-          "text": "Vücudumuzun gizli destek yapısı gerçekten nedir?",
-          "visual_query": "human skeleton"
+          "text": "İlk cep telefonu ne kadar ağırdı?",
+          "visual_query": "old handset"
         },
         {
-          "text": "İskelet, organ ve yumuşak dokuları tutan iç çerçevedir, vücudu şekillendirir ve korur.",
-          "visual_query": "bone structure"
+          "text": "Martin Cooper üç Nisan bin dokuz yüz yetmiş üç'te, yaklaşık iki kilogram ağırlığında cihaz gösterdi.",
+          "visual_query": "handheld device"
         },
         {
-          "text": "İskelet, ekzoskeleton ve endoskeleton gibi iki ana tipe ayrılır.",
-          "visual_query": "skeleton types"
+          "text": "Modern telefonlar Bluetooth ve NFC gibi kısa mesafe teknolojileri içerir.",
+          "visual_query": "bluetooth icon"
         }
       ],
-      "closing_question": "Sizin iskeletiniz nasıl?",
-      "closing_visual_query": "human body",
+      "closing_question": "Siz hangi özelliği seversiniz?",
+      "closing_visual_query": "phone screen",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "title": "İskeletimiz: Organ ve yumuşak dokuları tutan iç çerçeve",
-      "description": "İskelet, vücudumuzdaki organ ve yumuşak dokuları tutan iç çerçevedir. Bu yapı, vücudun şekil almasını ve korunmasını sağlar.",
+      "topic": "mobiltelefon",
+      "title": "İlk Cep Telefonu Kaç Kilogramdı? İşte Cevap!",
+      "description": "İlk cep telefonu bin dokuz yüz yetmiş üç'te Martin Cooper tarafından gösterildi. Yaklaşık iki kilogram ağırlığındaydı.",
       "hashtags": {
-        "primary": "bilim",
-        "secondary": "vücut"
+        "primary": "teknoloji",
+        "secondary": "mobiltelefon"
       },
       "tags": [
-        "iskelet",
-        "vücut",
-        "anatomi",
-        "bilim",
-        "günlük"
-      ],
-      "topic": "günlük bilim"
+        "cep telefonu",
+        "ilk telefon",
+        "martin cooper",
+        "mobil tarih",
+        "teknoloji tarihi"
+      ]
     },
     "generation_mode": "prompt_first_v1"
   }
