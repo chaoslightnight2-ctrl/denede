@@ -15,5 +15,22 @@
     "publish_at": "2026-12-05T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "47469602523",
+    "slot": "2100",
+    "niche": "Günlük hayatta bilimin açıklamaları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-05T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-05T18:00:00Z",
+    "video_id": "SuOVLltTrg8",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261205_025914_g-nl-k-bilim/final.mp4",
+    "topic": "günlük bilim",
+    "title": "İskeletimiz: Organ ve yumuşak dokuları tutan iç çerçeve",
+    "narration": "Vücudumuzun gizli destek yapısı gerçekten nedir İskelet organ ve yumuşak dokuları tutan iç çerçevedir vücudu şekillendirir ve korur İskelet ekzoskeleton ve endoskeleton gibi iki ana tipe ayrılır Sizin iskeletiniz nasıl İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-05T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
