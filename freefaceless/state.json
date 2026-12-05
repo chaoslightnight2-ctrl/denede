@@ -1444,6 +1444,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "47469602523",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261205_163114",
+      "topic": "mobiltelefon",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "title": "İlk Cep Telefonu Kaç Kilogramdı? İşte Cevap!",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261205_163114_mobiltelefon/final.mp4",
+      "video_id": "4L1ufbntZb0",
+      "publish_at": "2026-12-05T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "47541431062"
     }
   ]
 }
