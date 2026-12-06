@@ -1471,6 +1471,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "47596592378",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261206_022315",
+      "topic": "algı",
+      "audience_bucket": "human_behavior",
+      "hook_style": "concrete_question",
+      "title": "Algı Neden Beklentilerimizle Şekillenir? İşte Gerçek Sebep!",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261206_022315_alg/final.mp4",
+      "video_id": "Fz_798ZGWt8",
+      "publish_at": "2026-12-06T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "47596592378"
     }
   ]
 }
