@@ -1482,7 +1482,8 @@
       "video_id": "Fz_798ZGWt8",
       "publish_at": "2026-12-06T18:00:00Z",
       "upload_status": "api_insert_confirmed",
-      "run_id": "47596592378"
+      "run_id": "47596592378",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
