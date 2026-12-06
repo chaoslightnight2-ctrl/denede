@@ -1,41 +1,25 @@
 {
-  "source_run": "47541431062",
-  "verified_at": "2026-12-05T16:32:47.125251+00:00",
-  "videos": [
+  "source_run": "47585340029",
+  "verified_at": "2026-12-06T00:23:50.071263+00:00",
+  "videos": [],
+  "errors": [
     {
       "index": 1,
-      "video_id": "4L1ufbntZb0",
-      "youtube_url": "https://youtu.be/4L1ufbntZb0",
-      "title": "İlk Cep Telefonu Kaç Kilogramdı? İşte Cevap!",
-      "narration": "İlk cep telefonu ne kadar ağırdı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte yaklaşık iki kilogram ağırlığında cihaz gösterdi Modern telefonlar Bluetooth ve NFC gibi kısa mesafe teknolojileri içerir Siz hangi özelliği seversiniz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-05T20:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-05T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 18.733333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/4L1ufbntZb0.jpg"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 3,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
