@@ -1,87 +1,87 @@
 {
-  "focus": "Günlük hayat ve eşyalar",
+  "focus": "Psikoloji ve insan davranışları",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-06T02:15:12.020008+00:00",
+  "saved_at": "2026-12-06T02:23:14.681188+00:00",
   "data": {
-    "source_id": "33978",
+    "source_id": "25140",
     "scenes": [
       {
-        "text": "Sabah kahveni yağmur mu yok mu",
-        "visual_query": "coffee mug window"
+        "text": "Gözlerin gördüğü şey gerçekten tam olarak gerçek mi",
+        "visual_query": "eye closeup"
       },
       {
-        "text": "Türkiyede hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir",
-        "visual_query": "thermometer outdoor"
+        "text": "Hayır çünkü algı beklentilerimiz hafıza ve dikkatle şekillenir beyin nesneyi farklı algılar algısal yanılgı oluşur",
+        "visual_query": "brain diagram"
       },
       {
-        "text": "Havanın hareketi basınç nem ve sıcaklık farklarından günlük olarak kaynaklanır",
-        "visual_query": "wind arrows map"
+        "text": "Dikkat hangi detayların öne çıkacağını belirleyen anahtar faktördür beyin içinde süreçte etkili",
+        "visual_query": "attention spotlight"
       },
       {
-        "text": "Sizce hava nasıl etkiler İlginç Gerçekler kanalına abone ol",
-        "visual_query": "city skyline"
+        "text": "Siz de böyle gördünüz mü İlginç Gerçekler kanalına abone ol",
+        "visual_query": "question mark"
       }
     ],
-    "closing_question": "Sizce hava nasıl etkiler?",
-    "closing_visual_query": "city skyline",
+    "closing_question": "Siz de böyle gördünüz mü?",
+    "closing_visual_query": "question mark",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "günlük hayat ve eşyalar",
-    "title": "Türkiye’de Hava Sıcaklığı Neden ±kırk°C Arasında?",
-    "description": "Türkiye’de hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir. Bu geniş aralık, bölgenin iklim çeşitliliğini gösterir.\n\n#shorts #hava #iklim",
+    "topic": "algı",
+    "title": "Algı Neden Beklentilerimizle Şekillenir? İşte Gerçek Sebep!",
+    "description": "Algı, sadece duyusal verilerle sınırlı değildir; beklentiler ve hafıza da etkiler. Dikkat ise algının hangi yönünün öne çıkacağını belirler.\n\n#shorts #algı #psikoloji",
     "hashtags": {
-      "primary": "hava",
-      "secondary": "iklim"
+      "primary": "algı",
+      "secondary": "psikoloji"
     },
     "tags": [
-      "hava",
-      "sıcaklık",
-      "iklim",
-      "meteoroloji",
-      "günlük"
+      "algı",
+      "beklentiler",
+      "hafıza",
+      "dikkat",
+      "psikoloji"
     ],
-    "spoken_text": "Sabah kahveni yağmur mu yok mu Türkiyede hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir Havanın hareketi basınç nem ve sıcaklık farklarından günlük olarak kaynaklanır Sizce hava nasıl etkiler İlginç Gerçekler kanalına abone ol",
-    "full_text": "Sabah kahveni yağmur mu yok mu Türkiyede hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir Havanın hareketi basınç nem ve sıcaklık farklarından günlük olarak kaynaklanır Sizce hava nasıl etkiler İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Sabah kahveni yağmur mu yok mu. Türkiyede hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir. Havanın hareketi basınç nem ve sıcaklık farklarından günlük olarak kaynaklanır. Sizce hava nasıl etkiler İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "daily_life",
+    "spoken_text": "Gözlerin gördüğü şey gerçekten tam olarak gerçek mi Hayır çünkü algı beklentilerimiz hafıza ve dikkatle şekillenir beyin nesneyi farklı algılar algısal yanılgı oluşur Dikkat hangi detayların öne çıkacağını belirleyen anahtar faktördür beyin içinde süreçte etkili Siz de böyle gördünüz mü İlginç Gerçekler kanalına abone ol",
+    "full_text": "Gözlerin gördüğü şey gerçekten tam olarak gerçek mi Hayır çünkü algı beklentilerimiz hafıza ve dikkatle şekillenir beyin nesneyi farklı algılar algısal yanılgı oluşur Dikkat hangi detayların öne çıkacağını belirleyen anahtar faktördür beyin içinde süreçte etkili Siz de böyle gördünüz mü İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Gözlerin gördüğü şey gerçekten tam olarak gerçek mi. Hayır çünkü algı beklentilerimiz hafıza ve dikkatle şekillenir beyin nesneyi farklı algılar algısal yanılgı oluşur. Dikkat hangi detayların öne çıkacağını belirleyen anahtar faktördür beyin içinde süreçte etkili. Siz de böyle gördünüz mü İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "human_behavior",
     "hook_style": "concrete_question",
     "reference_source": {
-      "id": "33978",
-      "title": "Weather",
-      "url": "https://en.wikipedia.org/wiki/Weather",
-      "text": "Weather is the state of the Earth's atmosphere at a specific place and time, typically described in terms of temperature, humidity, cloud cover, and stability. On Earth, most weather phenomena occur in the lowest layer of the planet's atmosphere, the troposphere, just below the stratosphere. Weather refers to day-to-day temperature, precipitation, and other atmospheric conditions, whereas climate is the term for the averaging of atmospheric conditions over longer periods of time. When used without qualification, \"weather\" is generally understood to mean the weather of Earth. Weather is driven by air pressure, temperature, and moisture differences between one place and another. These differences can occur due to the Sun's angle at any particular spot, which varies with latitude. The strong temperature contrast between polar and tropical air gives rise to the largest scale atmospheric circulations: the Hadley cell, the Ferrel cell, the polar cell, and the jet stream. Weather systems in the middle latitudes, such as extratropical cyclones, are caused by instabilities of the jet streamflow. Because Earth's axis is tilted relative to its orbital plane (called the ecliptic), sunlight is incident at different angles at different times of the year. On Earth's surface, temperatures usually range ±40 °C (−40 °F to 104 °F) annually. Over thousands of years, changes in Earth's orbit can affect the amount and distribution of solar energy received by Earth, thus influencing long-term climate and global climate change. Surface temperature differences in turn cause pressure differences."
+      "id": "25140",
+      "title": "Perception",
+      "url": "https://en.wikipedia.org/wiki/Perception",
+      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
     },
     "raw_groq_package": {
-      "source_id": "33978",
+      "source_id": "25140",
       "scenes": [
         {
-          "text": "Sabah kahveni yağmur mu yok mu?",
-          "visual_query": "coffee mug window"
+          "text": "Gözlerin gördüğü şey gerçekten tam olarak gerçek mi?",
+          "visual_query": "eye closeup"
         },
         {
-          "text": "Türkiye’de hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir.",
-          "visual_query": "thermometer outdoor"
+          "text": "Hayır, çünkü algı beklentilerimiz, hafıza ve dikkatle şekillenir, beyin nesneyi farklı algılar, algısal yanılgı oluşur.",
+          "visual_query": "brain diagram"
         },
         {
-          "text": "Havanın hareketi basınç, nem ve sıcaklık farklarından günlük olarak kaynaklanır.",
-          "visual_query": "wind arrows map"
+          "text": "Dikkat, hangi detayların öne çıkacağını belirleyen anahtar faktördür, beyin içinde süreçte etkili.",
+          "visual_query": "attention spotlight"
         }
       ],
-      "closing_question": "Sizce hava nasıl etkiler?",
-      "closing_visual_query": "city skyline",
+      "closing_question": "Siz de böyle gördünüz mü?",
+      "closing_visual_query": "question mark",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "günlük hayat ve eşyalar",
-      "title": "Türkiye’de Hava Sıcaklığı Neden ±kırk°C Arasında?",
-      "description": "Türkiye’de hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir. Bu geniş aralık, bölgenin iklim çeşitliliğini gösterir.",
+      "topic": "algı",
+      "title": "Algı Neden Beklentilerimizle Şekillenir? İşte Gerçek Sebep!",
+      "description": "Algı, sadece duyusal verilerle sınırlı değildir; beklentiler ve hafıza da etkiler. Dikkat ise algının hangi yönünün öne çıkacağını belirler.",
       "hashtags": {
-        "primary": "hava",
-        "secondary": "iklim"
+        "primary": "algı",
+        "secondary": "psikoloji"
       },
       "tags": [
-        "hava",
-        "sıcaklık",
-        "iklim",
-        "meteoroloji",
-        "günlük"
+        "algı",
+        "beklentiler",
+        "hafıza",
+        "dikkat",
+        "psikoloji"
       ]
     },
     "generation_mode": "prompt_first_v1"
