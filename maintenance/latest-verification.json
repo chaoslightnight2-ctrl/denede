@@ -1,19 +1,19 @@
 {
-  "source_run": "47596592378",
-  "verified_at": "2026-12-06T02:27:51.950281+00:00",
+  "source_run": "47672466437",
+  "verified_at": "2026-12-06T16:24:46.644357+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "ziOW9aFkBzw",
-      "youtube_url": "https://youtu.be/ziOW9aFkBzw",
-      "title": "Türkiye’de Hava Sıcaklığı Neden ±kırk°C Arasında?",
-      "narration": "Sabah kahveni yağmur mu yok mu Türkiyede hava sıcaklığı genellikle eksi kırk ile artı kırk derece arasında değişir Havanın hareketi basınç nem ve sıcaklık farklarından günlük olarak kaynaklanır Sizce hava nasıl etkiler İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-06T16:00:00Z",
+      "video_id": "jPrRmVBwmCw",
+      "youtube_url": "https://youtu.be/jPrRmVBwmCw",
+      "title": "Yağmur Sabah Kahvemizi Nasıl Etkiler? Hava Farkları",
+      "narration": "Sabah kahveni yağmur gerçekten nasıl etkiler Hava sıcaklık nem ve basınç farklarıyla şekillenir bu farklar yağmur rüzgar ve sıcaklık değişimine yol açar Yıllık sıcaklık farkı genellikle kırk derece civarındadır dünya genelinde Siz de yağmuru seviyor musunuz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-06T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-06T16:00:00Z",
+        "publishAt": "2026-12-06T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,52 +23,19 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 17.9,
+        "duration": 19.266667,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/ziOW9aFkBzw.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "Fz_798ZGWt8",
-      "youtube_url": "https://youtu.be/Fz_798ZGWt8",
-      "title": "Algı Neden Beklentilerimizle Şekillenir? İşte Gerçek Sebep!",
-      "narration": "Gözlerin gördüğü şey gerçekten tam olarak gerçek mi Hayır çünkü algı beklentilerimiz hafıza ve dikkatle şekillenir beyin nesneyi farklı algılar algısal yanılgı oluşur Dikkat hangi detayların öne çıkacağını belirleyen anahtar faktördür beyin içinde süreçte etkili Siz de böyle gördünüz mü İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-06T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-06T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 20.766667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/Fz_798ZGWt8.jpg"
+      "preview": "maintenance/previews/jPrRmVBwmCw.jpg"
     }
   ],
-  "errors": [
-    {
-      "index": 3,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    }
-  ],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "errors": [],
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
-  "target_count": 3,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
