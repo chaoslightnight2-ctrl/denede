@@ -52,7 +52,8 @@
     "yarıiletkenler",
     "davranış",
     "günlükbilim",
-    "algı"
+    "algı",
+    "günlük hayat ve eşyalar"
   ],
   "published": [
     {
@@ -1457,6 +1458,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "47541431062",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261206_021513",
+      "topic": "günlük hayat ve eşyalar",
+      "audience_bucket": "daily_life",
+      "hook_style": "concrete_question",
+      "title": "Türkiye’de Hava Sıcaklığı Neden ±kırk°C Arasında?",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261206_021513_g-nl-k-hayat-ve-e-yalar/final.mp4",
+      "video_id": "ziOW9aFkBzw",
+      "publish_at": "2026-12-06T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "47596592378"
     }
   ]
 }
