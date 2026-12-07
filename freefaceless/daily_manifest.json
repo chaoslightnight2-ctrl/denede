@@ -1,32 +1,8 @@
 [
   {
-    "run_id": "47720741360",
-    "slot": "1900",
-    "niche": "Teknoloji ve icatlar",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-07T19:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-07T16:00:00Z",
-    "video_id": "j_N33rP-mHQ",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261207_001914_yapayzeka/final.mp4",
-    "topic": "yapayzeka",
-    "title": "Yapay zekâ akademik disiplin olarak ne zaman kuruldu?",
-    "narration": "Yapay zekâ nasıl ortaya çıktı hiç merak ettin Yapay zekâ bin dokuz yüz elli altı yılında akademik bir disiplin olarak bilim dünyasına tanıtıldı Günümüzde yapay zekâ sohbet botları ve otonom araçlar gibi birçok alanda kullanılıyor Siz de merak ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-07T16:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "47720741360",
+    "run_id": "47734730468",
     "slot": "2100",
-    "niche": "Günlük hayat ve eşyalar",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "47720741360",
-    "slot": "2300",
-    "niche": "Psikoloji ve insan davranışları",
+    "niche": "Günlük hayatta bilimin açıklamaları",
     "ok": false,
     "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
