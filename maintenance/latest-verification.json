@@ -1,19 +1,19 @@
 {
-  "source_run": "47672466437",
-  "verified_at": "2026-12-06T16:24:46.644357+00:00",
+  "source_run": "47720741360",
+  "verified_at": "2026-12-07T00:27:51.482858+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "jPrRmVBwmCw",
-      "youtube_url": "https://youtu.be/jPrRmVBwmCw",
-      "title": "Yağmur Sabah Kahvemizi Nasıl Etkiler? Hava Farkları",
-      "narration": "Sabah kahveni yağmur gerçekten nasıl etkiler Hava sıcaklık nem ve basınç farklarıyla şekillenir bu farklar yağmur rüzgar ve sıcaklık değişimine yol açar Yıllık sıcaklık farkı genellikle kırk derece civarındadır dünya genelinde Siz de yağmuru seviyor musunuz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-06T20:00:00Z",
+      "video_id": "j_N33rP-mHQ",
+      "youtube_url": "https://youtu.be/j_N33rP-mHQ",
+      "title": "Yapay zekâ akademik disiplin olarak ne zaman kuruldu?",
+      "narration": "Yapay zekâ nasıl ortaya çıktı hiç merak ettin Yapay zekâ bin dokuz yüz elli altı yılında akademik bir disiplin olarak bilim dünyasına tanıtıldı Günümüzde yapay zekâ sohbet botları ve otonom araçlar gibi birçok alanda kullanılıyor Siz de merak ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-07T16:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-06T20:00:00Z",
+        "publishAt": "2026-12-07T16:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,19 +23,28 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 19.266667,
+        "duration": 19.033333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/jPrRmVBwmCw.jpg"
+      "preview": "maintenance/previews/j_N33rP-mHQ.jpg"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 3,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    }
+  ],
   "accepted_count": 1,
   "processed_count": 1,
   "complete": false,
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": true
+  "accepted_complete": false
 }
