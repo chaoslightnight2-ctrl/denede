@@ -1,9 +1,9 @@
 {
-  "run_id": "47596592378",
+  "run_id": "47720741360",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta'",
-  "observed_at": 1796523550.013555,
-  "failed_generation_excerpt": "{\"source_id\":\"68753\",\"title\":\"Neden Dikkatimiz S\u0131n\u0131rl\u0131d\u0131r ve Nas\u0131l \u00c7al\u0131\u015f\u0131r?\",\"description\":\"Dikkat, s\u0131n\u0131rl\u0131 kaynaklar\u0131 en \u00f6nemli uyar\u0131c\u0131lara y\u00f6nlendirir. Bu sayede beyin gereksiz bilgileri filtreler.\",\"hashtags\":{\"primary\":\"dikkat\",\"secondary\":\"psikoloji\"},\"topic\":\"dikkat\",\"tags\":[\"psikoloji\",\"davran\u0131\u015f\",\"bili\u015fsel\",\"alg\u0131\",\"\u00f6\u011frenme\"],\"scenes\":[{\"text\":\"Dikkatinizi ger\u00e7ekten \u00e7eken bir \u015fey var m\u0131?\",\"visual_query\":\"brain focus\"}]}",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
+  "observed_at": 1796602510.0106204,
+  "failed_generation_excerpt": "{\"source_id\":\"7878457\",\"scenes\":[{\"text\":\"1930'larda bilgisayarlar ger\u00e7ekten tamamen ne kadar nadirdi?\",\"visual_query\":\"lab\"},{\"text\":\"O d\u00f6nemde sadece birka\u00e7 bilgisayar bulunuyordu; ger\u00e7ekten b\u00fcy\u00fck odalarda yer al\u0131r ve pahal\u0131yd\u0131.\",\"visual_query\":\"room\"}]}",
   "retry_after": null
 }
