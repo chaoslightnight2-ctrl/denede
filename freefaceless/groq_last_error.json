@@ -1,9 +1,9 @@
 {
-  "run_id": "47720741360",
+  "run_id": "47734730468",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
-  "observed_at": 1796602510.0106204,
-  "failed_generation_excerpt": "{\"source_id\":\"7878457\",\"scenes\":[{\"text\":\"1930'larda bilgisayarlar ger\u00e7ekten tamamen ne kadar nadirdi?\",\"visual_query\":\"lab\"},{\"text\":\"O d\u00f6nemde sadece birka\u00e7 bilgisayar bulunuyordu; ger\u00e7ekten b\u00fcy\u00fck odalarda yer al\u0131r ve pahal\u0131yd\u0131.\",\"visual_query\":\"room\"}]}",
+  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1796610429.9695692,
+  "failed_generation_excerpt": "",
   "retry_after": null
 }
