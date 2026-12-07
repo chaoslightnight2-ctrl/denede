@@ -1,50 +1,21 @@
 {
-  "source_run": "47720741360",
-  "verified_at": "2026-12-07T00:27:51.482858+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "j_N33rP-mHQ",
-      "youtube_url": "https://youtu.be/j_N33rP-mHQ",
-      "title": "Yapay zekâ akademik disiplin olarak ne zaman kuruldu?",
-      "narration": "Yapay zekâ nasıl ortaya çıktı hiç merak ettin Yapay zekâ bin dokuz yüz elli altı yılında akademik bir disiplin olarak bilim dünyasına tanıtıldı Günümüzde yapay zekâ sohbet botları ve otonom araçlar gibi birçok alanda kullanılıyor Siz de merak ettiniz mi İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-07T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-07T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 19.033333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/j_N33rP-mHQ.jpg"
-    }
-  ],
+  "source_run": "47734730468",
+  "verified_at": "2026-12-07T02:35:51.473310+00:00",
+  "videos": [],
   "errors": [
     {
-      "index": 2,
+      "index": 1,
       "error": "visual_query 2-6 İngilizce kelime olmalı"
     },
     {
-      "index": 3,
+      "index": 2,
       "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
   "accepted_complete": false
 }
