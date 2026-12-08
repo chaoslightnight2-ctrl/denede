@@ -1,11 +1,11 @@
 {
-  "source_run": "47914872198",
-  "verified_at": "2026-12-07T21:03:53.380630+00:00",
+  "source_run": "48006800350",
+  "verified_at": "2026-12-08T07:15:50.422672+00:00",
   "videos": [],
   "errors": [
     {
       "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "error": "No described asset matches scene 3: home wiring"
     },
     {
       "index": 2,
