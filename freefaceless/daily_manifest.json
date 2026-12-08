@@ -12,5 +12,22 @@
     "niche": "Teknoloji ve icatlar",
     "ok": false,
     "error": "visual_query 2-6 İngilizce kelime olmalı"
+  },
+  {
+    "run_id": "48142710234",
+    "slot": "2300",
+    "niche": "Günlük hayat ve eşyalar",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-09T23:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-09T20:00:00Z",
+    "video_id": "QsPpnWG2H5I",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261208_194315_g-nl-k-hayat-ve-e-yalar/final.mp4",
+    "topic": "günlük hayat ve eşyalar",
+    "title": "Hava Neden Değişir? Basınç, Sıcaklık ve Nem",
+    "narration": "Sabahları aniden yağmur yağmasının nedeni nedir Hava bölgesel basınç sıcaklık ve nem farklılıkları nedeniyle sürekli değişir gün içinde ve mevsimsel olarak Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir Havanı kontrol ediyorsun mu İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-09T20:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
