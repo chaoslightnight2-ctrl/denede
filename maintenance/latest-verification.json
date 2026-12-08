@@ -1,21 +1,50 @@
 {
-  "source_run": "48006800350",
-  "verified_at": "2026-12-08T07:15:50.422672+00:00",
-  "videos": [],
+  "source_run": "48142710234",
+  "verified_at": "2026-12-08T20:01:20.224324+00:00",
+  "videos": [
+    {
+      "index": 3,
+      "video_id": "QsPpnWG2H5I",
+      "youtube_url": "https://youtu.be/QsPpnWG2H5I",
+      "title": "Hava Neden Değişir? Basınç, Sıcaklık ve Nem",
+      "narration": "Sabahları aniden yağmur yağmasının nedeni nedir Hava bölgesel basınç sıcaklık ve nem farklılıkları nedeniyle sürekli değişir gün içinde ve mevsimsel olarak Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir Havanı kontrol ediyorsun mu İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-09T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-09T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 20.133333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/QsPpnWG2H5I.jpg"
+    }
+  ],
   "errors": [
     {
       "index": 1,
-      "error": "No described asset matches scene 3: home wiring"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     },
     {
       "index": 2,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
-  "target_count": 2,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
