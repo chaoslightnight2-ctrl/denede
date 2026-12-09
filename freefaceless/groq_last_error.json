@@ -3,7 +3,7 @@
   "http_status": 400,
   "code": "json_validate_failed",
   "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1796855950.8225217,
+  "observed_at": 1796856190.0005264,
   "failed_generation_excerpt": "",
   "retry_after": null
 }
