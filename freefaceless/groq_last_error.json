@@ -2,8 +2,8 @@
   "run_id": "48419842254",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
-  "observed_at": 1796855230.0534678,
-  "failed_generation_excerpt": "{\"source_id\":\"23416874\",\"scenes\":[{\"text\":\"Kar\u0131n a\u011fr\u0131s\u0131 da bir duyudur, \u015fa\u015f\u0131rd\u0131n m\u0131?\",\"visual_query\":\"kitchen table\"},{\"text\":\"Evet, i\u00e7 organlar\u0131m\u0131zdan gelen i\u00e7sel duyular, interoception, be\u015f temel duyu d\u0131\u015f\u0131nda bir sistemdir.\",\"visual_query\":\"human body\"},{\"text\":\"G\u00f6rme, i\u015fitme, dokunma, tat ve koku be\u015f temel duyu olarak bilinir.\",\"visual_query\":\"eye ear hand\"}]}",
+  "message": "Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1796855472.033255,
+  "failed_generation_excerpt": "max completion tokens reached before generating a valid document",
   "retry_after": null
 }
