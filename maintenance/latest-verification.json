@@ -1,21 +1,17 @@
 {
-  "source_run": "48419842254",
-  "verified_at": "2026-12-09T22:47:47.309629+00:00",
+  "source_run": "48512583405",
+  "verified_at": "2026-12-10T09:27:48.802600+00:00",
   "videos": [],
   "errors": [
     {
       "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    },
-    {
-      "index": 2,
       "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
     }
   ],
   "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
-  "target_count": 2,
+  "target_count": 1,
   "published_count": 0,
   "accepted_complete": false
 }
