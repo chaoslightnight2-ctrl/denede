@@ -1,17 +1,50 @@
 {
-  "source_run": "48767144714",
-  "verified_at": "2026-12-11T11:00:13.311953+00:00",
-  "videos": [],
+  "source_run": "48905993468",
+  "verified_at": "2026-12-12T00:56:52.352425+00:00",
+  "videos": [
+    {
+      "index": 3,
+      "video_id": "WUYGXSlw8wY",
+      "youtube_url": "https://youtu.be/WUYGXSlw8wY",
+      "title": "Neden Sabahları Gökyüzü Gri Olur? Güneş Açısı Açıklıyor",
+      "narration": "Sabahları neden gökyüzü gri ve soğuk olur Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-12T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-12T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 18.5,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/WUYGXSlw8wY.jpg"
+    }
+  ],
   "errors": [
     {
       "index": 1,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
