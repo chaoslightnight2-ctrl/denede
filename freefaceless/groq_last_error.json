@@ -2,8 +2,8 @@
   "run_id": "48905993468",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1797036430.823591,
-  "failed_generation_excerpt": "",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
+  "observed_at": 1797036670.7726185,
+  "failed_generation_excerpt": "{\"source_id\":\"79425\",\"scenes\":[{\"text\":\"Evdeki cihazlar ger\u00e7ekten i\u015fimizi ne kadar kolayla\u015ft\u0131r\u0131yor?\",\"visual_query\":\"kitchen appliances\"},{\"text\":\"Domestik teknoloji, ev i\u015flerine harcanan zaman\u0131 azalt\u0131yor, ama bu iddian\u0131n kan\u0131tlar\u0131 h\u00e2l\u00e2 tart\u0131\u015fmal\u0131.\",\"visual_query\":\"living room clock\"},{\"text\":\"Ayr\u0131ca ev otomasyonu enerji tasarrufu ve kendi kendine yeterlilik sa\u011flar.\",\"visual_query\":\"smart home panel\"}]}",
   "retry_after": null
 }
