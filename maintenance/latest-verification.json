@@ -1,46 +1,25 @@
 {
-  "source_run": "48965598244",
-  "verified_at": "2026-12-12T11:15:56.069630+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "og5C8d4FJyY",
-      "youtube_url": "https://youtu.be/og5C8d4FJyY",
-      "title": "Ev teknolojisi: İş Yükünü Azaltan Gerçek",
-      "narration": "Evdeki zaman tasarrufu nasıl gerçekten mümkün olabilir sıkça Domestic technology ev işlerini azaltarak zaman kazandırıyor ancak bu iddia gerçekten bilimsel olarak tamamen tartışmalı Ayrıca ev otomasyonu enerji verimliliği ve öz yeterlilik hedefliyor sürdürülebilirlik günlük yaşamı iyileştiriyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-12T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-12T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 22.933333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/og5C8d4FJyY.jpg"
-    }
-  ],
+  "source_run": "49037949999",
+  "verified_at": "2026-12-12T23:39:41.510972+00:00",
+  "videos": [],
   "errors": [
     {
+      "index": 1,
+      "error": "No described asset matches scene 2: object recognition"
+    },
+    {
       "index": 2,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 3,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 2,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
