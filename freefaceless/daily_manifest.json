@@ -1,32 +1,18 @@
 [
   {
-    "run_id": "48905993468",
+    "run_id": "48965598244",
     "slot": "1900",
-    "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "48905993468",
-    "slot": "2100",
-    "niche": "Teknoloji ve icatlar",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "48905993468",
-    "slot": "2300",
     "niche": "Günlük hayat ve eşyalar",
     "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-12T23:00:00+03:00",
+    "scheduled_publish_at_turkey": "2026-12-12T19:00:00+03:00",
     "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-12T20:00:00Z",
-    "video_id": "WUYGXSlw8wY",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261212_005515_g-nl-k-hayat/final.mp4",
-    "topic": "günlük hayat",
-    "title": "Neden Sabahları Gökyüzü Gri Olur? Güneş Açısı Açıklıyor",
-    "narration": "Sabahları neden gökyüzü gri ve soğuk olur Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-12T20:00:00Z",
+    "scheduled_publish_at_utc": "2026-12-12T16:00:00Z",
+    "video_id": "og5C8d4FJyY",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261212_110315_g-nl-k-hayat-ve-e-yalar/final.mp4",
+    "topic": "günlük hayat ve eşyalar",
+    "title": "Ev teknolojisi: İş Yükünü Azaltan Gerçek",
+    "narration": "Evdeki zaman tasarrufu nasıl gerçekten mümkün olabilir sıkça Domestic technology ev işlerini azaltarak zaman kazandırıyor ancak bu iddia gerçekten bilimsel olarak tamamen tartışmalı Ayrıca ev otomasyonu enerji verimliliği ve öz yeterlilik hedefliyor sürdürülebilirlik günlük yaşamı iyileştiriyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-12T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
   }
