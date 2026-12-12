@@ -2,8 +2,8 @@
   "run_id": "49037949999",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1797118270.1782956,
-  "failed_generation_excerpt": "",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
+  "observed_at": 1797118510.0702813,
+  "failed_generation_excerpt": "{\"source_id\":\"19644137\",\"scenes\":[{\"text\":\"\u0130lk cep telefonu ne zaman ortaya \u00e7\u0131kt\u0131?\",\"visual_query\":\"old phone\"},{\"text\":\"1973'te, Martin Cooper taraf\u0131ndan New York'ta iki kilograml\u0131k bir cihazla ilk kez g\u00f6sterildi.\",\"visual_query\":\"city street\"},{\"text\":\"\u0130lk el telefonunun a\u011f\u0131rl\u0131\u011f\u0131 d\u00f6rt bu\u00e7uk pounddu ve b\u00fcy\u00fck bir devrimdi.\",\"visual_query\":\"hand holding\"}]}",
   "retry_after": null
 }
