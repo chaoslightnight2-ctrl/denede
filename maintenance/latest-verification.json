@@ -1,19 +1,19 @@
 {
-  "source_run": "48905993468",
-  "verified_at": "2026-12-12T00:56:52.352425+00:00",
+  "source_run": "48965598244",
+  "verified_at": "2026-12-12T11:15:56.069630+00:00",
   "videos": [
     {
-      "index": 3,
-      "video_id": "WUYGXSlw8wY",
-      "youtube_url": "https://youtu.be/WUYGXSlw8wY",
-      "title": "Neden Sabahları Gökyüzü Gri Olur? Güneş Açısı Açıklıyor",
-      "narration": "Sabahları neden gökyüzü gri ve soğuk olur Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-12T20:00:00Z",
+      "index": 1,
+      "video_id": "og5C8d4FJyY",
+      "youtube_url": "https://youtu.be/og5C8d4FJyY",
+      "title": "Ev teknolojisi: İş Yükünü Azaltan Gerçek",
+      "narration": "Evdeki zaman tasarrufu nasıl gerçekten mümkün olabilir sıkça Domestic technology ev işlerini azaltarak zaman kazandırıyor ancak bu iddia gerçekten bilimsel olarak tamamen tartışmalı Ayrıca ev otomasyonu enerji verimliliği ve öz yeterlilik hedefliyor sürdürülebilirlik günlük yaşamı iyileştiriyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-12T16:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-12T20:00:00Z",
+        "publishAt": "2026-12-12T16:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,28 +23,24 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 18.5,
+        "duration": 22.933333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/WUYGXSlw8wY.jpg"
+      "preview": "maintenance/previews/og5C8d4FJyY.jpg"
     }
   ],
   "errors": [
     {
-      "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    },
-    {
       "index": 2,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
     }
   ],
   "accepted_count": 1,
   "processed_count": 1,
   "complete": false,
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
   "accepted_complete": false
 }
