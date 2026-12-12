@@ -5,5 +5,12 @@
     "niche": "Psikoloji ve insan davranışları",
     "ok": false,
     "error": "No described asset matches scene 2: object recognition"
+  },
+  {
+    "run_id": "49037949999",
+    "slot": "2100",
+    "niche": "Günlük hayatta bilimin açıklamaları",
+    "ok": false,
+    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
