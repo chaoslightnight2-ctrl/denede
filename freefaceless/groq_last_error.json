@@ -2,8 +2,8 @@
   "run_id": "49037949999",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1797117551.3023396,
-  "failed_generation_excerpt": "",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'tags'",
+  "observed_at": 1797117789.987951,
+  "failed_generation_excerpt": "{\"source_id\":\"9550\",\"scenes\":[{\"text\":\"Bir telde ak\u0131m ge\u00e7ince ne olur?\",\"visual_query\":\"wire\"},{\"text\":\"Ak\u0131m hareket etti\u011finde \u00e7evresinde g\u00fc\u00e7l\u00fc manyetik alan olu\u015fur ve bu alan ak\u0131ma dik y\u00f6nl\u00fcd\u00fcr.\",\"visual_query\":\"mag\"},{\"text\":\"Manyetik alan, telin etraf\u0131nda dairesel \u00e7izgiler \u015feklinde g\u00fc\u00e7l\u00fc ve g\u00f6r\u00fcn\u00fcr yay\u0131l\u0131r.\",\"visual_query\":\"coil\"}],\"closing_question\":\"Siz de manyetik g\u00f6rd\u00fcn\u00fcz m\u00fc?\",\"closing_visual_query\":\"lab\",\"cta\":\"\u0130lgin\u00e7 Ger\u00e7ekler kanal\u0131na abone ol\",\"topic\":\"elektrik\",\"title\":\"Elektrik ak\u0131m\u0131 telde manyetik alan olu\u015fturur mu?\",\"description\":\"Bir telde ak\u0131m ge\u00e7ti\u011finde \u00e7evresinde manyetik alan olu\u015fur. Bu alan ak\u0131ma dik olarak yay\u0131l\u0131r.\",\"hashtags\":{\"primary\":\"elektrik\",\"secondary\":\"manyetizma\"}}",
   "retry_after": null
 }
