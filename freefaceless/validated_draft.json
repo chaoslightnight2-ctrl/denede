@@ -1,47 +1,47 @@
 {
   "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-08T19:43:13.075277+00:00",
+  "saved_at": "2026-12-12T00:55:14.293062+00:00",
   "data": {
     "source_id": "33978",
     "scenes": [
       {
-        "text": "Sabahları aniden yağmur yağmasının nedeni nedir",
-        "visual_query": "rainy street"
+        "text": "Sabahları neden gökyüzü gri ve soğuk olur",
+        "visual_query": "morning sky"
       },
       {
-        "text": "Hava bölgesel basınç sıcaklık ve nem farklılıkları nedeniyle sürekli değişir gün içinde ve mevsimsel olarak",
-        "visual_query": "weather map"
+        "text": "Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir",
+        "visual_query": "sun angle"
       },
       {
-        "text": "Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir",
-        "visual_query": "digital thermometer"
+        "text": "Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen",
+        "visual_query": "temperature chart"
       },
       {
-        "text": "Havanı kontrol ediyorsun mu İlginç Gerçekler kanalına abone ol",
-        "visual_query": "cloudy sky"
+        "text": "Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+        "visual_query": "sunset sky"
       }
     ],
-    "closing_question": "Havanı kontrol ediyorsun mu?",
-    "closing_visual_query": "cloudy sky",
+    "closing_question": "Siz de fark ettiniz mi?",
+    "closing_visual_query": "sunset sky",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "günlük hayat ve eşyalar",
-    "title": "Hava Neden Değişir? Basınç, Sıcaklık ve Nem",
-    "description": "Hava, bölgesel basınç, sıcaklık ve nem farklılıklarıyla şekillenir. Bu faktörler günlük ve mevsimsel hava değişimlerini belirler.\n\n#shorts #hava #meteoroloji",
+    "topic": "günlük hayat",
+    "title": "Neden Sabahları Gökyüzü Gri Olur? Güneş Açısı Açıklıyor",
+    "description": "Gökyüzünün sabahları gri görünmesinin nedeni, güneş ışınlarının açıları ve Dünya ekseninin eğimidir. Bu durum sıcaklık farkları yaratarak hava koşullarını etkiler.\n\n#shorts #hava #iklim",
     "hashtags": {
       "primary": "hava",
-      "secondary": "meteoroloji"
+      "secondary": "iklim"
     },
     "tags": [
-      "hava durumu",
-      "basınç",
+      "hava",
+      "iklim",
+      "güneş",
       "sıcaklık",
-      "nem",
-      "günlük hava"
+      "gökyüzü"
     ],
-    "spoken_text": "Sabahları aniden yağmur yağmasının nedeni nedir Hava bölgesel basınç sıcaklık ve nem farklılıkları nedeniyle sürekli değişir gün içinde ve mevsimsel olarak Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir Havanı kontrol ediyorsun mu İlginç Gerçekler kanalına abone ol",
-    "full_text": "Sabahları aniden yağmur yağmasının nedeni nedir Hava bölgesel basınç sıcaklık ve nem farklılıkları nedeniyle sürekli değişir gün içinde ve mevsimsel olarak Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir Havanı kontrol ediyorsun mu İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Sabahları aniden yağmur yağmasının nedeni nedir. Hava bölgesel basınç sıcaklık ve nem farklılıkları nedeniyle sürekli değişir gün içinde ve mevsimsel olarak. Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir. Havanı kontrol ediyorsun mu İlginç Gerçekler kanalına abone ol.",
+    "spoken_text": "Sabahları neden gökyüzü gri ve soğuk olur Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Sabahları neden gökyüzü gri ve soğuk olur Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Sabahları neden gökyüzü gri ve soğuk olur. Güneş ışınlarının açıları ve Dünya ekseninin eğimi sıcaklık farkları oluşturur Bu da hava akımlarını yönlendirir. Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen. Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol.",
     "audience_bucket": "daily_life",
     "hook_style": "concrete_question",
     "reference_source": {
@@ -54,34 +54,34 @@
       "source_id": "33978",
       "scenes": [
         {
-          "text": "Sabahları aniden yağmur yağmasının nedeni nedir?",
-          "visual_query": "rainy street"
+          "text": "Sabahları neden gökyüzü gri ve soğuk olur?",
+          "visual_query": "morning sky"
         },
         {
-          "text": "Hava, bölgesel basınç, sıcaklık ve nem farklılıkları nedeniyle sürekli değişir, gün içinde ve mevsimsel olarak.",
-          "visual_query": "weather map"
+          "text": "Güneş ışınlarının açıları ve Dünya ekseninin eğimi, sıcaklık farkları oluşturur. Bu da hava akımlarını yönlendirir.",
+          "visual_query": "sun angle"
         },
         {
-          "text": "Dünya yüzeyinde sıcaklık genellikle kırk derece civarında değişir.",
-          "visual_query": "digital thermometer"
+          "text": "Yıllık sıcaklık farkı genellikle kırk derece civarındadır ve bazen.",
+          "visual_query": "temperature chart"
         }
       ],
-      "closing_question": "Havanı kontrol ediyorsun mu?",
-      "closing_visual_query": "cloudy sky",
+      "closing_question": "Siz de fark ettiniz mi?",
+      "closing_visual_query": "sunset sky",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "günlük hayat ve eşyalar",
-      "title": "Hava Neden Değişir? Basınç, Sıcaklık ve Nem",
-      "description": "Hava, bölgesel basınç, sıcaklık ve nem farklılıklarıyla şekillenir. Bu faktörler günlük ve mevsimsel hava değişimlerini belirler.",
+      "topic": "günlük hayat",
+      "title": "Neden Sabahları Gökyüzü Gri Olur? Güneş Açısı Açıklıyor",
+      "description": "Gökyüzünün sabahları gri görünmesinin nedeni, güneş ışınlarının açıları ve Dünya ekseninin eğimidir. Bu durum sıcaklık farkları yaratarak hava koşullarını etkiler.",
       "hashtags": {
         "primary": "hava",
-        "secondary": "meteoroloji"
+        "secondary": "iklim"
       },
       "tags": [
-        "hava durumu",
-        "basınç",
+        "hava",
+        "iklim",
+        "güneş",
         "sıcaklık",
-        "nem",
-        "günlük hava"
+        "gökyüzü"
       ]
     },
     "generation_mode": "prompt_first_v1"
