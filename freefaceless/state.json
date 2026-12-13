@@ -1549,6 +1549,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "48965598244",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261213_090715",
+      "topic": "dikkat",
+      "audience_bucket": "human_behavior",
+      "hook_style": "direct_change",
+      "title": "Dikkat Tek Süreç Değil mi? – Seçici ve Bölünmüş Dikkat",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261213_090715_dikkat/final.mp4",
+      "video_id": "qsiEOz4pP8M",
+      "publish_at": "2026-12-13T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "49090089284"
     }
   ]
 }
