@@ -1562,6 +1562,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "49090089284",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261213_225115",
+      "topic": "günlük hayat ve eşyalar",
+      "audience_bucket": "daily_life",
+      "hook_style": "concrete_question",
+      "title": "Telefonların Kalbinde Hangi Madde? Silikon!",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261213_225115_g-nl-k-hayat-ve-e-yalar/final.mp4",
+      "video_id": "rE_3NuSfDxc",
+      "publish_at": "2026-12-14T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "49174867655"
     }
   ]
 }
