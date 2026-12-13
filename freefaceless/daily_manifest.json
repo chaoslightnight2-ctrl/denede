@@ -1,33 +1,19 @@
 [
   {
-    "run_id": "49090089284",
+    "run_id": "49174867655",
     "slot": "1900",
-    "niche": "Psikoloji ve insan davranışları",
+    "niche": "Günlük hayat ve eşyalar",
     "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-13T19:00:00+03:00",
+    "scheduled_publish_at_turkey": "2026-12-14T19:00:00+03:00",
     "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-13T16:00:00Z",
-    "video_id": "qsiEOz4pP8M",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261213_090715_dikkat/final.mp4",
-    "topic": "dikkat",
-    "title": "Dikkat Tek Süreç Değil mi? – Seçici ve Bölünmüş Dikkat",
-    "narration": "Dikkat neden sadece bir beyin bölgesi mi Hayır dikkat seçici sürdürülebilir bölünmüş ve yönlendirme gibi birçok süreç içerir psikolojik günlük yaşamda önemlidir Bu süreçler frontal parietal ve subkortikal beyin bölgelerinde dağıtılmıştır ve öğrenmeye yardımcıdır Siz hangi dikkatinizi test edersiniz İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-13T16:00:00Z",
+    "scheduled_publish_at_utc": "2026-12-14T16:00:00Z",
+    "video_id": "rE_3NuSfDxc",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261213_225115_g-nl-k-hayat-ve-e-yalar/final.mp4",
+    "topic": "günlük hayat ve eşyalar",
+    "title": "Telefonların Kalbinde Hangi Madde? Silikon!",
+    "narration": "Telefonlarımızın kalbinde gizli bir madde var Bu madde silikondur günlük elektronik devrelerin çoğunu üretmekte kritik bir rol oynar İkinci yaygın yarı iletken gallium arsenide lazer diyot ve güneş hücrelerinde kullanılır Siz de silikonu biliyor musunuz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-14T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "49090089284",
-    "slot": "2100",
-    "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": false,
-    "error": "No described asset matches scene 1: static charge"
-  },
-  {
-    "run_id": "49090089284",
-    "slot": "2300",
-    "niche": "Teknoloji ve icatlar",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
