@@ -1,23 +1,48 @@
 {
-  "source_run": "49037949999",
-  "verified_at": "2026-12-12T23:39:41.510972+00:00",
-  "videos": [],
-  "errors": [
+  "source_run": "49090089284",
+  "verified_at": "2026-12-13T09:27:47.674203+00:00",
+  "videos": [
     {
       "index": 1,
-      "error": "No described asset matches scene 2: object recognition"
-    },
+      "video_id": "qsiEOz4pP8M",
+      "youtube_url": "https://youtu.be/qsiEOz4pP8M",
+      "title": "Dikkat Tek Süreç Değil mi? – Seçici ve Bölünmüş Dikkat",
+      "narration": "Dikkat neden sadece bir beyin bölgesi mi Hayır dikkat seçici sürdürülebilir bölünmüş ve yönlendirme gibi birçok süreç içerir psikolojik günlük yaşamda önemlidir Bu süreçler frontal parietal ve subkortikal beyin bölgelerinde dağıtılmıştır ve öğrenmeye yardımcıdır Siz hangi dikkatinizi test edersiniz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-13T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-13T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 23.066667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/qsiEOz4pP8M.jpg"
+    }
+  ],
+  "errors": [
     {
       "index": 2,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "error": "No described asset matches scene 1: static charge"
     },
     {
       "index": 3,
       "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
   "target_count": 3,
   "published_count": 0,
