@@ -1,23 +1,19 @@
 [
   {
-    "run_id": "49037949999",
+    "run_id": "49090089284",
     "slot": "1900",
     "niche": "Psikoloji ve insan davranışları",
-    "ok": false,
-    "error": "No described asset matches scene 2: object recognition"
-  },
-  {
-    "run_id": "49037949999",
-    "slot": "2100",
-    "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "49037949999",
-    "slot": "2300",
-    "niche": "Teknoloji ve icatlar",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-13T19:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-13T16:00:00Z",
+    "video_id": "qsiEOz4pP8M",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261213_090715_dikkat/final.mp4",
+    "topic": "dikkat",
+    "title": "Dikkat Tek Süreç Değil mi? – Seçici ve Bölünmüş Dikkat",
+    "narration": "Dikkat neden sadece bir beyin bölgesi mi Hayır dikkat seçici sürdürülebilir bölünmüş ve yönlendirme gibi birçok süreç içerir psikolojik günlük yaşamda önemlidir Bu süreçler frontal parietal ve subkortikal beyin bölgelerinde dağıtılmıştır ve öğrenmeye yardımcıdır Siz hangi dikkatinizi test edersiniz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-13T16:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
