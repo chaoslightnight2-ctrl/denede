@@ -1,46 +1,17 @@
 {
-  "source_run": "49174867655",
-  "verified_at": "2026-12-13T23:03:48.017498+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "rE_3NuSfDxc",
-      "youtube_url": "https://youtu.be/rE_3NuSfDxc",
-      "title": "Telefonların Kalbinde Hangi Madde? Silikon!",
-      "narration": "Telefonlarımızın kalbinde gizli bir madde var Bu madde silikondur günlük elektronik devrelerin çoğunu üretmekte kritik bir rol oynar İkinci yaygın yarı iletken gallium arsenide lazer diyot ve güneş hücrelerinde kullanılır Siz de silikonu biliyor musunuz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-14T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-14T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 19.566667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/rE_3NuSfDxc.jpg"
-    }
-  ],
+  "source_run": "49253629056",
+  "verified_at": "2026-12-14T09:35:47.361554+00:00",
+  "videos": [],
   "errors": [
     {
-      "index": 2,
+      "index": 1,
       "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
     }
   ],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 2,
+  "target_count": 1,
   "published_count": 0,
   "accepted_complete": false
 }
