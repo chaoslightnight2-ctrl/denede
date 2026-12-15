@@ -1,8 +1,8 @@
 [
   {
-    "run_id": "49253629056",
-    "slot": "2100",
-    "niche": "Günlük hayat ve eşyalar",
+    "run_id": "49456112286",
+    "slot": "1900",
+    "niche": "Teknoloji ve icatlar",
     "ok": false,
     "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
   }
