@@ -32,5 +32,22 @@
     "publish_at": "2026-12-16T18:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "49763896330",
+    "slot": "2300",
+    "niche": "Günlük hayat ve eşyalar",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-16T23:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-16T20:00:00Z",
+    "video_id": "6zmNcZZH5Gw",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261216_094315_g-nl-k-hayat-ve-e-yalar/final.mp4",
+    "topic": "günlük hayat ve eşyalar",
+    "title": "Ev Teknolojisi İş Yükümüzü Azalttı mı? Kanıtlar Belirsiz",
+    "narration": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Uzmanlar ev teknolojisinin temizlik süresini azalttığını iddia ediyor ama kanıtlar henüz yetersiz Domestik teknoloji aynı zamanda enerji verimliliği ve öz yeterlilik amaçlar Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-16T20:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
