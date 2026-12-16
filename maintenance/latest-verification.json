@@ -1,21 +1,97 @@
 {
-  "source_run": "49705657490",
-  "verified_at": "2026-12-16T03:15:47.421296+00:00",
-  "videos": [],
-  "errors": [
+  "source_run": "49763896330",
+  "verified_at": "2026-12-16T09:44:42.290795+00:00",
+  "videos": [
     {
       "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "video_id": "bzxcfhBiak4",
+      "youtube_url": "https://youtu.be/bzxcfhBiak4",
+      "title": "Su neden evimizdeki en önemli çözücüdür?",
+      "narration": "Su neden cam gibi şeffaf olur Su polar molekül yapısı ve güçlü hidrojen bağları sayesinde şeffaf görünür ve ışığı geçirir Su tüm canlıların içinde çözücü olarak bulunur ve hayatı destekler Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-16T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-16T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 17.833333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/bzxcfhBiak4.jpg"
     },
     {
       "index": 2,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "video_id": "z3H_YkJ9bcg",
+      "youtube_url": "https://youtu.be/z3H_YkJ9bcg",
+      "title": "İnternet Ağları Nasıl Bağlanır? TCP/IP Tek Çözüm!",
+      "narration": "İnternet ağları gerçekten nasıl birbiriyle bağlanır TCP IP protokolü farklı ağları tek bir sistemde birleştirerek veri paketlerini yönlendirir ve iletişimi sağlar Bu protokol internetin küresel ölçeğe ulaşmasını mümkün kılar Siz de interneti nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-16T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-16T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 20.1,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/z3H_YkJ9bcg.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "6zmNcZZH5Gw",
+      "youtube_url": "https://youtu.be/6zmNcZZH5Gw",
+      "title": "Ev Teknolojisi İş Yükümüzü Azalttı mı? Kanıtlar Belirsiz",
+      "narration": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Uzmanlar ev teknolojisinin temizlik süresini azalttığını iddia ediyor ama kanıtlar henüz yetersiz Domestik teknoloji aynı zamanda enerji verimliliği ve öz yeterlilik amaçlar Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-16T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-16T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 19.966667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/6zmNcZZH5Gw.jpg"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "errors": [],
+  "accepted_count": 3,
+  "processed_count": 3,
   "complete": false,
-  "target_count": 2,
+  "target_count": 3,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
