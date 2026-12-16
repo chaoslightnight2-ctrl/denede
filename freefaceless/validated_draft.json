@@ -1,88 +1,88 @@
 {
-  "focus": "Teknoloji ve icatlar",
+  "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-16T09:39:12.840139+00:00",
+  "saved_at": "2026-12-16T09:43:14.113111+00:00",
   "data": {
-    "source_id": "14539",
+    "source_id": "79425",
     "scenes": [
       {
-        "text": "İnternet ağları gerçekten nasıl birbiriyle bağlanır",
-        "visual_query": "computer network diagram"
+        "text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır",
+        "visual_query": "washing machine"
       },
       {
-        "text": "TCP IP protokolü farklı ağları tek bir sistemde birleştirerek veri paketlerini yönlendirir ve iletişimi sağlar",
-        "visual_query": "router cables"
+        "text": "Uzmanlar ev teknolojisinin temizlik süresini azalttığını iddia ediyor ama kanıtlar henüz yetersiz",
+        "visual_query": "home appliances"
       },
       {
-        "text": "Bu protokol internetin küresel ölçeğe ulaşmasını mümkün kılar",
-        "visual_query": "global map"
+        "text": "Domestik teknoloji aynı zamanda enerji verimliliği ve öz yeterlilik amaçlar",
+        "visual_query": "solar panel"
       },
       {
-        "text": "Siz de interneti nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-        "visual_query": "smartphone screen"
+        "text": "Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+        "visual_query": "living room"
       }
     ],
-    "closing_question": "Siz de interneti nasıl kullanıyorsunuz?",
-    "closing_visual_query": "smartphone screen",
+    "closing_question": "Siz de zaman kazandınız mı?",
+    "closing_visual_query": "living room",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "title": "İnternet Ağları Nasıl Bağlanır? TCP/IP Tek Çözüm!",
-    "description": "İnternet, TCP/IP protokolü sayesinde farklı ağları tek bir çatı altında birleştirir. Bu sayede veri paketleri yönlendirilerek küresel iletişim sağlanır.\n\n#shorts #internet #teknoloji",
+    "topic": "günlük hayat ve eşyalar",
+    "title": "Ev Teknolojisi İş Yükümüzü Azalttı mı? Kanıtlar Belirsiz",
+    "description": "Evdeki teknolojik cihazların iş yükünü azalttığı iddia edilir. Ancak bu azalma bilimsel olarak kanıtlanmamıştır.\n\n#shorts #evteknolojisi #günlükhayat",
     "hashtags": {
-      "primary": "internet",
-      "secondary": "teknoloji"
+      "primary": "evteknolojisi",
+      "secondary": "günlükhayat"
     },
     "tags": [
-      "internet",
-      "tcpip",
-      "ağ",
-      "bağlantı",
-      "teknoloji"
+      "ev",
+      "teknoloji",
+      "evappliance",
+      "zaman",
+      "verimlilik"
     ],
-    "topic": "teknoloji ve icatlar",
-    "spoken_text": "İnternet ağları gerçekten nasıl birbiriyle bağlanır TCP IP protokolü farklı ağları tek bir sistemde birleştirerek veri paketlerini yönlendirir ve iletişimi sağlar Bu protokol internetin küresel ölçeğe ulaşmasını mümkün kılar Siz de interneti nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-    "full_text": "İnternet ağları gerçekten nasıl birbiriyle bağlanır TCP IP protokolü farklı ağları tek bir sistemde birleştirerek veri paketlerini yönlendirir ve iletişimi sağlar Bu protokol internetin küresel ölçeğe ulaşmasını mümkün kılar Siz de interneti nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
-    "tts_text": "İnternet ağları gerçekten nasıl birbiriyle bağlanır. TCP IP protokolü farklı ağları tek bir sistemde birleştirerek veri paketlerini yönlendirir ve iletişimi sağlar. Bu protokol internetin küresel ölçeğe ulaşmasını mümkün kılar. Siz de interneti nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "technology_science",
+    "spoken_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Uzmanlar ev teknolojisinin temizlik süresini azalttığını iddia ediyor ama kanıtlar henüz yetersiz Domestik teknoloji aynı zamanda enerji verimliliği ve öz yeterlilik amaçlar Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+    "full_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Uzmanlar ev teknolojisinin temizlik süresini azalttığını iddia ediyor ama kanıtlar henüz yetersiz Domestik teknoloji aynı zamanda enerji verimliliği ve öz yeterlilik amaçlar Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır. Uzmanlar ev teknolojisinin temizlik süresini azalttığını iddia ediyor ama kanıtlar henüz yetersiz. Domestik teknoloji aynı zamanda enerji verimliliği ve öz yeterlilik amaçlar. Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
     "hook_style": "concrete_question",
     "reference_source": {
-      "id": "14539",
-      "title": "Internet",
-      "url": "https://en.wikipedia.org/wiki/Internet",
-      "text": "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing. Most traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites. The internet has enabled and accelerated new forms of personal interaction through instant messaging, internet forums, and social networking services. Online shopping has also grown to occupy a significant market across industries, enabling firms to extend brick and mortar presences to serve larger markets. Business-to-business and financial services on the internet affect supply chains across entire industries. The origins of the internet date back to research that enabled the time-sharing of computer resources, the development of packet switching, and the design of computer networks for data communication."
+      "id": "79425",
+      "title": "Domestic technology",
+      "url": "https://en.wikipedia.org/wiki/Domestic_technology",
+      "text": "Domestic technology is the incorporation of applied science into the home. There are multiple aspects of domestic technology. On one level, there are home appliances, home automation and other devices commonly used in the home, such as clothes dryers and washing machines. On another level, domestic technology recognizes the use of applied science to construct homes to achieve a particular goal, such as energy efficiency or self-sufficiency. For more information, read about self-sufficient homes. It has been claimed that domestic technology has led to decreases in the time people spend on household work, although the factual basis of this claim is disputed."
     },
     "raw_groq_package": {
-      "source_id": "14539",
+      "source_id": "79425",
       "scenes": [
         {
-          "text": "İnternet ağları gerçekten nasıl birbiriyle bağlanır?",
-          "visual_query": "computer network diagram"
+          "text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır?",
+          "visual_query": "washing machine"
         },
         {
-          "text": "TCP/IP protokolü, farklı ağları tek bir sistemde birleştirerek, veri paketlerini yönlendirir ve iletişimi sağlar.",
-          "visual_query": "router cables"
+          "text": "Uzmanlar, ev teknolojisinin temizlik süresini azalttığını iddia ediyor, ama kanıtlar henüz yetersiz.",
+          "visual_query": "home appliances"
         },
         {
-          "text": "Bu protokol, internetin küresel ölçeğe ulaşmasını mümkün kılar.",
-          "visual_query": "global map"
+          "text": "Domestik teknoloji aynı zamanda enerji verimliliği ve öz-yeterlilik amaçlar.",
+          "visual_query": "solar panel"
         }
       ],
-      "closing_question": "Siz de interneti nasıl kullanıyorsunuz?",
-      "closing_visual_query": "smartphone screen",
+      "closing_question": "Siz de zaman kazandınız mı?",
+      "closing_visual_query": "living room",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "title": "İnternet Ağları Nasıl Bağlanır? TCP/IP Tek Çözüm!",
-      "description": "İnternet, TCP/IP protokolü sayesinde farklı ağları tek bir çatı altında birleştirir. Bu sayede veri paketleri yönlendirilerek küresel iletişim sağlanır.",
+      "topic": "günlük hayat ve eşyalar",
+      "title": "Ev Teknolojisi İş Yükümüzü Azalttı mı? Kanıtlar Belirsiz",
+      "description": "Evdeki teknolojik cihazların iş yükünü azalttığı iddia edilir. Ancak bu azalma bilimsel olarak kanıtlanmamıştır.",
       "hashtags": {
-        "primary": "internet",
-        "secondary": "teknoloji"
+        "primary": "evteknolojisi",
+        "secondary": "günlükhayat"
       },
       "tags": [
-        "internet",
-        "tcpip",
-        "ağ",
-        "bağlantı",
-        "teknoloji"
-      ],
-      "topic": "teknoloji ve icatlar"
+        "ev",
+        "teknoloji",
+        "evappliance",
+        "zaman",
+        "verimlilik"
+      ]
     },
     "generation_mode": "prompt_first_v1"
   }
