@@ -1,9 +1,9 @@
 [
   {
-    "run_id": "49574031518",
+    "run_id": "49705657490",
     "slot": "1900",
-    "niche": "Teknoloji ve icatlar",
+    "niche": "Günlük hayatta bilimin açıklamaları",
     "ok": false,
-    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
