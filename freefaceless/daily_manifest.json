@@ -1,16 +1,19 @@
 [
   {
-    "run_id": "49705657490",
+    "run_id": "49763896330",
     "slot": "1900",
     "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "49705657490",
-    "slot": "2100",
-    "niche": "Teknoloji ve icatlar",
-    "ok": false,
-    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-16T19:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-16T16:00:00Z",
+    "video_id": "bzxcfhBiak4",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261216_093515_su/final.mp4",
+    "topic": "su",
+    "title": "Su neden evimizdeki en önemli çözücüdür?",
+    "narration": "Su neden cam gibi şeffaf olur Su polar molekül yapısı ve güçlü hidrojen bağları sayesinde şeffaf görünür ve ışığı geçirir Su tüm canlıların içinde çözücü olarak bulunur ve hayatı destekler Siz de suyu nasıl kullanıyorsunuz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-16T16:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
