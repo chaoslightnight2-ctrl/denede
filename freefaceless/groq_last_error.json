@@ -1,9 +1,9 @@
 {
-  "run_id": "49705657490",
+  "run_id": "49763896330",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1797390910.062392,
-  "failed_generation_excerpt": "",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
+  "observed_at": 1797413470.0238347,
+  "failed_generation_excerpt": "{\"source_id\":\"33306\",\"scenes\":[{\"text\":\"Su, neden her yerde ak\u0131\u015fkan bir s\u0131v\u0131d\u0131r?\",\"visual_query\":\"cup\"}]}",
   "retry_after": null
 }
