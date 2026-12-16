@@ -1589,6 +1589,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "49763896330",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261216_093914",
+      "topic": "teknoloji ve icatlar",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "title": "İnternet Ağları Nasıl Bağlanır? TCP/IP Tek Çözüm!",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261216_093914_teknoloji-ve-icatlar/final.mp4",
+      "video_id": "z3H_YkJ9bcg",
+      "publish_at": "2026-12-16T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "49763896330"
     }
   ]
 }
