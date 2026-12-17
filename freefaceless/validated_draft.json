@@ -1,47 +1,47 @@
 {
   "focus": "Teknoloji ve icatlar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-17T00:19:11.949131+00:00",
+  "saved_at": "2026-12-17T01:55:13.128068+00:00",
   "data": {
     "source_id": "19644137",
     "scenes": [
       {
-        "text": "İlk cep telefonu nasıl bir cihazdı",
-        "visual_query": "old phone"
+        "text": "İlk cep telefonu nasıl ortaya çıktı",
+        "visual_query": "phone museum"
       },
       {
-        "text": "Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte New Yorkta iki kilogramlık bir cihazla gösterdi",
-        "visual_query": "martin cooper demo"
+        "text": "Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogramlık cihazla ilk telefonu gösterdi",
+        "visual_query": "old handset"
       },
       {
-        "text": "Cihazın ağırlığı yaklaşık iki kilogram yani dört buçuk pounddu",
-        "visual_query": "heavy handset"
+        "text": "Gösterim New Yorkta yaklaşık iki kilogram ağırlığındaki ilk cihazdı",
+        "visual_query": "new york"
       },
       {
-        "text": "Sizce bugün ne kadar hafif İlginç Gerçekler kanalına abone ol",
-        "visual_query": "question icon"
+        "text": "Siz de denemek ister misiniz İlginç Gerçekler kanalına abone ol",
+        "visual_query": "phone hand"
       }
     ],
-    "closing_question": "Sizce bugün ne kadar hafif?",
-    "closing_visual_query": "question icon",
+    "closing_question": "Siz de denemek ister misiniz?",
+    "closing_visual_query": "phone hand",
     "cta": "İlginç Gerçekler kanalına abone ol",
     "topic": "teknoloji",
-    "title": "İlk Cep Telefonu Ne Zaman ve Kim Tarafından?",
-    "description": "İlk taşınabilir cep telefonu üç Nisan bin dokuz yüz yetmiş üç'te Martin Cooper tarafından gösterildi. Cihaz iki kilogram ağırlığındaydı.\n\n#shorts #teknoloji #ceptelefonu",
+    "title": "Martin Cooper'ın 1973'te gösterdiği ilk cep telefonu",
+    "description": "1973'te Martin Cooper, ilk taşınabilir cep telefonunu tanıttı. Cihaz iki kilogram ağırlığındaydı.\n\n#shorts #teknoloji #ceptelefonu",
     "hashtags": {
       "primary": "teknoloji",
       "secondary": "ceptelefonu"
     },
     "tags": [
-      "cep telefonu",
-      "mobil iletişim",
-      "tarih",
-      "icad",
-      "martin cooper"
+      "mobiltelefon",
+      "ilktelefon",
+      "martincooper",
+      "teknoloji",
+      "icatlar"
     ],
-    "spoken_text": "İlk cep telefonu nasıl bir cihazdı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte New Yorkta iki kilogramlık bir cihazla gösterdi Cihazın ağırlığı yaklaşık iki kilogram yani dört buçuk pounddu Sizce bugün ne kadar hafif İlginç Gerçekler kanalına abone ol",
-    "full_text": "İlk cep telefonu nasıl bir cihazdı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte New Yorkta iki kilogramlık bir cihazla gösterdi Cihazın ağırlığı yaklaşık iki kilogram yani dört buçuk pounddu Sizce bugün ne kadar hafif İlginç Gerçekler kanalına abone ol",
-    "tts_text": "İlk cep telefonu nasıl bir cihazdı. Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte New Yorkta iki kilogramlık bir cihazla gösterdi. Cihazın ağırlığı yaklaşık iki kilogram yani dört buçuk pounddu. Sizce bugün ne kadar hafif İlginç Gerçekler kanalına abone ol.",
+    "spoken_text": "İlk cep telefonu nasıl ortaya çıktı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogramlık cihazla ilk telefonu gösterdi Gösterim New Yorkta yaklaşık iki kilogram ağırlığındaki ilk cihazdı Siz de denemek ister misiniz İlginç Gerçekler kanalına abone ol",
+    "full_text": "İlk cep telefonu nasıl ortaya çıktı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogramlık cihazla ilk telefonu gösterdi Gösterim New Yorkta yaklaşık iki kilogram ağırlığındaki ilk cihazdı Siz de denemek ister misiniz İlginç Gerçekler kanalına abone ol",
+    "tts_text": "İlk cep telefonu nasıl ortaya çıktı. Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogramlık cihazla ilk telefonu gösterdi. Gösterim New Yorkta yaklaşık iki kilogram ağırlığındaki ilk cihazdı. Siz de denemek ister misiniz İlginç Gerçekler kanalına abone ol.",
     "audience_bucket": "technology_science",
     "hook_style": "concrete_question",
     "reference_source": {
@@ -54,34 +54,34 @@
       "source_id": "19644137",
       "scenes": [
         {
-          "text": "İlk cep telefonu nasıl bir cihazdı?",
-          "visual_query": "old phone"
+          "text": "İlk cep telefonu nasıl ortaya çıktı?",
+          "visual_query": "phone museum"
         },
         {
-          "text": "Martin Cooper üç Nisan bin dokuz yüz yetmiş üç'te New York'ta iki kilogramlık bir cihazla gösterdi.",
-          "visual_query": "martin cooper demo"
+          "text": "Martin Cooper, üç Nisan bin dokuz yüz yetmiş üç'te, iki kilogramlık cihazla ilk telefonu gösterdi.",
+          "visual_query": "old handset"
         },
         {
-          "text": "Cihazın ağırlığı yaklaşık iki kilogram, yani dört buçuk pounddu.",
-          "visual_query": "heavy handset"
+          "text": "Gösterim New York'ta, yaklaşık iki kilogram ağırlığındaki ilk cihazdı.",
+          "visual_query": "new york"
         }
       ],
-      "closing_question": "Sizce bugün ne kadar hafif?",
-      "closing_visual_query": "question icon",
+      "closing_question": "Siz de denemek ister misiniz?",
+      "closing_visual_query": "phone hand",
       "cta": "İlginç Gerçekler kanalına abone ol",
       "topic": "teknoloji",
-      "title": "İlk Cep Telefonu Ne Zaman ve Kim Tarafından?",
-      "description": "İlk taşınabilir cep telefonu üç Nisan bin dokuz yüz yetmiş üç'te Martin Cooper tarafından gösterildi. Cihaz iki kilogram ağırlığındaydı.",
+      "title": "Martin Cooper'ın 1973'te gösterdiği ilk cep telefonu",
+      "description": "1973'te Martin Cooper, ilk taşınabilir cep telefonunu tanıttı. Cihaz iki kilogram ağırlığındaydı.",
       "hashtags": {
         "primary": "teknoloji",
         "secondary": "ceptelefonu"
       },
       "tags": [
-        "cep telefonu",
-        "mobil iletişim",
-        "tarih",
-        "icad",
-        "martin cooper"
+        "mobiltelefon",
+        "ilktelefon",
+        "martincooper",
+        "teknoloji",
+        "icatlar"
       ]
     },
     "generation_mode": "prompt_first_v1"
