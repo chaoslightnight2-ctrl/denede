@@ -1,87 +1,87 @@
 {
-  "focus": "Psikoloji ve insan davranışları",
+  "focus": "Günlük hayatta bilimin açıklamaları",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-17T00:07:12.693238+00:00",
+  "saved_at": "2026-12-17T00:11:13.397585+00:00",
   "data": {
-    "source_id": "25140",
+    "source_id": "54176",
     "scenes": [
       {
-        "text": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir",
-        "visual_query": "eye closeup"
-      },
-      {
-        "text": "Çünkü algı duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde",
-        "visual_query": "brain diagram"
-      },
-      {
-        "text": "Algı sadece alıcı değil aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda",
-        "visual_query": "person looking"
-      },
-      {
-        "text": "Siz de bunu deneyimlediniz mi İlginç Gerçekler kanalına abone ol",
+        "text": "Vücudumuzda kaç farklı hücre türü var",
         "visual_query": "question mark"
+      },
+      {
+        "text": "Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır",
+        "visual_query": "human silhouette"
+      },
+      {
+        "text": "İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur",
+        "visual_query": "organs diagram"
+      },
+      {
+        "text": "Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+        "visual_query": "human body"
       }
     ],
-    "closing_question": "Siz de bunu deneyimlediniz mi?",
-    "closing_visual_query": "question mark",
+    "closing_question": "Siz de fark ettiniz mi?",
+    "closing_visual_query": "human body",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "algı",
-    "title": "Algı Neden Yanıltıcı Görüntüler Üretebilir? İşte Sebebi",
-    "description": "Algı, duyusal bilgiyi yorumlayarak gerçekliği oluşturur. Beklentiler ve dikkat bu süreci şekillendirir.\n\n#shorts #psikoloji #algı",
+    "topic": "günlük bilim",
+    "title": "Vücudumuzda Kaç Çeşit Hücre Var? İşte Cevap!",
+    "description": "Vücudumuz birçok farklı hücre tipine sahiptir. Bu hücreler organların çalışmasını sağlar.\n\n#shorts #bilim #vücut",
     "hashtags": {
-      "primary": "psikoloji",
-      "secondary": "algı"
+      "primary": "bilim",
+      "secondary": "vücut"
     },
     "tags": [
-      "algı",
-      "psikoloji",
-      "duyusal",
-      "beyin",
-      "dikkat"
+      "vücut",
+      "hücre",
+      "anatomi",
+      "bilim",
+      "günlük"
     ],
-    "spoken_text": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir Çünkü algı duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde Algı sadece alıcı değil aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda Siz de bunu deneyimlediniz mi İlginç Gerçekler kanalına abone ol",
-    "full_text": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir Çünkü algı duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde Algı sadece alıcı değil aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda Siz de bunu deneyimlediniz mi İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir. Çünkü algı duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde. Algı sadece alıcı değil aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda. Siz de bunu deneyimlediniz mi İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "human_behavior",
-    "hook_style": "direct_change",
+    "spoken_text": "Vücudumuzda kaç farklı hücre türü var Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Vücudumuzda kaç farklı hücre türü var Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Vücudumuzda kaç farklı hücre türü var. Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır. İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur. Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
+    "hook_style": "concrete_question",
     "reference_source": {
-      "id": "25140",
-      "title": "Perception",
-      "url": "https://en.wikipedia.org/wiki/Perception",
-      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
+      "id": "54176",
+      "title": "Human body",
+      "url": "https://en.wikipedia.org/wiki/Human_body",
+      "text": "The human body is composed of many different types of cells that together create tissues and subsequently organs and then organ systems. The external human body consists of a head, hair, neck, torso (which includes the thorax and abdomen), genitals, arms, hands, legs, and feet. The internal human body includes organs, teeth, bones, muscles, tendons, ligaments, blood vessels and blood, lymphatic vessels and lymph. The study of the human body includes anatomy, physiology, histology, and embryology. The body varies anatomically in known ways. Physiology focuses on the systems and organs of the human body and their functions. Many systems and mechanisms interact in order to maintain homeostasis, with safe levels of substances such as sugar, iron, and oxygen in the blood. The human body is studied by health professionals, physiologists, anatomists, and artists to assist them in their work."
     },
     "raw_groq_package": {
-      "source_id": "25140",
+      "source_id": "54176",
       "scenes": [
         {
-          "text": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir?",
-          "visual_query": "eye closeup"
+          "text": "Vücudumuzda kaç farklı hücre türü var?",
+          "visual_query": "question mark"
         },
         {
-          "text": "Çünkü algı, duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde.",
-          "visual_query": "brain diagram"
+          "text": "Vücudumuz, baştan ayaklara uzanan birçok farklı hücre tipine sahiptir; bu hücreler organları çalıştırır.",
+          "visual_query": "human silhouette"
         },
         {
-          "text": "Algı, sadece alıcı değil, aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda.",
-          "visual_query": "person looking"
+          "text": "İç organlar, kemikler, kaslar ve kan damarları bir bütün oluşturur.",
+          "visual_query": "organs diagram"
         }
       ],
-      "closing_question": "Siz de bunu deneyimlediniz mi?",
-      "closing_visual_query": "question mark",
+      "closing_question": "Siz de fark ettiniz mi?",
+      "closing_visual_query": "human body",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "algı",
-      "title": "Algı Neden Yanıltıcı Görüntüler Üretebilir? İşte Sebebi",
-      "description": "Algı, duyusal bilgiyi yorumlayarak gerçekliği oluşturur. Beklentiler ve dikkat bu süreci şekillendirir.",
+      "topic": "günlük bilim",
+      "title": "Vücudumuzda Kaç Çeşit Hücre Var? İşte Cevap!",
+      "description": "Vücudumuz birçok farklı hücre tipine sahiptir. Bu hücreler organların çalışmasını sağlar.",
       "hashtags": {
-        "primary": "psikoloji",
-        "secondary": "algı"
+        "primary": "bilim",
+        "secondary": "vücut"
       },
       "tags": [
-        "algı",
-        "psikoloji",
-        "duyusal",
-        "beyin",
-        "dikkat"
+        "vücut",
+        "hücre",
+        "anatomi",
+        "bilim",
+        "günlük"
       ]
     },
     "generation_mode": "prompt_first_v1"
