@@ -1641,6 +1641,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "49937249374",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261217_015514",
+      "topic": "teknoloji",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "title": "Martin Cooper'ın 1973'te gösterdiği ilk cep telefonu",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261217_015514_teknoloji/final.mp4",
+      "video_id": "TfKJ2E8yYOA",
+      "publish_at": "2026-12-17T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "49953037274"
     }
   ]
 }
