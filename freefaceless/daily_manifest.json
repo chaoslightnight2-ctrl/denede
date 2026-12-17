@@ -15,5 +15,22 @@
     "publish_at": "2026-12-17T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "49937249374",
+    "slot": "2100",
+    "niche": "Günlük hayatta bilimin açıklamaları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-17T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-17T18:00:00Z",
+    "video_id": "1fCLEeegQO8",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261217_001114_g-nl-k-bilim/final.mp4",
+    "topic": "günlük bilim",
+    "title": "Vücudumuzda Kaç Çeşit Hücre Var? İşte Cevap!",
+    "narration": "Vücudumuzda kaç farklı hücre türü var Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-17T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
