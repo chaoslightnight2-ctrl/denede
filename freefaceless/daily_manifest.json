@@ -1,43 +1,19 @@
 [
   {
-    "run_id": "49937249374",
-    "slot": "1900",
-    "niche": "Psikoloji ve insan davranışları",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-17T19:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-17T16:00:00Z",
-    "video_id": "mFlllmxtW_s",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261217_000714_alg/final.mp4",
-    "topic": "algı",
-    "title": "Algı Neden Yanıltıcı Görüntüler Üretebilir? İşte Sebebi",
-    "narration": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir Çünkü algı duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde Algı sadece alıcı değil aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda Siz de bunu deneyimlediniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-17T16:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "49937249374",
-    "slot": "2100",
-    "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-17T21:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-17T18:00:00Z",
-    "video_id": "1fCLEeegQO8",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261217_001114_g-nl-k-bilim/final.mp4",
-    "topic": "günlük bilim",
-    "title": "Vücudumuzda Kaç Çeşit Hücre Var? İşte Cevap!",
-    "narration": "Vücudumuzda kaç farklı hücre türü var Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-17T18:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "49937249374",
+    "run_id": "49953037274",
     "slot": "2300",
     "niche": "Teknoloji ve icatlar",
-    "ok": false,
-    "error": "No described asset matches scene 1: martin cooper demo"
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-17T23:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-17T20:00:00Z",
+    "video_id": "TfKJ2E8yYOA",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261217_015514_teknoloji/final.mp4",
+    "topic": "teknoloji",
+    "title": "Martin Cooper'ın 1973'te gösterdiği ilk cep telefonu",
+    "narration": "İlk cep telefonu nasıl ortaya çıktı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogramlık cihazla ilk telefonu gösterdi Gösterim New Yorkta yaklaşık iki kilogram ağırlığındaki ilk cihazdı Siz de denemek ister misiniz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-17T20:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
