@@ -1,41 +1,13 @@
 {
-  "source_run": "49953037274",
-  "verified_at": "2026-12-17T01:56:45.124511+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "TfKJ2E8yYOA",
-      "youtube_url": "https://youtu.be/TfKJ2E8yYOA",
-      "title": "Martin Cooper'ın 1973'te gösterdiği ilk cep telefonu",
-      "narration": "İlk cep telefonu nasıl ortaya çıktı Martin Cooper üç Nisan bin dokuz yüz yetmiş üçte iki kilogramlık cihazla ilk telefonu gösterdi Gösterim New Yorkta yaklaşık iki kilogram ağırlığındaki ilk cihazdı Siz de denemek ister misiniz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-17T20:00:00Z",
-      "upload_status": "api_insert_confirmed",
-      "youtube_status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-17T20:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "processing",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 17.966667,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/TfKJ2E8yYOA.jpg"
-    }
-  ],
+  "source_run": "50073957174",
+  "verified_at": "2026-12-17T14:20:39.597123+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
+  "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
-  "target_count": 1,
-  "published_count": 0,
+  "skipped": "daily_target_already_accepted",
+  "target_count": 0,
+  "daily_existing_count": 3,
   "accepted_complete": true
 }
