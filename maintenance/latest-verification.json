@@ -1,13 +1,74 @@
 {
-  "source_run": "49865479186",
-  "verified_at": "2026-12-16T17:59:11.777830+00:00",
-  "videos": [],
-  "errors": [],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "source_run": "49937249374",
+  "verified_at": "2026-12-17T00:19:51.756293+00:00",
+  "videos": [
+    {
+      "index": 1,
+      "video_id": "mFlllmxtW_s",
+      "youtube_url": "https://youtu.be/mFlllmxtW_s",
+      "title": "Algı Neden Yanıltıcı Görüntüler Üretebilir? İşte Sebebi",
+      "narration": "Gözlerimiz neden bazen yanıltıcı görüntüler gerçekten üretir Çünkü algı duyusal bilgiyi yorumlayıp beklenti ve dikkatle şekillendiren bir süreçtir beyinde Algı sadece alıcı değil aynı zamanda aktif bir yorumlayıcıdır günlük yaşamda Siz de bunu deneyimlediniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-17T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-17T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 19.833333,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/mFlllmxtW_s.jpg"
+    },
+    {
+      "index": 2,
+      "video_id": "1fCLEeegQO8",
+      "youtube_url": "https://youtu.be/1fCLEeegQO8",
+      "title": "Vücudumuzda Kaç Çeşit Hücre Var? İşte Cevap!",
+      "narration": "Vücudumuzda kaç farklı hücre türü var Vücudumuz baştan ayaklara uzanan birçok farklı hücre tipine sahiptir bu hücreler organları çalıştırır İç organlar kemikler kaslar ve kan damarları bir bütün oluşturur Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-17T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-17T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 17.5,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/1fCLEeegQO8.jpg"
+    }
+  ],
+  "errors": [
+    {
+      "index": 3,
+      "error": "No described asset matches scene 1: martin cooper demo"
+    }
+  ],
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "skipped": "daily_target_already_accepted",
-  "target_count": 0,
-  "daily_existing_count": 3,
-  "accepted_complete": true
+  "target_count": 3,
+  "published_count": 0,
+  "accepted_complete": false
 }
