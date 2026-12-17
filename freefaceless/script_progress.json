@@ -1,39 +1,39 @@
 {
-  "run_id": "49937249374",
+  "run_id": "49953037274",
   "attempt": 1,
-  "stage": "prepared_without_editor",
+  "stage": "received_unvalidated",
   "raw_groq_package": {
     "source_id": "19644137",
     "scenes": [
       {
-        "text": "İlk cep telefonu nasıl bir cihazdı?",
-        "visual_query": "old phone"
+        "text": "İlk cep telefonu nasıl ortaya çıktı?",
+        "visual_query": "phone museum"
       },
       {
-        "text": "Martin Cooper üç Nisan bin dokuz yüz yetmiş üç'te New York'ta iki kilogramlık bir cihazla gösterdi.",
-        "visual_query": "martin cooper demo"
+        "text": "Martin Cooper, üç Nisan bin dokuz yüz yetmiş üç'te, iki kilogramlık cihazla ilk telefonu gösterdi.",
+        "visual_query": "old handset"
       },
       {
-        "text": "Cihazın ağırlığı yaklaşık iki kilogram, yani dört buçuk pounddu.",
-        "visual_query": "heavy handset"
+        "text": "Gösterim New York'ta, yaklaşık iki kilogram ağırlığındaki ilk cihazdı.",
+        "visual_query": "new york"
       }
     ],
-    "closing_question": "Sizce bugün ne kadar hafif?",
-    "closing_visual_query": "question icon",
+    "closing_question": "Siz de denemek ister misiniz?",
+    "closing_visual_query": "phone hand",
     "cta": "İlginç Gerçekler kanalına abone ol",
     "topic": "teknoloji",
-    "title": "İlk Cep Telefonu Ne Zaman ve Kim Tarafından?",
-    "description": "İlk taşınabilir cep telefonu üç Nisan bin dokuz yüz yetmiş üç'te Martin Cooper tarafından gösterildi. Cihaz iki kilogram ağırlığındaydı.",
+    "title": "Martin Cooper'ın 1973'te gösterdiği ilk cep telefonu",
+    "description": "1973'te Martin Cooper, ilk taşınabilir cep telefonunu tanıttı. Cihaz iki kilogram ağırlığındaydı.",
     "hashtags": {
       "primary": "teknoloji",
       "secondary": "ceptelefonu"
     },
     "tags": [
-      "cep telefonu",
-      "mobil iletişim",
-      "tarih",
-      "icad",
-      "martin cooper"
+      "mobiltelefon",
+      "ilktelefon",
+      "martincooper",
+      "teknoloji",
+      "icatlar"
     ]
   },
   "reference_sources": [
