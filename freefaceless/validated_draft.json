@@ -1,87 +1,87 @@
 {
-  "focus": "Psikoloji ve insan davranışları",
+  "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-18T00:27:12.898239+00:00",
+  "saved_at": "2026-12-18T19:55:12.586232+00:00",
   "data": {
-    "source_id": "25140",
+    "source_id": "79425",
     "scenes": [
       {
-        "text": "Gözleriniz gördüklerini gerçekten nasıl algılar biliyor musunuz",
-        "visual_query": "eye closeup"
+        "text": "Akıllı evler günlük hayatı nasıl değiştiriyor",
+        "visual_query": "smart home"
       },
       {
-        "text": "Algı öğrenme hafıza beklenti ve dikkat gibi zihinsel süreçlerle bireyin çevresel deneyimlerine göre şekillenir",
-        "visual_query": "brain diagram"
+        "text": "Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir",
+        "visual_query": "household chores"
       },
       {
-        "text": "Algı düşük seviyeli duyusal bilgiyi nesne tanıma gibi yüksek seviyeli bilgiye dönüştürür",
-        "visual_query": "microscope view"
+        "text": "Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler",
+        "visual_query": "energy efficient devices"
       },
       {
-        "text": "Siz de algıyı sorguluyor musunuz İlginç Gerçekler kanalına abone ol",
+        "text": "Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
         "visual_query": "question mark"
       }
     ],
-    "closing_question": "Siz de algıyı sorguluyor musunuz?",
+    "closing_question": "Siz de denediniz mi?",
     "closing_visual_query": "question mark",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "algı",
-    "title": "Algı Nasıl Şekillenir? Öğrenme ve Dikkat Rolü",
-    "description": "Algı, sadece duyusal verileri almakla kalmaz; öğrenme, hafıza, beklenti ve dikkat gibi faktörlerle şekillenir. Bu süreç, düşük seviyeli bilgiyi yüksek seviyeli kavramlara dönüştürür.\n\n#shorts #algı #psikoloji",
+    "topic": "evteknolojisi",
+    "title": "Ev teknolojisi iş yükünü azaltıyor mu? Tartışmalı",
+    "description": "Ev teknolojisi, ev işlerine harcanan zamanı azaltma iddiası taşır. Ancak bu iddianın bilimsel kanıtları kesin değildir.\n\n#shorts #evteknolojisi #akıllıev",
     "hashtags": {
-      "primary": "algı",
-      "secondary": "psikoloji"
+      "primary": "evteknolojisi",
+      "secondary": "akıllıev"
     },
     "tags": [
-      "algı",
-      "dikkat",
-      "hafıza",
-      "beklenti",
-      "öğrenme"
+      "ev",
+      "teknoloji",
+      "akıllı ev",
+      "ev otomasyonu",
+      "günlük yaşam"
     ],
-    "spoken_text": "Gözleriniz gördüklerini gerçekten nasıl algılar biliyor musunuz Algı öğrenme hafıza beklenti ve dikkat gibi zihinsel süreçlerle bireyin çevresel deneyimlerine göre şekillenir Algı düşük seviyeli duyusal bilgiyi nesne tanıma gibi yüksek seviyeli bilgiye dönüştürür Siz de algıyı sorguluyor musunuz İlginç Gerçekler kanalına abone ol",
-    "full_text": "Gözleriniz gördüklerini gerçekten nasıl algılar biliyor musunuz Algı öğrenme hafıza beklenti ve dikkat gibi zihinsel süreçlerle bireyin çevresel deneyimlerine göre şekillenir Algı düşük seviyeli duyusal bilgiyi nesne tanıma gibi yüksek seviyeli bilgiye dönüştürür Siz de algıyı sorguluyor musunuz İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Gözleriniz gördüklerini gerçekten nasıl algılar biliyor musunuz. Algı öğrenme hafıza beklenti ve dikkat gibi zihinsel süreçlerle bireyin çevresel deneyimlerine göre şekillenir. Algı düşük seviyeli duyusal bilgiyi nesne tanıma gibi yüksek seviyeli bilgiye dönüştürür. Siz de algıyı sorguluyor musunuz İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "human_behavior",
-    "hook_style": "concrete_question",
+    "spoken_text": "Akıllı evler günlük hayatı nasıl değiştiriyor Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Akıllı evler günlük hayatı nasıl değiştiriyor Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Akıllı evler günlük hayatı nasıl değiştiriyor. Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir. Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler. Siz de denediniz mi İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
+    "hook_style": "direct_change",
     "reference_source": {
-      "id": "25140",
-      "title": "Perception",
-      "url": "https://en.wikipedia.org/wiki/Perception",
-      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
+      "id": "79425",
+      "title": "Domestic technology",
+      "url": "https://en.wikipedia.org/wiki/Domestic_technology",
+      "text": "Domestic technology is the incorporation of applied science into the home. There are multiple aspects of domestic technology. On one level, there are home appliances, home automation and other devices commonly used in the home, such as clothes dryers and washing machines. On another level, domestic technology recognizes the use of applied science to construct homes to achieve a particular goal, such as energy efficiency or self-sufficiency. For more information, read about self-sufficient homes. It has been claimed that domestic technology has led to decreases in the time people spend on household work, although the factual basis of this claim is disputed."
     },
     "raw_groq_package": {
-      "source_id": "25140",
+      "source_id": "79425",
       "scenes": [
         {
-          "text": "Gözleriniz gördüklerini gerçekten nasıl algılar, biliyor musunuz?",
-          "visual_query": "eye closeup"
+          "text": "Akıllı evler günlük hayatı nasıl değiştiriyor?",
+          "visual_query": "smart home"
         },
         {
-          "text": "Algı, öğrenme, hafıza, beklenti ve dikkat gibi zihinsel süreçlerle bireyin çevresel deneyimlerine göre şekillenir.",
-          "visual_query": "brain diagram"
+          "text": "Ev teknolojisi iş yükünü azaltıyor diyebiliriz, fakat bu iddianın kanıtları kesin değildir.",
+          "visual_query": "household chores"
         },
         {
-          "text": "Algı, düşük seviyeli duyusal bilgiyi nesne tanıma gibi yüksek seviyeli bilgiye dönüştürür.",
-          "visual_query": "microscope view"
+          "text": "Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler.",
+          "visual_query": "energy efficient devices"
         }
       ],
-      "closing_question": "Siz de algıyı sorguluyor musunuz?",
+      "closing_question": "Siz de denediniz mi?",
       "closing_visual_query": "question mark",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "topic": "algı",
-      "title": "Algı Nasıl Şekillenir? Öğrenme ve Dikkat Rolü",
-      "description": "Algı, sadece duyusal verileri almakla kalmaz; öğrenme, hafıza, beklenti ve dikkat gibi faktörlerle şekillenir. Bu süreç, düşük seviyeli bilgiyi yüksek seviyeli kavramlara dönüştürür.",
+      "topic": "evteknolojisi",
+      "title": "Ev teknolojisi iş yükünü azaltıyor mu? Tartışmalı",
+      "description": "Ev teknolojisi, ev işlerine harcanan zamanı azaltma iddiası taşır. Ancak bu iddianın bilimsel kanıtları kesin değildir.",
       "hashtags": {
-        "primary": "algı",
-        "secondary": "psikoloji"
+        "primary": "evteknolojisi",
+        "secondary": "akıllıev"
       },
       "tags": [
-        "algı",
-        "dikkat",
-        "hafıza",
-        "beklenti",
-        "öğrenme"
+        "ev",
+        "teknoloji",
+        "akıllı ev",
+        "ev otomasyonu",
+        "günlük yaşam"
       ]
     },
     "generation_mode": "prompt_first_v1"
