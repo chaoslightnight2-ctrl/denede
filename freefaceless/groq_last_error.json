@@ -2,8 +2,8 @@
   "run_id": "50308668462",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
-  "observed_at": 1797602108.8958344,
-  "failed_generation_excerpt": "{\"source_id\":\"79425\",\"scenes\":[{\"text\":\"Evdeki zaman tasarrufu nas\u0131l ger\u00e7ekten m\u00fcmk\u00fcn olur, merak?\",\"visual_query\":\"home\"},{\"text\":\"Domestik teknoloji ev i\u015flerinde harcanan zaman\u0131 azaltt\u0131\u011f\u0131n\u0131 iddia eder, fakat bu iddia bilimsel olarak tart\u0131\u015fmal\u0131d\u0131r.\",\"visual_query\":\"wash\"},{\"text\":\"Ev otomasyonu ve enerji verimli tasar\u0131mlar da buna \u00f6rnek verilir, s\u00fcrd\u00fcr\u00fclebilirlik sa\u011flar.\",\"visual_query\":\"sol\"}]}",
+  "message": "Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1797602352.103523,
+  "failed_generation_excerpt": "max completion tokens reached before generating a valid document",
   "retry_after": null
 }
