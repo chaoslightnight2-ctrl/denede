@@ -1,74 +1,17 @@
 {
-  "source_run": "50190826968",
-  "verified_at": "2026-12-18T00:39:44.496716+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "kZ9zoz-uUjk",
-      "youtube_url": "https://youtu.be/kZ9zoz-uUjk",
-      "title": "Ev teknolojileri işleri kısaltıyor mu? Tartışmalı!",
-      "narration": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Kaynağa göre ev teknolojisi iş süresini azalttığını iddia ediyor ancak kanıtları tartışmalı Ayrıca enerji verimliliği için evler kendi kendine yetebilir Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-18T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-18T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 18.2,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/kZ9zoz-uUjk.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "ppg7xJE_rPY",
-      "youtube_url": "https://youtu.be/ppg7xJE_rPY",
-      "title": "Algı Nasıl Şekillenir? Öğrenme ve Dikkat Rolü",
-      "narration": "Gözleriniz gördüklerini gerçekten nasıl algılar biliyor musunuz Algı öğrenme hafıza beklenti ve dikkat gibi zihinsel süreçlerle bireyin çevresel deneyimlerine göre şekillenir Algı düşük seviyeli duyusal bilgiyi nesne tanıma gibi yüksek seviyeli bilgiye dönüştürür Siz de algıyı sorguluyor musunuz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-18T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-18T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 22.1,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/ppg7xJE_rPY.jpg"
-    }
-  ],
+  "source_run": "50308668462",
+  "verified_at": "2026-12-18T13:59:50.146646+00:00",
+  "videos": [],
   "errors": [
     {
-      "index": 3,
+      "index": 1,
       "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
     }
   ],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 3,
+  "target_count": 1,
   "published_count": 0,
   "accepted_complete": false
 }
