@@ -1,11 +1,11 @@
 {
-  "source_run": "50308668462",
-  "verified_at": "2026-12-18T13:59:50.146646+00:00",
+  "source_run": "50374536815",
+  "verified_at": "2026-12-18T19:55:59.529811+00:00",
   "videos": [],
   "errors": [
     {
       "index": 1,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "No described asset matches scene 1: household chores"
     }
   ],
   "accepted_count": 0,
