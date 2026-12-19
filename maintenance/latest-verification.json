@@ -1,17 +1,50 @@
 {
-  "source_run": "50527557668",
-  "verified_at": "2026-12-19T19:11:48.705577+00:00",
-  "videos": [],
-  "errors": [
+  "source_run": "50545593165",
+  "verified_at": "2026-12-19T22:15:45.120399+00:00",
+  "videos": [
     {
       "index": 1,
+      "video_id": "DbCSsgaUR3g",
+      "youtube_url": "https://youtu.be/DbCSsgaUR3g",
+      "title": "Su Neden Şeffaf ve Renksizdir? İşte Açıklaması",
+      "narration": "Su neden gözle görülmez bir sıvıdır Çünkü su şeffaf tatsız kokusuz ve neredeyse renksiz bir doğal kimyasal maddedir Su tüm canlıların içinde önemli bir çözücü görevi görür Siz de suyu nasıl hissediyorsunuz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-20T16:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-20T16:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 17.6,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/DbCSsgaUR3g.jpg"
+    }
+  ],
+  "errors": [
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 3,
       "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
