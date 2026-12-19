@@ -1719,6 +1719,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "50545593165",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261219_235112",
+      "topic": "algı",
+      "audience_bucket": "human_behavior",
+      "hook_style": "concrete_question",
+      "title": "Algı Neden Pasif Alım Değildir? Öğrenme ve Dikkat",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261219_235112_alg/final.mp4",
+      "video_id": "7I8Ek_082fE",
+      "publish_at": "2026-12-20T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "50555394903"
     }
   ]
 }
