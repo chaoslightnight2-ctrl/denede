@@ -1,19 +1,19 @@
 {
-  "source_run": "50545593165",
-  "verified_at": "2026-12-19T22:15:45.120399+00:00",
+  "source_run": "50555394903",
+  "verified_at": "2026-12-19T23:52:39.969192+00:00",
   "videos": [
     {
-      "index": 1,
-      "video_id": "DbCSsgaUR3g",
-      "youtube_url": "https://youtu.be/DbCSsgaUR3g",
-      "title": "Su Neden Şeffaf ve Renksizdir? İşte Açıklaması",
-      "narration": "Su neden gözle görülmez bir sıvıdır Çünkü su şeffaf tatsız kokusuz ve neredeyse renksiz bir doğal kimyasal maddedir Su tüm canlıların içinde önemli bir çözücü görevi görür Siz de suyu nasıl hissediyorsunuz İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-20T16:00:00Z",
+      "index": 2,
+      "video_id": "7I8Ek_082fE",
+      "youtube_url": "https://youtu.be/7I8Ek_082fE",
+      "title": "Algı Neden Pasif Alım Değildir? Öğrenme ve Dikkat",
+      "narration": "Gözlerimiz gördüğümüzü gerçekten nasıl algılar mı Hayır algı öğrenme hafıza beklenti gibi bireyin zihinsel süreçleriyle şekillenir Algı çoğu zaman bilinç dışı gerçekleştiği için çaba gerektirmez Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-20T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-20T16:00:00Z",
+        "publishAt": "2026-12-20T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,28 +23,24 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 17.6,
+        "duration": 18.133333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/DbCSsgaUR3g.jpg"
+      "preview": "maintenance/previews/7I8Ek_082fE.jpg"
     }
   ],
   "errors": [
     {
-      "index": 2,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    },
-    {
-      "index": 3,
+      "index": 1,
       "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
   "accepted_count": 1,
   "processed_count": 1,
   "complete": false,
-  "target_count": 3,
+  "target_count": 2,
   "published_count": 0,
   "accepted_complete": false
 }
