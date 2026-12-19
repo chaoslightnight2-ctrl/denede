@@ -1,39 +1,39 @@
 {
-  "run_id": "50545593165",
+  "run_id": "50555394903",
   "attempt": 1,
   "stage": "received_unvalidated",
   "raw_groq_package": {
     "source_id": "79425",
     "scenes": [
       {
-        "text": "Ev aletleri ne kadar zaman kazandırır?",
-        "visual_query": "kitchen"
+        "text": "Evdeki işlerin süresi gerçekten kısalıyor mu?",
+        "visual_query": "ev"
       },
       {
-        "text": "Araştırmalar, çamaşır ve bulaşık makineleriyle temizlik süresinin yüzde otuz azaldığını gerçekten gösteriyor.",
-        "visual_query": "laundry"
+        "text": "Kaynak, ev teknolojisinin iş süresini azalttığını iddia etse de, bu iddianın kesin kanıtı olmadığını belirtiyor.",
+        "visual_query": "saat"
       },
       {
-        "text": "Akıllı ev sistemleri enerji tasarrufu da günlük yaşamda sağlar.",
-        "visual_query": "livingroom"
+        "text": "Ayrıca, ev otomasyonu ve akıllı cihazlar da günlük yaşamı kolaylaştırıyor.",
+        "visual_query": "iot"
       }
     ],
-    "closing_question": "Siz de tasarruf ettiniz mi?",
-    "closing_visual_query": "question",
+    "closing_question": "Siz de zaman kazandınız mı?",
+    "closing_visual_query": "saat",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "Günlük hayat ve eşyalar",
-    "title": "Ev Aletleri Temizlik Süresini yüzde otuz Azaltıyor",
-    "description": "Çamaşır ve bulaşık makineleri temizlik süresini yüzde otuz oranında kısaltıyor. Akıllı ev teknolojileri de enerji tasarrufu sağlıyor.",
+    "topic": "ev teknolojileri",
+    "title": "Ev teknolojileri işi kısaltıyor mu? Cevap tartışmalı.",
+    "description": "Ev teknolojileri, ev işlerine harcanan zamanı azaltma iddiası taşıyor. Ancak bu iddianın kesin bir kanıtı bulunmuyor.",
     "hashtags": {
       "primary": "evteknolojisi",
-      "secondary": "temizlik"
+      "secondary": "günlükyaşam"
     },
     "tags": [
       "ev",
       "teknoloji",
-      "temizlik",
-      "enerji",
-      "akıllıev"
+      "günlük",
+      "iş",
+      "zaman"
     ]
   },
   "reference_sources": [
