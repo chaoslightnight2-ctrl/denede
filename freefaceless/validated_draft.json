@@ -1,21 +1,21 @@
 {
   "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-18T19:55:12.586232+00:00",
+  "saved_at": "2026-12-19T00:23:12.546076+00:00",
   "data": {
     "source_id": "79425",
     "scenes": [
       {
-        "text": "Akıllı evler günlük hayatı nasıl değiştiriyor",
+        "text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır",
+        "visual_query": "laundry room"
+      },
+      {
+        "text": "Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia etse de kesin kanıt yoktur",
+        "visual_query": "kitchen timer"
+      },
+      {
+        "text": "Akıllı ev sistemleri ışıkları ve ısıyı otomatik ayarlar",
         "visual_query": "smart home"
-      },
-      {
-        "text": "Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir",
-        "visual_query": "household chores"
-      },
-      {
-        "text": "Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler",
-        "visual_query": "energy efficient devices"
       },
       {
         "text": "Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
@@ -26,22 +26,20 @@
     "closing_visual_query": "question mark",
     "cta": "İlginç Gerçekler kanalına abone ol",
     "topic": "evteknolojisi",
-    "title": "Ev teknolojisi iş yükünü azaltıyor mu? Tartışmalı",
-    "description": "Ev teknolojisi, ev işlerine harcanan zamanı azaltma iddiası taşır. Ancak bu iddianın bilimsel kanıtları kesin değildir.\n\n#shorts #evteknolojisi #akıllıev",
+    "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Kanıt yok!",
+    "description": "Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia ediyor. Ancak bu iddianın kesin bir kanıtı bulunmuyor.\n\n#shorts #evteknolojisi #zaman",
     "hashtags": {
       "primary": "evteknolojisi",
-      "secondary": "akıllıev"
+      "secondary": "zaman"
     },
     "tags": [
       "ev",
       "teknoloji",
-      "akıllı ev",
-      "ev otomasyonu",
-      "günlük yaşam"
+      "günlük hayat"
     ],
-    "spoken_text": "Akıllı evler günlük hayatı nasıl değiştiriyor Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
-    "full_text": "Akıllı evler günlük hayatı nasıl değiştiriyor Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Akıllı evler günlük hayatı nasıl değiştiriyor. Ev teknolojisi iş yükünü azaltıyor diyebiliriz fakat bu iddianın kanıtları kesin değildir. Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler. Siz de denediniz mi İlginç Gerçekler kanalına abone ol.",
+    "spoken_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia etse de kesin kanıt yoktur Akıllı ev sistemleri ışıkları ve ısıyı otomatik ayarlar Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia etse de kesin kanıt yoktur Akıllı ev sistemleri ışıkları ve ısıyı otomatik ayarlar Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır. Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia etse de kesin kanıt yoktur. Akıllı ev sistemleri ışıkları ve ısıyı otomatik ayarlar. Siz de denediniz mi İlginç Gerçekler kanalına abone ol.",
     "audience_bucket": "daily_life",
     "hook_style": "direct_change",
     "reference_source": {
@@ -54,34 +52,32 @@
       "source_id": "79425",
       "scenes": [
         {
-          "text": "Akıllı evler günlük hayatı nasıl değiştiriyor?",
+          "text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır?",
+          "visual_query": "laundry room"
+        },
+        {
+          "text": "Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia etse de, kesin kanıt yoktur.",
+          "visual_query": "kitchen timer"
+        },
+        {
+          "text": "Akıllı ev sistemleri ışıkları ve ısıyı otomatik ayarlar.",
           "visual_query": "smart home"
-        },
-        {
-          "text": "Ev teknolojisi iş yükünü azaltıyor diyebiliriz, fakat bu iddianın kanıtları kesin değildir.",
-          "visual_query": "household chores"
-        },
-        {
-          "text": "Akıllı cihazlar enerji verimliliği ve kendi kendine yeten evleri destekler.",
-          "visual_query": "energy efficient devices"
         }
       ],
       "closing_question": "Siz de denediniz mi?",
       "closing_visual_query": "question mark",
       "cta": "İlginç Gerçekler kanalına abone ol",
       "topic": "evteknolojisi",
-      "title": "Ev teknolojisi iş yükünü azaltıyor mu? Tartışmalı",
-      "description": "Ev teknolojisi, ev işlerine harcanan zamanı azaltma iddiası taşır. Ancak bu iddianın bilimsel kanıtları kesin değildir.",
+      "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Kanıt yok!",
+      "description": "Domestik teknoloji ev işlerine harcanan süreyi azalttığını iddia ediyor. Ancak bu iddianın kesin bir kanıtı bulunmuyor.",
       "hashtags": {
         "primary": "evteknolojisi",
-        "secondary": "akıllıev"
+        "secondary": "zaman"
       },
       "tags": [
         "ev",
         "teknoloji",
-        "akıllı ev",
-        "ev otomasyonu",
-        "günlük yaşam"
+        "günlük hayat"
       ]
     },
     "generation_mode": "prompt_first_v1"
