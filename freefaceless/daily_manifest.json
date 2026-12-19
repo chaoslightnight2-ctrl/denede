@@ -15,5 +15,12 @@
     "publish_at": "2026-12-20T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "50545593165",
+    "slot": "2100",
+    "niche": "Teknoloji ve icatlar",
+    "ok": false,
+    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
