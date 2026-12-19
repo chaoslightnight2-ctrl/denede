@@ -1,9 +1,19 @@
 [
   {
-    "run_id": "50527557668",
+    "run_id": "50545593165",
     "slot": "1900",
-    "niche": "Psikoloji ve insan davranışları",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
+    "niche": "Günlük hayatta bilimin açıklamaları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-20T19:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-20T16:00:00Z",
+    "video_id": "DbCSsgaUR3g",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261219_220711_g-nl-k-bilim/final.mp4",
+    "topic": "günlük bilim",
+    "title": "Su Neden Şeffaf ve Renksizdir? İşte Açıklaması",
+    "narration": "Su neden gözle görülmez bir sıvıdır Çünkü su şeffaf tatsız kokusuz ve neredeyse renksiz bir doğal kimyasal maddedir Su tüm canlıların içinde önemli bir çözücü görevi görür Siz de suyu nasıl hissediyorsunuz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-20T16:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]

@@ -1717,7 +1717,8 @@
       "video_id": "DbCSsgaUR3g",
       "publish_at": "2026-12-20T16:00:00Z",
       "upload_status": "api_insert_confirmed",
-      "run_id": "50545593165"
+      "run_id": "50545593165",
+      "processing_status": "readback_scope_unavailable"
     }
   ]
 }
