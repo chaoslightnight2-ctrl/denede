@@ -1,39 +1,39 @@
 {
-  "run_id": "50415865403",
+  "run_id": "50491675144",
   "attempt": 1,
-  "stage": "prepared_without_editor",
+  "stage": "received_unvalidated",
   "raw_groq_package": {
     "source_id": "68753",
     "scenes": [
       {
-        "text": "Neden bir anda odak tamamen kaybolur?",
-        "visual_query": "person looking"
+        "text": "Dikkatinizi çeken şey gerçekten tek mi?",
+        "visual_query": "lab"
       },
       {
-        "text": "Çünkü dikkat, tek bir süreç değil, seçici, sürdürülebilir, bölünmüş ve yönlendiren birden çok mekanizmadır.",
-        "visual_query": "brain scan"
+        "text": "Hayır, dikkat bir birim değil; seçici, sürdürülebilir, bölünmüş ve yönlendiren süreçlerden oluşur ve davranışları yönlendirir.",
+        "visual_query": "mind"
       },
       {
-        "text": "Dikkat, frontal, parietal ve subkortikal bölgelerde dağıtılmış sinir ağlarıyla desteklenir.",
-        "visual_query": "neural network"
+        "text": "Bu süreçler bilişsel kaynakları bilgi alt kümelerine tahsis eder ve öğrenmeyi etkiler.",
+        "visual_query": "lab"
       }
     ],
-    "closing_question": "Siz de odaklanıyor musunuz?",
-    "closing_visual_query": "question mark",
+    "closing_question": "Siz hangi süreci kullanıyorsunuz?",
+    "closing_visual_query": "desk",
     "cta": "İlginç Gerçekler kanalına abone ol",
     "topic": "dikkat",
-    "title": "Dikkat Tek Bir Süreç Değil, Çoklu Mekanizmalar",
-    "description": "Dikkat, tek bir süreç değildir. Seçici, sürdürülebilir, bölünmüş ve yönlendiren birçok mekanizmadan oluşur.",
+    "title": "Dikkat Tek Bir Süreç Mi? Hayır, Çoklu Mekanizmalar",
+    "description": "Dikkat tek bir süreç değildir; birçok ayrı süreçten oluşur. Bu süreçler sınırlı bilişsel kaynakları farklı bilgilere yönlendirir.",
     "hashtags": {
       "primary": "psikoloji",
       "secondary": "davranış"
     },
     "tags": [
       "dikkat",
-      "algı",
-      "beyin",
       "psikoloji",
-      "bilişsel"
+      "bilişsel",
+      "algı",
+      "zihin"
     ]
   },
   "reference_sources": [
