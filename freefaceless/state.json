@@ -1693,6 +1693,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "50415865403",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261219_003111",
+      "topic": "dikkat",
+      "audience_bucket": "human_behavior",
+      "hook_style": "concrete_question",
+      "title": "Dikkat Tek Bir Süreç Değil, Çoklu Mekanizmalar",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261219_003111_dikkat/final.mp4",
+      "video_id": "53lcQ1_iVcA",
+      "publish_at": "2026-12-19T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "50415865403"
     }
   ]
 }
