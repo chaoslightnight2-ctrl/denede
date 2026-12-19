@@ -1,9 +1,9 @@
 [
   {
-    "run_id": "50374536815",
+    "run_id": "50415865403",
     "slot": "1900",
-    "niche": "Günlük hayat ve eşyalar",
+    "niche": "Teknoloji ve icatlar",
     "ok": false,
-    "error": "No described asset matches scene 1: household chores"
+    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
