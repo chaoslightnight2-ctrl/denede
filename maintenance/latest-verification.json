@@ -1,41 +1,13 @@
 {
-  "source_run": "50630042061",
-  "verified_at": "2026-12-20T13:21:49.795744+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "rShQx89Y5_M",
-      "youtube_url": "https://youtu.be/rShQx89Y5_M",
-      "title": "Elektrik ve Manyetik Alan: Neden Bağlantılı?",
-      "narration": "Elektrik neden manyetik alanla yakından bağlantılıdır Çünkü hareketli elektrik yükleri bir manyetik alan oluşturur ve bu iki fenomen birbirini etkiler Akımın yönü manyetik alanın yönünü belirler ve güçlendirir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-20T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-20T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 17.933333,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/rShQx89Y5_M.jpg"
-    }
-  ],
+  "source_run": "50668679387",
+  "verified_at": "2026-12-20T19:20:42.976342+00:00",
+  "videos": [],
   "errors": [],
-  "accepted_count": 1,
-  "processed_count": 1,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 1,
-  "published_count": 0,
+  "skipped": "daily_target_already_accepted",
+  "target_count": 0,
+  "daily_existing_count": 3,
   "accepted_complete": true
 }
