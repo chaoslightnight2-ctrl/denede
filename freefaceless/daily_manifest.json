@@ -1,25 +1,18 @@
 [
   {
-    "run_id": "50555394903",
+    "run_id": "50630042061",
     "slot": "2100",
-    "niche": "Günlük hayat ve eşyalar",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "50555394903",
-    "slot": "2300",
-    "niche": "Psikoloji ve insan davranışları",
+    "niche": "Günlük hayatta bilimin açıklamaları",
     "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-20T23:00:00+03:00",
+    "scheduled_publish_at_turkey": "2026-12-20T21:00:00+03:00",
     "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-20T20:00:00Z",
-    "video_id": "7I8Ek_082fE",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261219_235112_alg/final.mp4",
-    "topic": "algı",
-    "title": "Algı Neden Pasif Alım Değildir? Öğrenme ve Dikkat",
-    "narration": "Gözlerimiz gördüğümüzü gerçekten nasıl algılar mı Hayır algı öğrenme hafıza beklenti gibi bireyin zihinsel süreçleriyle şekillenir Algı çoğu zaman bilinç dışı gerçekleştiği için çaba gerektirmez Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-20T20:00:00Z",
+    "scheduled_publish_at_utc": "2026-12-20T18:00:00Z",
+    "video_id": "rShQx89Y5_M",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261220_131912_g-nl-k-bilim/final.mp4",
+    "topic": "günlük bilim",
+    "title": "Elektrik ve Manyetik Alan: Neden Bağlantılı?",
+    "narration": "Elektrik neden manyetik alanla yakından bağlantılıdır Çünkü hareketli elektrik yükleri bir manyetik alan oluşturur ve bu iki fenomen birbirini etkiler Akımın yönü manyetik alanın yönünü belirler ve güçlendirir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-20T18:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
   }
