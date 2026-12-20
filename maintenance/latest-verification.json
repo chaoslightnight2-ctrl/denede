@@ -1,19 +1,19 @@
 {
-  "source_run": "50555394903",
-  "verified_at": "2026-12-19T23:52:39.969192+00:00",
+  "source_run": "50630042061",
+  "verified_at": "2026-12-20T13:21:49.795744+00:00",
   "videos": [
     {
-      "index": 2,
-      "video_id": "7I8Ek_082fE",
-      "youtube_url": "https://youtu.be/7I8Ek_082fE",
-      "title": "Algı Neden Pasif Alım Değildir? Öğrenme ve Dikkat",
-      "narration": "Gözlerimiz gördüğümüzü gerçekten nasıl algılar mı Hayır algı öğrenme hafıza beklenti gibi bireyin zihinsel süreçleriyle şekillenir Algı çoğu zaman bilinç dışı gerçekleştiği için çaba gerektirmez Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-20T20:00:00Z",
+      "index": 1,
+      "video_id": "rShQx89Y5_M",
+      "youtube_url": "https://youtu.be/rShQx89Y5_M",
+      "title": "Elektrik ve Manyetik Alan: Neden Bağlantılı?",
+      "narration": "Elektrik neden manyetik alanla yakından bağlantılıdır Çünkü hareketli elektrik yükleri bir manyetik alan oluşturur ve bu iki fenomen birbirini etkiler Akımın yönü manyetik alanın yönünü belirler ve güçlendirir Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-20T18:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-20T20:00:00Z",
+        "publishAt": "2026-12-20T18:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,24 +23,19 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 18.133333,
+        "duration": 17.933333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/7I8Ek_082fE.jpg"
+      "preview": "maintenance/previews/rShQx89Y5_M.jpg"
     }
   ],
-  "errors": [
-    {
-      "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    }
-  ],
+  "errors": [],
   "accepted_count": 1,
   "processed_count": 1,
   "complete": false,
-  "target_count": 2,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
