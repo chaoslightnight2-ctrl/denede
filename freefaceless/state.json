@@ -1732,6 +1732,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "50555394903",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261220_131912",
+      "topic": "günlük bilim",
+      "audience_bucket": "daily_life",
+      "hook_style": "concrete_question",
+      "title": "Elektrik ve Manyetik Alan: Neden Bağlantılı?",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261220_131912_g-nl-k-bilim/final.mp4",
+      "video_id": "rShQx89Y5_M",
+      "publish_at": "2026-12-20T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "50630042061"
     }
   ]
 }
