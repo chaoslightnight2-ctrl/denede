@@ -1,13 +1,25 @@
 {
-  "source_run": "50668679387",
-  "verified_at": "2026-12-20T19:20:42.976342+00:00",
+  "source_run": "50699584280",
+  "verified_at": "2026-12-21T00:35:52.896960+00:00",
   "videos": [],
-  "errors": [],
+  "errors": [
+    {
+      "index": 1,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 3,
+      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    }
+  ],
   "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
-  "skipped": "daily_target_already_accepted",
-  "target_count": 0,
-  "daily_existing_count": 3,
-  "accepted_complete": true
+  "target_count": 3,
+  "published_count": 0,
+  "accepted_complete": false
 }
