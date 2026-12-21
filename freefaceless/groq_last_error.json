@@ -2,8 +2,8 @@
   "run_id": "50850683496",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'tags'",
-  "observed_at": 1797872108.6049733,
-  "failed_generation_excerpt": "{\"source_id\":\"563299\",\"scenes\":[{\"text\":\"Neden bazen ayn\u0131 anda iki \u015fey d\u00fc\u015f\u00fcn\u00fcr\u00fcz?\",\"visual_query\":\"room\"},{\"text\":\"\u00c7evresel ve genetik fakt\u00f6rler, d\u00fc\u015f\u00fcnce ve duygularla birlikte ya\u015fam boyunca davran\u0131\u015f\u0131n\u0131z\u0131 \u015fekillendirir.\",\"visual_query\":\"lab\"},{\"text\":\"Sosyal etkile\u015fimler, bireyin \u00e7evresel ba\u011flam\u0131yla birlikte davran\u0131\u015f kal\u0131plar\u0131n\u0131 belirler.\",\"visual_query\":\"park\"}],\"closing_question\":\"Sizce hangisi daha etkili?\",\"closing_visual_query\":\"home\",\"cta\":\"\u0130lgin\u00e7 Ger\u00e7ekler kanal\u0131na abone ol\",\"topic\":\"davran\u0131\u015f\",\"title\":\"Davran\u0131\u015flar\u0131m\u0131z\u0131 Genetik \u00c7evresel Fakt\u00f6rler \u015eekillendirir\",\"description\":\"Davran\u0131\u015flar\u0131m\u0131z \u00e7evresel ve genetik etkilerle \u015fekillenir. D\u00fc\u015f\u00fcnce ve duygular da bu s\u00fcrece katk\u0131 sa\u011flar.\",\"hashtags\":{\"primary\":\"davran\u0131\u015f\",\"secondary\":\"psikoloji\"}}",
+  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1797872349.8721004,
+  "failed_generation_excerpt": "",
   "retry_after": null
 }
