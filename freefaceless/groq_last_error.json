@@ -2,8 +2,8 @@
   "run_id": "50699584280",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1797813068.8737473,
-  "failed_generation_excerpt": "",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
+  "observed_at": 1797813308.7170084,
+  "failed_generation_excerpt": "{\"source_id\":\"14539\",\"scenes\":[{\"text\":\"\u0130nternet asl\u0131nda bir a\u011flar a\u011f\u0131 m\u0131, biliyor musun?\",\"visual_query\":\"net\"},{\"text\":\"Evet, internet farkl\u0131 a\u011flar\u0131 birle\u015ftirerek k\u00fcresel bir a\u011flar a\u011f\u0131 olu\u015fturur ve cihazlar\u0131n ileti\u015fimini sa\u011flar.\",\"visual_query\":\"web\"},{\"text\":\"\u0130nternet, kablosuz, optik ve elektronik teknolojilerle d\u00fcnya \u00e7ap\u0131nda sorunsuz ba\u011flan\u0131r.\",\"visual_query\":\"sky\"}]}",
   "retry_after": null
 }
