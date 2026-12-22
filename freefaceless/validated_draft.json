@@ -1,87 +1,87 @@
 {
-  "focus": "Günlük hayat ve eşyalar",
+  "focus": "Psikoloji ve insan davranışları",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-22T00:35:11.429352+00:00",
+  "saved_at": "2026-12-22T00:47:11.229877+00:00",
   "data": {
-    "source_id": "79425",
+    "source_id": "563299",
     "scenes": [
       {
-        "text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır",
-        "visual_query": "washing machine"
+        "text": "Neden bazen aynı ortamda farklı davranırız",
+        "visual_query": "crowded street"
       },
       {
-        "text": "Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor fakat kanıtları kesin değil",
-        "visual_query": "home appliances"
+        "text": "Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda",
+        "visual_query": "brain scan"
       },
       {
-        "text": "Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor",
-        "visual_query": "smart home"
+        "text": "Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır",
+        "visual_query": "mirror reflection"
       },
       {
-        "text": "Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-        "visual_query": "kitchen scene"
+        "text": "Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
+        "visual_query": "person thinking"
       }
     ],
-    "closing_question": "Siz de zaman kazandınız mı?",
-    "closing_visual_query": "kitchen scene",
+    "closing_question": "Sizce hangisi daha etkili?",
+    "closing_visual_query": "person thinking",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Gerçekler",
-    "description": "Ev teknolojileri, ev işlerine harcanan süreyi azaltıyor. Ancak bu iddianın bilimsel kanıtları kesin değil.\n\n#shorts #evteknolojisi #zaman",
+    "topic": "psikoloji",
+    "title": "İnsan davranışı nasıl oluşur? Çevresel ve genetik",
+    "description": "İnsan davranışı çevresel etkiler ve genetik miras tarafından şekillenir. Düşünceler ve duygular da bireyin tutumlarını yansıtır.\n\n#shorts #davranış #psikoloji",
     "hashtags": {
-      "primary": "evteknolojisi",
-      "secondary": "zaman"
+      "primary": "davranış",
+      "secondary": "psikoloji"
     },
-    "topic": "evteknolojisi",
     "tags": [
-      "ev",
-      "teknoloji",
-      "zaman",
-      "otomasyon",
-      "verimlilik"
+      "davranış",
+      "psikoloji",
+      "insan",
+      "çevre",
+      "genetik"
     ],
-    "spoken_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor fakat kanıtları kesin değil Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-    "full_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor fakat kanıtları kesin değil Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır. Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor fakat kanıtları kesin değil. Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor. Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "daily_life",
-    "hook_style": "direct_change",
+    "spoken_text": "Neden bazen aynı ortamda farklı davranırız Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
+    "full_text": "Neden bazen aynı ortamda farklı davranırız Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Neden bazen aynı ortamda farklı davranırız. Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda. Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır. Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "human_behavior",
+    "hook_style": "concrete_question",
     "reference_source": {
-      "id": "79425",
-      "title": "Domestic technology",
-      "url": "https://en.wikipedia.org/wiki/Domestic_technology",
-      "text": "Domestic technology is the incorporation of applied science into the home. There are multiple aspects of domestic technology. On one level, there are home appliances, home automation and other devices commonly used in the home, such as clothes dryers and washing machines. On another level, domestic technology recognizes the use of applied science to construct homes to achieve a particular goal, such as energy efficiency or self-sufficiency. For more information, read about self-sufficient homes. It has been claimed that domestic technology has led to decreases in the time people spend on household work, although the factual basis of this claim is disputed."
+      "id": "563299",
+      "title": "Human behavior",
+      "url": "https://en.wikipedia.org/wiki/Human_behavior",
+      "text": "Human behavior is the potential and expressed capacity (mentally, physically, and socially) of human individuals or groups to respond to internal and external stimuli throughout their life. Behavior is driven by environmental and genetic factors that affect an individual. Behavior is also driven, in part, by thoughts and feelings, which provide insight into individual psyche, revealing such things as attitudes and values. Human behavior is shaped by psychological traits, as personality types vary from person to person, producing different actions and behavior. Human behavior encompasses a vast array of domains that span the entirety of human experience. Social behavior involves interactions between individuals and groups, while cultural behavior reflects the diverse patterns, values, and practices that vary across societies and historical periods. Moral behavior encompasses ethical decision-making and value-based conduct, contrasted with antisocial behavior that violates social norms and legal standards. Cognitive behavior involves mental processes of learning, memory, and decision-making, interconnected with psychological behavior that includes emotional regulation, mental health, and individual differences in personality and temperament. Developmental behavior changes across the human lifespan from infancy through aging, while organizational behavior governs conduct in workplace and institutional settings. Consumer behavior drives economic choices and market interactions, and political behavior shapes civic engagement, voting patterns, and governance participation."
     },
     "raw_groq_package": {
-      "source_id": "79425",
+      "source_id": "563299",
       "scenes": [
         {
-          "text": "Akıllı çamaşır makinesi ne kadar zaman kazandırır?",
-          "visual_query": "washing machine"
+          "text": "Neden bazen aynı ortamda farklı davranırız?",
+          "visual_query": "crowded street"
         },
         {
-          "text": "Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor, fakat kanıtları kesin değil.",
-          "visual_query": "home appliances"
+          "text": "Çevresel etkiler, genetik miras ve öğrenilen deneyimler, davranışlarımızı birlikte belirler günlük yaşamda",
+          "visual_query": "brain scan"
         },
         {
-          "text": "Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor.",
-          "visual_query": "smart home"
+          "text": "Düşünceler ve duygular, bireyin iç dünyasını ve tutumlarını yansıtır",
+          "visual_query": "mirror reflection"
         }
       ],
-      "closing_question": "Siz de zaman kazandınız mı?",
-      "closing_visual_query": "kitchen scene",
+      "closing_question": "Sizce hangisi daha etkili?",
+      "closing_visual_query": "person thinking",
       "cta": "İlginç Gerçekler kanalına abone ol",
-      "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Gerçekler",
-      "description": "Ev teknolojileri, ev işlerine harcanan süreyi azaltıyor. Ancak bu iddianın bilimsel kanıtları kesin değil.",
+      "topic": "psikoloji",
+      "title": "İnsan davranışı nasıl oluşur? Çevresel ve genetik",
+      "description": "İnsan davranışı çevresel etkiler ve genetik miras tarafından şekillenir. Düşünceler ve duygular da bireyin tutumlarını yansıtır.",
       "hashtags": {
-        "primary": "evteknolojisi",
-        "secondary": "zaman"
+        "primary": "davranış",
+        "secondary": "psikoloji"
       },
-      "topic": "evteknolojisi",
       "tags": [
-        "ev",
-        "teknoloji",
-        "zaman",
-        "otomasyon",
-        "verimlilik"
+        "davranış",
+        "psikoloji",
+        "insan",
+        "çevre",
+        "genetik"
       ]
     },
     "generation_mode": "prompt_first_v1"
