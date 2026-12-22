@@ -15,5 +15,22 @@
     "publish_at": "2026-12-22T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "50935681544",
+    "slot": "2100",
+    "niche": "Psikoloji ve insan davranışları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-22T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-22T18:00:00Z",
+    "video_id": "jfVfYtsA50w",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_004712_psikoloji/final.mp4",
+    "topic": "psikoloji",
+    "title": "İnsan davranışı nasıl oluşur? Çevresel ve genetik",
+    "narration": "Neden bazen aynı ortamda farklı davranırız Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-22T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
