@@ -1745,6 +1745,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "50630042061",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261222_003513",
+      "topic": "evteknolojisi",
+      "audience_bucket": "daily_life",
+      "hook_style": "direct_change",
+      "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Gerçekler",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_003513_evteknolojisi/final.mp4",
+      "video_id": "niBgYJ7PaSs",
+      "publish_at": "2026-12-22T16:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "50935681544"
     }
   ]
 }
