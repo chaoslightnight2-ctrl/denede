@@ -1771,6 +1771,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "50935681544",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261222_023913",
+      "topic": "evteknolojisi",
+      "audience_bucket": "daily_life",
+      "hook_style": "concrete_question",
+      "title": "Teknoloji ev işlerini kısalttı mı? Kanıtlar belirsiz",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_023913_evteknolojisi/final.mp4",
+      "video_id": "cPD0ILCHXSA",
+      "publish_at": "2026-12-22T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "50955196176"
     }
   ]
 }
