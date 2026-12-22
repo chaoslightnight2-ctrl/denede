@@ -1,43 +1,19 @@
 [
   {
-    "run_id": "50935681544",
-    "slot": "1900",
+    "run_id": "50955196176",
+    "slot": "2300",
     "niche": "Günlük hayat ve eşyalar",
     "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-22T19:00:00+03:00",
+    "scheduled_publish_at_turkey": "2026-12-22T23:00:00+03:00",
     "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-22T16:00:00Z",
-    "video_id": "niBgYJ7PaSs",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_003513_evteknolojisi/final.mp4",
+    "scheduled_publish_at_utc": "2026-12-22T20:00:00Z",
+    "video_id": "cPD0ILCHXSA",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_023913_evteknolojisi/final.mp4",
     "topic": "evteknolojisi",
-    "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Gerçekler",
-    "narration": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor fakat kanıtları kesin değil Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-22T16:00:00Z",
+    "title": "Teknoloji ev işlerini kısalttı mı? Kanıtlar belirsiz",
+    "narration": "Ev aletleri hayatımızı gerçekten nasıl değiştirdi Domestik teknoloji ev işlerine harcanan süreyi azalttı fakat bu iddia kesin kanıtlarla desteklenmiyor Ayrıca enerji verimliliği ve kendi kendine yeten evler hedefleniyor Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-22T20:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "50935681544",
-    "slot": "2100",
-    "niche": "Psikoloji ve insan davranışları",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-22T21:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-22T18:00:00Z",
-    "video_id": "jfVfYtsA50w",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_004712_psikoloji/final.mp4",
-    "topic": "psikoloji",
-    "title": "İnsan davranışı nasıl oluşur? Çevresel ve genetik",
-    "narration": "Neden bazen aynı ortamda farklı davranırız Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-22T18:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "50935681544",
-    "slot": "2300",
-    "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
