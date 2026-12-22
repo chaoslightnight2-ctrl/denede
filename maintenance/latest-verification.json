@@ -1,19 +1,19 @@
 {
-  "source_run": "50935681544",
-  "verified_at": "2026-12-22T00:51:53.273812+00:00",
+  "source_run": "50955196176",
+  "verified_at": "2026-12-22T02:40:52.356193+00:00",
   "videos": [
     {
       "index": 1,
-      "video_id": "niBgYJ7PaSs",
-      "youtube_url": "https://youtu.be/niBgYJ7PaSs",
-      "title": "Akıllı çamaşır makinesi zaman kazandırır mı? Gerçekler",
-      "narration": "Akıllı çamaşır makinesi ne kadar zaman kazandırır Ev teknolojileri ev işlerine harcanan süreyi azalttığını iddia ediyor fakat kanıtları kesin değil Ayrıca ev otomasyonu enerji verimliliği ve bağımsızlık hedefliyor Siz de zaman kazandınız mı İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-22T16:00:00Z",
+      "video_id": "cPD0ILCHXSA",
+      "youtube_url": "https://youtu.be/cPD0ILCHXSA",
+      "title": "Teknoloji ev işlerini kısalttı mı? Kanıtlar belirsiz",
+      "narration": "Ev aletleri hayatımızı gerçekten nasıl değiştirdi Domestik teknoloji ev işlerine harcanan süreyi azalttı fakat bu iddia kesin kanıtlarla desteklenmiyor Ayrıca enerji verimliliği ve kendi kendine yeten evler hedefleniyor Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-22T20:00:00Z",
       "upload_status": "youtube_processed",
       "youtube_status": {
         "uploadStatus": "processed",
         "privacyStatus": "private",
-        "publishAt": "2026-12-22T16:00:00Z",
+        "publishAt": "2026-12-22T20:00:00Z",
         "license": "youtube",
         "embeddable": true,
         "publicStatsViewable": true,
@@ -23,52 +23,19 @@
       "processing_status": "succeeded",
       "publication_status": "scheduled_wait",
       "media_check": {
-        "duration": 18.5,
+        "duration": 18.533333,
         "width": 1080,
         "height": 1920,
         "audio_codec": "aac"
       },
-      "preview": "maintenance/previews/niBgYJ7PaSs.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "jfVfYtsA50w",
-      "youtube_url": "https://youtu.be/jfVfYtsA50w",
-      "title": "İnsan davranışı nasıl oluşur? Çevresel ve genetik",
-      "narration": "Neden bazen aynı ortamda farklı davranırız Çevresel etkiler genetik miras ve öğrenilen deneyimler davranışlarımızı birlikte belirler günlük yaşamda Düşünceler ve duygular bireyin iç dünyasını ve tutumlarını yansıtır Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-22T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-22T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 18.7,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/jfVfYtsA50w.jpg"
+      "preview": "maintenance/previews/cPD0ILCHXSA.jpg"
     }
   ],
-  "errors": [
-    {
-      "index": 3,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
-    }
-  ],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "errors": [],
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
-  "target_count": 3,
+  "target_count": 1,
   "published_count": 0,
-  "accepted_complete": false
+  "accepted_complete": true
 }
