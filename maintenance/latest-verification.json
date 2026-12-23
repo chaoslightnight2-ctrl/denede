@@ -1,13 +1,17 @@
 {
-  "source_run": "51166514631",
-  "verified_at": "2026-12-22T20:52:01.429952+00:00",
+  "source_run": "51215039275",
+  "verified_at": "2026-12-23T01:19:43.964313+00:00",
   "videos": [],
-  "errors": [],
+  "errors": [
+    {
+      "index": 1,
+      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    }
+  ],
   "accepted_count": 0,
   "processed_count": 0,
   "complete": false,
-  "skipped": "daily_target_already_accepted",
-  "target_count": 0,
-  "daily_existing_count": 3,
-  "accepted_complete": true
+  "target_count": 1,
+  "published_count": 0,
+  "accepted_complete": false
 }
