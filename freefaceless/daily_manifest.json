@@ -12,5 +12,22 @@
     "niche": "Günlük hayat ve eşyalar",
     "ok": false,
     "error": "visual_query 2-6 İngilizce kelime olmalı"
+  },
+  {
+    "run_id": "51361089847",
+    "slot": "2300",
+    "niche": "Psikoloji ve insan davranışları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-23T23:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-23T20:00:00Z",
+    "video_id": "l0YL2hea1-w",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261223_151514_psikoloji/final.mp4",
+    "topic": "psikoloji",
+    "title": "Başkalarının varlığı davranışlarımızı nasıl şekillendirir?",
+    "narration": "Başkalarının bakışı seni gerçekten değiştirir mi Düşüncelerimiz duygularımız ve davranışlarımız gerçek ya da hayali başkalarının varlığıyla sosyal ortamda şekillenir Sosyal psikologlar bireyin düşünce ve duygularını sosyal durumlarla ilişkilendirerek deneysel araştırmalar yapar Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-23T20:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
