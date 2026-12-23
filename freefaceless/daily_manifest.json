@@ -1,19 +1,9 @@
 [
   {
-    "run_id": "50955196176",
-    "slot": "2300",
-    "niche": "Günlük hayat ve eşyalar",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-22T23:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-22T20:00:00Z",
-    "video_id": "cPD0ILCHXSA",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261222_023913_evteknolojisi/final.mp4",
-    "topic": "evteknolojisi",
-    "title": "Teknoloji ev işlerini kısalttı mı? Kanıtlar belirsiz",
-    "narration": "Ev aletleri hayatımızı gerçekten nasıl değiştirdi Domestik teknoloji ev işlerine harcanan süreyi azalttı fakat bu iddia kesin kanıtlarla desteklenmiyor Ayrıca enerji verimliliği ve kendi kendine yeten evler hedefleniyor Siz de denediniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-22T20:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
+    "run_id": "51215039275",
+    "slot": "1900",
+    "niche": "Teknoloji ve icatlar",
+    "ok": false,
+    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
   }
 ]
