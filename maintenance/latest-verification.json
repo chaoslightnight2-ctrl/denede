@@ -1,17 +1,50 @@
 {
-  "source_run": "51215039275",
-  "verified_at": "2026-12-23T01:19:43.964313+00:00",
-  "videos": [],
+  "source_run": "51361089847",
+  "verified_at": "2026-12-23T15:17:38.298363+00:00",
+  "videos": [
+    {
+      "index": 3,
+      "video_id": "l0YL2hea1-w",
+      "youtube_url": "https://youtu.be/l0YL2hea1-w",
+      "title": "Başkalarının varlığı davranışlarımızı nasıl şekillendirir?",
+      "narration": "Başkalarının bakışı seni gerçekten değiştirir mi Düşüncelerimiz duygularımız ve davranışlarımız gerçek ya da hayali başkalarının varlığıyla sosyal ortamda şekillenir Sosyal psikologlar bireyin düşünce ve duygularını sosyal durumlarla ilişkilendirerek deneysel araştırmalar yapar Siz de fark ettiniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-23T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-23T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 21.866667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/l0YL2hea1-w.jpg"
+    }
+  ],
   "errors": [
     {
       "index": 1,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
+    },
+    {
+      "index": 2,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 1,
+  "processed_count": 1,
   "complete": false,
-  "target_count": 1,
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
