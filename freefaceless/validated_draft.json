@@ -1,88 +1,88 @@
 {
-  "focus": "Teknoloji ve icatlar",
+  "focus": "Günlük hayat ve eşyalar",
   "model": "openai/gpt-oss-120b",
-  "saved_at": "2026-12-24T02:11:12.281670+00:00",
+  "saved_at": "2026-12-24T02:19:13.212695+00:00",
   "data": {
-    "source_id": "14539",
-    "title": "İnternet Neden Dünya Çapında Ağ Haline Geldi?",
-    "description": "İnternet, farklı ağları birleştirerek küresel bir iletişim ağı oluşturdu. Bu yapı, TCP/IP protokolü sayesinde mümkün oldu.\n\n#shorts #internet #teknoloji",
-    "topic": "teknoloji",
-    "tags": [
-      "internet",
-      "ağ",
-      "protokol",
-      "veri",
-      "dünya"
-    ],
+    "source_id": "79425",
     "scenes": [
       {
-        "text": "Dünya çapında bilgi nasıl anında ulaşır",
-        "visual_query": "computer screen"
+        "text": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır",
+        "visual_query": "smart device"
       },
       {
-        "text": "İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar",
-        "visual_query": "network diagram"
+        "text": "Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde",
+        "visual_query": "washing machine"
       },
       {
-        "text": "Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı",
-        "visual_query": "smartphone usage"
+        "text": "Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır",
+        "visual_query": "home automation"
       },
       {
-        "text": "Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol",
-        "visual_query": "person talking"
+        "text": "Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol",
+        "visual_query": "home appliances"
       }
     ],
-    "closing_question": "Siz de internete bağlanıyor musunuz?",
-    "closing_visual_query": "person talking",
+    "closing_question": "Siz de gerçekten denediniz mi?",
+    "closing_visual_query": "home appliances",
     "cta": "İlginç Gerçekler kanalına abone ol",
+    "topic": "günlükhayat",
+    "title": "Uygulamalı bilim ev aletlerine nasıl dahil olur?",
+    "description": "Domestic technology, evdeki cihazlara uygulamalı bilimin entegrasyonudur. Bu sayede çamaşır makinesi gibi aletler işleri hızlandırır.\n\n#shorts #evteknolojisi #uygulamalibilim",
     "hashtags": {
-      "primary": "internet",
-      "secondary": "teknoloji"
+      "primary": "evteknolojisi",
+      "secondary": "uygulamalibilim"
     },
-    "spoken_text": "Dünya çapında bilgi nasıl anında ulaşır İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol",
-    "full_text": "Dünya çapında bilgi nasıl anında ulaşır İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol",
-    "tts_text": "Dünya çapında bilgi nasıl anında ulaşır. İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar. Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı. Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol.",
-    "audience_bucket": "technology_science",
-    "hook_style": "concrete_question",
+    "tags": [
+      "ev",
+      "teknoloji",
+      "cihaz",
+      "bilim",
+      "otomasyon"
+    ],
+    "spoken_text": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol",
+    "full_text": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol",
+    "tts_text": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır. Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde. Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır. Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol.",
+    "audience_bucket": "daily_life",
+    "hook_style": "direct_change",
     "reference_source": {
-      "id": "14539",
-      "title": "Internet",
-      "url": "https://en.wikipedia.org/wiki/Internet",
-      "text": "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing. Most traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites. The internet has enabled and accelerated new forms of personal interaction through instant messaging, internet forums, and social networking services. Online shopping has also grown to occupy a significant market across industries, enabling firms to extend brick and mortar presences to serve larger markets. Business-to-business and financial services on the internet affect supply chains across entire industries. The origins of the internet date back to research that enabled the time-sharing of computer resources, the development of packet switching, and the design of computer networks for data communication."
+      "id": "79425",
+      "title": "Domestic technology",
+      "url": "https://en.wikipedia.org/wiki/Domestic_technology",
+      "text": "Domestic technology is the incorporation of applied science into the home. There are multiple aspects of domestic technology. On one level, there are home appliances, home automation and other devices commonly used in the home, such as clothes dryers and washing machines. On another level, domestic technology recognizes the use of applied science to construct homes to achieve a particular goal, such as energy efficiency or self-sufficiency. For more information, read about self-sufficient homes. It has been claimed that domestic technology has led to decreases in the time people spend on household work, although the factual basis of this claim is disputed."
     },
     "raw_groq_package": {
-      "source_id": "14539",
-      "title": "İnternet Neden Dünya Çapında Ağ Haline Geldi?",
-      "description": "İnternet, farklı ağları birleştirerek küresel bir iletişim ağı oluşturdu. Bu yapı, TCP/IP protokolü sayesinde mümkün oldu.",
-      "topic": "teknoloji",
-      "tags": [
-        "internet",
-        "ağ",
-        "protokol",
-        "veri",
-        "dünya"
-      ],
+      "source_id": "79425",
       "scenes": [
         {
-          "text": "Dünya çapında bilgi nasıl anında ulaşır?",
-          "visual_query": "computer screen"
+          "text": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır?",
+          "visual_query": "smart device"
         },
         {
-          "text": "İnternet, TCP/IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar.",
-          "visual_query": "network diagram"
+          "text": "Uygulamalı bilim ev aletlerine dahil edilmiştir, böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde.",
+          "visual_query": "washing machine"
         },
         {
-          "text": "Web, e-posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı.",
-          "visual_query": "smartphone usage"
+          "text": "Ev otomasyonu enerji verimliliği ve öz-yeterlilik hedefler sağlar ev yaşamı kolaylaştırır.",
+          "visual_query": "home automation"
         }
       ],
-      "closing_question": "Siz de internete bağlanıyor musunuz?",
-      "closing_visual_query": "person talking",
+      "closing_question": "Siz de gerçekten denediniz mi?",
+      "closing_visual_query": "home appliances",
       "cta": "İlginç Gerçekler kanalına abone ol",
+      "topic": "günlükhayat",
+      "title": "Uygulamalı bilim ev aletlerine nasıl dahil olur?",
+      "description": "Domestic technology, evdeki cihazlara uygulamalı bilimin entegrasyonudur. Bu sayede çamaşır makinesi gibi aletler işleri hızlandırır.",
       "hashtags": {
-        "primary": "internet",
-        "secondary": "teknoloji"
-      }
+        "primary": "evteknolojisi",
+        "secondary": "uygulamalibilim"
+      },
+      "tags": [
+        "ev",
+        "teknoloji",
+        "cihaz",
+        "bilim",
+        "otomasyon"
+      ]
     },
     "generation_mode": "prompt_first_v1"
   }
