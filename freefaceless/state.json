@@ -1797,6 +1797,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "51361089847",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261224_021114",
+      "topic": "teknoloji",
+      "audience_bucket": "technology_science",
+      "hook_style": "concrete_question",
+      "title": "İnternet Neden Dünya Çapında Ağ Haline Geldi?",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261224_021114_teknoloji/final.mp4",
+      "video_id": "-6YBRPx-s_E",
+      "publish_at": "2026-12-24T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "51480292193"
     }
   ]
 }
