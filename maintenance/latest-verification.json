@@ -1,21 +1,75 @@
 {
-  "source_run": "51432922843",
-  "verified_at": "2026-12-23T21:03:50.336445+00:00",
-  "videos": [],
+  "source_run": "51480292193",
+  "verified_at": "2026-12-24T02:20:36.013828+00:00",
+  "videos": [
+    {
+      "index": 2,
+      "video_id": "-6YBRPx-s_E",
+      "youtube_url": "https://youtu.be/-6YBRPx-s_E",
+      "title": "İnternet Neden Dünya Çapında Ağ Haline Geldi?",
+      "narration": "Dünya çapında bilgi nasıl anında ulaşır İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-24T18:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-24T18:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 21.166667,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/-6YBRPx-s_E.jpg"
+    },
+    {
+      "index": 3,
+      "video_id": "YCdeCTiiN0Q",
+      "youtube_url": "https://youtu.be/YCdeCTiiN0Q",
+      "title": "Uygulamalı bilim ev aletlerine nasıl dahil olur?",
+      "narration": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol",
+      "publish_at": "2026-12-24T20:00:00Z",
+      "upload_status": "youtube_processed",
+      "youtube_status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "publishAt": "2026-12-24T20:00:00Z",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+      },
+      "processing_status": "succeeded",
+      "publication_status": "scheduled_wait",
+      "media_check": {
+        "duration": 21.1,
+        "width": 1080,
+        "height": 1920,
+        "audio_codec": "aac"
+      },
+      "preview": "maintenance/previews/YCdeCTiiN0Q.jpg"
+    }
+  ],
   "errors": [
     {
       "index": 1,
-      "error": "visual_query yalnızca İngilizce arama kelimeleri içermeli"
-    },
-    {
-      "index": 2,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 0,
-  "processed_count": 0,
+  "accepted_count": 2,
+  "processed_count": 2,
   "complete": false,
-  "target_count": 2,
+  "public_listing_error": "HTTPError",
+  "target_count": 3,
   "published_count": 0,
   "accepted_complete": false
 }
