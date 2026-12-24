@@ -54,7 +54,8 @@
     "günlükbilim",
     "algı",
     "günlük hayat ve eşyalar",
-    "su"
+    "su",
+    "günlükhayat"
   ],
   "published": [
     {
@@ -1810,6 +1811,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "51480292193",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261224_021914",
+      "topic": "günlükhayat",
+      "audience_bucket": "daily_life",
+      "hook_style": "direct_change",
+      "title": "Uygulamalı bilim ev aletlerine nasıl dahil olur?",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261224_021914_g-nl-khayat/final.mp4",
+      "video_id": "YCdeCTiiN0Q",
+      "publish_at": "2026-12-24T20:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "51480292193"
     }
   ]
 }
