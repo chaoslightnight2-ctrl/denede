@@ -2,8 +2,8 @@
   "run_id": "51480292193",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
-  "observed_at": 1798077308.7030826,
-  "failed_generation_excerpt": "{\"source_id\":\"9550\",\"scenes\":[{\"text\":\"Elektrik asl\u0131nda neye dayan\u0131r, hi\u00e7 d\u00fc\u015f\u00fcnd\u00fcn m\u00fc ger\u00e7ekten?\",\"visual_query\":\"lab\"}]}",
+  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1798077788.8042567,
+  "failed_generation_excerpt": "",
   "retry_after": null
 }
