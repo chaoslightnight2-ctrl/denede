@@ -5,5 +5,22 @@
     "niche": "Günlük hayatta bilimin açıklamaları",
     "ok": false,
     "error": "visual_query 2-6 İngilizce kelime olmalı"
+  },
+  {
+    "run_id": "51480292193",
+    "slot": "2100",
+    "niche": "Teknoloji ve icatlar",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-24T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-24T18:00:00Z",
+    "video_id": "-6YBRPx-s_E",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261224_021114_teknoloji/final.mp4",
+    "topic": "teknoloji",
+    "title": "İnternet Neden Dünya Çapında Ağ Haline Geldi?",
+    "narration": "Dünya çapında bilgi nasıl anında ulaşır İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-24T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
