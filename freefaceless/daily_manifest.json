@@ -1,43 +1,9 @@
 [
   {
-    "run_id": "51480292193",
+    "run_id": "51608260426",
     "slot": "1900",
     "niche": "Günlük hayatta bilimin açıklamaları",
     "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
-  },
-  {
-    "run_id": "51480292193",
-    "slot": "2100",
-    "niche": "Teknoloji ve icatlar",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-24T21:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-24T18:00:00Z",
-    "video_id": "-6YBRPx-s_E",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261224_021114_teknoloji/final.mp4",
-    "topic": "teknoloji",
-    "title": "İnternet Neden Dünya Çapında Ağ Haline Geldi?",
-    "narration": "Dünya çapında bilgi nasıl anında ulaşır İnternet TCP IP protokolüyle ağları birbirine bağlayarak küresel bir iletişim ağı oluşturur ve veri alışverişi sağlar Web e posta ve akış hizmetleri internetin temel hizmetlerindendir ve video paylaşımı Siz de internete bağlanıyor musunuz İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-24T18:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "51480292193",
-    "slot": "2300",
-    "niche": "Günlük hayat ve eşyalar",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-24T23:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-24T20:00:00Z",
-    "video_id": "YCdeCTiiN0Q",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261224_021914_g-nl-khayat/final.mp4",
-    "topic": "günlükhayat",
-    "title": "Uygulamalı bilim ev aletlerine nasıl dahil olur?",
-    "narration": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-24T20:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
+    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
   }
 ]
