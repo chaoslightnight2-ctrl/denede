@@ -22,5 +22,22 @@
     "publish_at": "2026-12-24T18:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "51480292193",
+    "slot": "2300",
+    "niche": "Günlük hayat ve eşyalar",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-24T23:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-24T20:00:00Z",
+    "video_id": "YCdeCTiiN0Q",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261224_021914_g-nl-khayat/final.mp4",
+    "topic": "günlükhayat",
+    "title": "Uygulamalı bilim ev aletlerine nasıl dahil olur?",
+    "narration": "Evdeki akıllı cihazlar günlük gerçek nasıl tam çalışır Uygulamalı bilim ev aletlerine dahil edilmiştir böylece çamaşır makinesi gibi cihazlar günlük işleri hızlandırır evde Ev otomasyonu enerji verimliliği ve öz yeterlilik hedefler sağlar ev yaşamı kolaylaştırır Siz de gerçekten denediniz mi İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-24T20:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
