@@ -1,9 +1,19 @@
 [
   {
-    "run_id": "51801818691",
+    "run_id": "51844006520",
     "slot": "1900",
     "niche": "Psikoloji ve insan davranışları",
-    "ok": false,
-    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-26T19:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-26T16:00:00Z",
+    "video_id": "90Y0bJG0tNk",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261225_203913_davran/final.mp4",
+    "topic": "davranış",
+    "title": "İnsan Davranışı Neden Genetik ve Çevreyle Şekillenir?",
+    "narration": "Genetik mi çevre mi davranışını belirler İnsan davranışı genetik miras ve çevresel etkilerin birleşimiyle oluşur beyin yapısını ve öğrenme süreçlerini etkiler Davranış sosyal etkileşimler kişilik ve kültürel faktörlerle de çeşitlenir Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-26T16:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
