@@ -1,9 +1,9 @@
 {
-  "run_id": "51663033767",
+  "run_id": "51699123240",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1798145468.488566,
-  "failed_generation_excerpt": "max completion tokens reached before generating a valid document",
+  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
+  "observed_at": 1798161068.3247595,
+  "failed_generation_excerpt": "",
   "retry_after": null
 }
