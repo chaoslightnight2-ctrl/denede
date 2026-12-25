@@ -1837,6 +1837,18 @@
       "upload_status": "api_insert_confirmed",
       "run_id": "51844006520",
       "processing_status": "readback_scope_unavailable"
+    },
+    {
+      "ts": "20261225_204312",
+      "topic": "günlük bilim",
+      "audience_bucket": "daily_life",
+      "hook_style": "concrete_question",
+      "title": "Elektrik nedir? Yüklü maddelerin hareketiyle oluşur",
+      "path": "/home/runner/work/denede/denede/freefaceless/output/20261225_204312_g-nl-k-bilim/final.mp4",
+      "video_id": "DzhRaA6b0Ic",
+      "publish_at": "2026-12-26T18:00:00Z",
+      "upload_status": "api_insert_confirmed",
+      "run_id": "51844006520"
     }
   ]
 }
