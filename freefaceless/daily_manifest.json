@@ -15,5 +15,22 @@
     "publish_at": "2026-12-26T16:00:00Z",
     "upload_status": "api_insert_confirmed",
     "processing_status": "readback_scope_unavailable"
+  },
+  {
+    "run_id": "51844006520",
+    "slot": "2100",
+    "niche": "Günlük hayatta bilimin açıklamaları",
+    "ok": true,
+    "scheduled_publish_at_turkey": "2026-12-26T21:00:00+03:00",
+    "private_recovery": false,
+    "scheduled_publish_at_utc": "2026-12-26T18:00:00Z",
+    "video_id": "DzhRaA6b0Ic",
+    "path": "/home/runner/work/denede/denede/freefaceless/output/20261225_204312_g-nl-k-bilim/final.mp4",
+    "topic": "günlük bilim",
+    "title": "Elektrik nedir? Yüklü maddelerin hareketiyle oluşur",
+    "narration": "Elektrik evimizdeki ışıkları gerçekten nasıl besler Elektrik yüklü maddelerin varlığı ve hareketiyle ortaya çıkan doğal bir fiziksel olgudur Elektrik aynı zamanda manyetik alanlarla da etkileşir ve elektromanyetizmanın bir parçasıdır Elektrik hakkında ne düşünüyorsun İlginç Gerçekler kanalına abone ol",
+    "publish_at": "2026-12-26T18:00:00Z",
+    "upload_status": "api_insert_confirmed",
+    "processing_status": "readback_scope_unavailable"
   }
 ]
