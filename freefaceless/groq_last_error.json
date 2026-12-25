@@ -1,9 +1,9 @@
 {
-  "run_id": "51801818691",
+  "run_id": "51844006520",
   "http_status": 400,
   "code": "json_validate_failed",
-  "message": "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.",
-  "observed_at": 1798210508.4108787,
-  "failed_generation_excerpt": "",
+  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'tags'",
+  "observed_at": 1798230908.5661902,
+  "failed_generation_excerpt": "{\"source_id\":\"563299\",\"scenes\":[{\"text\":\"Neden baz\u0131 insanlar ayn\u0131 ortamda farkl\u0131 davran\u0131r?\",\"visual_query\":\"eye\"},{\"text\":\"\u00c7\u00fcnk\u00fc insan davran\u0131\u015f\u0131 \u00e7evresel ve genetik fakt\u00f6rlerin etkisiyle \u015fekillenir; bu iki fakt\u00f6r, tepkileri ve se\u00e7imleri belirler.\",\"visual_query\":\"mind\"},{\"text\":\"D\u00fc\u015f\u00fcnce ve duygular da tutum ve de\u011ferleri ortaya koyar ve davran\u0131\u015flar\u0131 y\u00f6nlendirir.\",\"visual_query\":\"hand\"}],\"closing_question\":\"Siz de ayn\u0131 hissediyor musunuz?\",\"closing_visual_query\":\"room\",\"cta\":\"\u0130lgin\u00e7 Ger\u00e7ekler kanal\u0131na abone ol\",\"topic\":\"davran\u0131\u015f\",\"title\":\"\u0130nsan Davran\u0131\u015f\u0131 Neden \u00c7evresel ve Genetik?\",\"description\":\"\u0130nsan davran\u0131\u015f\u0131 iki temel fakt\u00f6rle y\u00f6nlendirilir: \u00e7evresel ve genetik. Bu fakt\u00f6rler, d\u00fc\u015f\u00fcnce ve duygularla da \u015fekillenir.\",\"hashtags\":{\"primary\":\"davran\u0131\u015f\",\"secondary\":\"psikoloji\"}}",
   "retry_after": null
 }
