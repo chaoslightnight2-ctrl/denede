@@ -1,65 +1,65 @@
 {
   "run_id": "51844006520",
   "attempt": 1,
-  "stage": "prepared_without_editor",
+  "stage": "received_unvalidated",
   "raw_groq_package": {
-    "source_id": "563299",
+    "source_id": "9550",
     "scenes": [
       {
-        "text": "Genetik mi, çevre mi davranışını belirler?",
-        "visual_query": "brain scan"
+        "text": "Elektrik, evimizdeki ışıkları gerçekten nasıl besler?",
+        "visual_query": "home lighting"
       },
       {
-        "text": "İnsan davranışı, genetik miras ve çevresel etkilerin birleşimiyle oluşur beyin yapısını ve öğrenme süreçlerini etkiler.",
-        "visual_query": "dna helix"
+        "text": "Elektrik, yüklü maddelerin varlığı ve hareketiyle ortaya çıkan doğal bir fiziksel olgudur.",
+        "visual_query": "electric current"
       },
       {
-        "text": "Davranış, sosyal etkileşimler, kişilik ve kültürel faktörlerle de çeşitlenir.",
-        "visual_query": "group meeting"
+        "text": "Elektrik aynı zamanda manyetik alanlarla da etkileşir ve elektromanyetizmanın bir parçasıdır.",
+        "visual_query": "magnetic field"
       }
     ],
-    "closing_question": "Sizce hangisi daha etkili?",
-    "closing_visual_query": "thought bubble",
+    "closing_question": "Elektrik hakkında ne düşünüyorsun?",
+    "closing_visual_query": "question mark",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "davranış",
-    "title": "İnsan Davranışı Neden Genetik ve Çevreyle Şekillenir?",
-    "description": "İnsan davranışı genetik miras ve çevresel etkilerin bir araya gelmesiyle oluşur. Bu etkileşim düşünce, duygu ve hareketlerimizi yönlendirir.",
+    "topic": "günlük bilim",
+    "title": "Elektrik nedir? Yüklü maddelerin hareketiyle oluşur",
+    "description": "Elektrik, yüklü maddelerin varlığı ve hareketiyle ortaya çıkar. Bu fiziksel olgu günlük yaşamımızda ışık ve ısı gibi enerji biçimlerinde kullanılır.",
     "hashtags": {
-      "primary": "davranış",
-      "secondary": "psikoloji"
+      "primary": "elektrik",
+      "secondary": "bilim"
     },
     "tags": [
-      "genetik",
-      "çevre",
-      "insan davranışı",
-      "psikoloji",
-      "biliş"
+      "elektrik",
+      "fizik",
+      "enerji",
+      "günlük yaşam",
+      "bilim"
     ]
   },
   "reference_sources": [
     {
-      "id": "1164",
-      "title": "Artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
-      "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals. Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), content generation (e.g., text, images, audio, and videos), and cybercrime. The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human. Artificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters."
+      "id": "32587",
+      "title": "Veganism",
+      "url": "https://en.wikipedia.org/wiki/Veganism",
+      "text": "Veganism is the practice of abstaining from the use of animal products and the consumption of animal source foods, and an associated philosophy that rejects the commodity status of animals. A person who practices veganism is known as a vegan; the word is also used to describe foods and materials that are compatible with veganism. Ethical veganism excludes all forms of animal use, whether in agriculture for labour or food (e.g., meat, fish and other animal seafood, eggs, honey, and dairy products such as milk or cheese), in clothing and fashion (e.g., leather, wool, fur, and some cosmetics), in entertainment (e.g., rodeos, bullfighting, zoos, circuses, dolphinariums and horse racing), in services (e.g., mounted police, working animals, K9s and animal testing), and in medicine (e.g., bile bear farms, wildlife trade). People who follow a vegan diet for the benefits to the environment, their health, or for religion are regularly also described as vegans. Although individuals have been renouncing the consumption of products of animal origin since ancient times, the term \"veganism\" itself was coined in 1944 by Donald and Dorothy Watson. The aim was to differentiate it from vegetarianism, which rejects the consumption of meat but accepts the consumption of other products of animal origin, such as milk, honey, dairy products, and eggs. Interest in veganism increased significantly in the 2010s."
     },
     {
-      "id": "25140",
-      "title": "Perception",
-      "url": "https://en.wikipedia.org/wiki/Perception",
-      "text": "Perception (from Latin perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves. Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception. Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception. Sensory neuroscience studies the neural mechanisms underlying perception. Perceptual systems can also be studied computationally, in terms of the information they process."
+      "id": "26903",
+      "title": "Solar System",
+      "url": "https://en.wikipedia.org/wiki/Solar_System",
+      "text": "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The Solar System is an isolated single-star planetary system (not part of a larger star system) within the Milky Way Galaxy. The system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, creating the Sun and a protoplanetary disk from which the orbiting bodies assembled. Since 1961 the Solar System has been explored by interplanetary spaceflight, reaching the Outer Solar System by 1973 and exiting the heliosphere by 2012. The Sun accounts for 99.86% of the Solar System's total mass. Inside the Sun's core, hydrogen is fused into helium, releasing energy that is emitted through the Sun's photosphere. This creates the heliosphere and a decreasing temperature gradient across the Solar System. The next most massive objects of the system are the eight planets, which by definition dominate the orbits they occupy. Closest to the Sun in order of increasing distance are the terrestrial planets – Mercury, Venus, Earth and Mars. These four planets are part of the inner Solar System. Earth and Mars are the only planets that orbit within the Sun's habitable zone, in which sunlight can keep surface water liquid under atmospheric pressure. Beyond the frost line at about five astronomical units (AU), are the planets of the outer Solar System: two gas giants (Jupiter and Saturn) and two ice giants (Uranus and Neptune). Jupiter and Saturn possess nearly 90% of the non-stellar mass of the Solar System."
     },
     {
-      "id": "68753",
-      "title": "Attention",
-      "url": "https://en.wikipedia.org/wiki/Attention",
-      "text": "Attention is the concentration of awareness directed at some task or phenomenon while mostly excluding others. In cognitive psychology, attention is often described as the allocation of limited cognitive processing resources to a subset of information, thoughts, or tasks. In neuropsychology, attention is understood as a set of mechanisms by which sensory cues and internal goals modulate neuronal tuning and orient behavioral and cognitive processes. Attention is not a unitary phenomenon but an umbrella term for multiple related processes, including selective attention (prioritizing some stimuli over others), sustained attention (maintaining focus), divided attention (sharing resources across tasks), and orienting (shifting focus in space or time). These processes are supported by distributed neural networks in frontal, parietal, and subcortical regions and are closely linked to working memory, executive functions, and consciousness. Patterns of attention also vary across cultures, especially in how individuals attend to context versus focal objects and how children are guided to manage attention in everyday activities."
+      "id": "9550",
+      "title": "Electricity",
+      "url": "https://en.wikipedia.org/wiki/Electricity",
+      "text": "Electricity is physical phenomena associated with the presence and motion of electrically charged matter. Electricity is related to magnetism, both being part of the phenomenon of electromagnetism, as described by Maxwell's equations. Some common phenomena related to electricity include lightning, static electricity, electric heating, and electric discharges. The presence of either a positive or negative electric charge produces an electric field. The motion of electric charge carriers is an electric current and produces a magnetic field. In most applications the force acting on an electrically charged particle follows Coulomb's law. Electric potential is the work done to move an electric charge from one position to another within an electric field, typically measured in volts. Electricity is central in many modern technologies, serving in electric power where electric current is used to energise equipment, and in electronics dealing with electrical circuits involving active components such as vacuum tubes, transistors, diodes and integrated circuits, and associated passive interconnection technologies. The study of electrical phenomena dates back to antiquity, with theoretical understanding progressing slowly until the 17th and 18th centuries. The development of the theory of electromagnetism in the 19th century marked significant progress, leading to electricity's industrial and residential application by electrical engineers by the century's end. This rapid expansion in electrical technology was the driving force behind the Second Industrial Revolution, with electricity's versatility transforming industry and society."
     },
     {
-      "id": "563299",
-      "title": "Human behavior",
-      "url": "https://en.wikipedia.org/wiki/Human_behavior",
-      "text": "Human behavior is the potential and expressed capacity (mentally, physically, and socially) of human individuals or groups to respond to internal and external stimuli throughout their life. Behavior is driven by environmental and genetic factors that affect an individual. Behavior is also driven, in part, by thoughts and feelings, which provide insight into individual psyche, revealing such things as attitudes and values. Human behavior is shaped by psychological traits, as personality types vary from person to person, producing different actions and behavior. Human behavior encompasses a vast array of domains that span the entirety of human experience. Social behavior involves interactions between individuals and groups, while cultural behavior reflects the diverse patterns, values, and practices that vary across societies and historical periods. Moral behavior encompasses ethical decision-making and value-based conduct, contrasted with antisocial behavior that violates social norms and legal standards. Cognitive behavior involves mental processes of learning, memory, and decision-making, interconnected with psychological behavior that includes emotional regulation, mental health, and individual differences in personality and temperament. Developmental behavior changes across the human lifespan from infancy through aging, while organizational behavior governs conduct in workplace and institutional settings. Consumer behavior drives economic choices and market interactions, and political behavior shapes civic engagement, voting patterns, and governance participation."
+      "id": "33306",
+      "title": "Water",
+      "url": "https://en.wikipedia.org/wiki/Water",
+      "text": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes strong intermolecular hydrogen bonding which is a large contributor to its physical and chemical properties. It is vital for all known forms of life, despite not providing food energy or being an organic micronutrient. Due to its presence in all organisms, its chemical stability, its worldwide abundance, and its strong polarity relative to its small molecular size, water is often referred to as the \"universal solvent\". Because Earth's surface temperature and pressure is relatively close to water's triple point, water exists on Earth as a solid, a liquid, and a gas. It forms precipitation in the form of rain and aerosols in the form of fog. Clouds consist of suspended droplets of water and ice, its solid state. When finely divided, crystalline ice may precipitate in the form of snow. The gaseous state of water is steam or water vapor. Water covers about 71% of the Earth's surface, with seas and oceans making up most of the water volume (about 96.5%). Small portions of water occur as groundwater (1.7%), in the glaciers and the ice caps of Antarctica and Greenland (1.7%), and in the air as vapor, clouds (consisting of ice and liquid water suspended in air), and precipitation (0.001%)."
     }
   ],
   "error": null
