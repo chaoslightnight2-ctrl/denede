@@ -1,74 +1,17 @@
 {
-  "source_run": "51844006520",
-  "verified_at": "2026-12-25T20:55:49.420577+00:00",
-  "videos": [
-    {
-      "index": 1,
-      "video_id": "90Y0bJG0tNk",
-      "youtube_url": "https://youtu.be/90Y0bJG0tNk",
-      "title": "İnsan Davranışı Neden Genetik ve Çevreyle Şekillenir?",
-      "narration": "Genetik mi çevre mi davranışını belirler İnsan davranışı genetik miras ve çevresel etkilerin birleşimiyle oluşur beyin yapısını ve öğrenme süreçlerini etkiler Davranış sosyal etkileşimler kişilik ve kültürel faktörlerle de çeşitlenir Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-26T16:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-26T16:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 19.9,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/90Y0bJG0tNk.jpg"
-    },
-    {
-      "index": 2,
-      "video_id": "DzhRaA6b0Ic",
-      "youtube_url": "https://youtu.be/DzhRaA6b0Ic",
-      "title": "Elektrik nedir? Yüklü maddelerin hareketiyle oluşur",
-      "narration": "Elektrik evimizdeki ışıkları gerçekten nasıl besler Elektrik yüklü maddelerin varlığı ve hareketiyle ortaya çıkan doğal bir fiziksel olgudur Elektrik aynı zamanda manyetik alanlarla da etkileşir ve elektromanyetizmanın bir parçasıdır Elektrik hakkında ne düşünüyorsun İlginç Gerçekler kanalına abone ol",
-      "publish_at": "2026-12-26T18:00:00Z",
-      "upload_status": "youtube_processed",
-      "youtube_status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "private",
-        "publishAt": "2026-12-26T18:00:00Z",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false,
-        "selfDeclaredMadeForKids": false
-      },
-      "processing_status": "succeeded",
-      "publication_status": "scheduled_wait",
-      "media_check": {
-        "duration": 21.2,
-        "width": 1080,
-        "height": 1920,
-        "audio_codec": "aac"
-      },
-      "preview": "maintenance/previews/DzhRaA6b0Ic.jpg"
-    }
-  ],
+  "source_run": "51874165314",
+  "verified_at": "2026-12-26T01:00:01.853700+00:00",
+  "videos": [],
   "errors": [
     {
-      "index": 3,
-      "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+      "index": 1,
+      "error": "visual_query 2-6 İngilizce kelime olmalı"
     }
   ],
-  "accepted_count": 2,
-  "processed_count": 2,
+  "accepted_count": 0,
+  "processed_count": 0,
   "complete": false,
-  "target_count": 3,
+  "target_count": 1,
   "published_count": 0,
   "accepted_complete": false
 }
