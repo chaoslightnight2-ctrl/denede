@@ -1,11 +1,11 @@
 {
-  "source_run": "51874165314",
-  "verified_at": "2026-12-26T01:00:01.853700+00:00",
+  "source_run": "51958945775",
+  "verified_at": "2026-12-26T14:20:07.961645+00:00",
   "videos": [],
   "errors": [
     {
       "index": 1,
-      "error": "visual_query 2-6 İngilizce kelime olmalı"
+      "error": "No described asset matches scene 3: silicon wafer"
     }
   ],
   "accepted_count": 0,
