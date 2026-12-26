@@ -1,9 +1,9 @@
 {
-  "run_id": "51958945775",
-  "http_status": 400,
-  "code": "json_validate_failed",
-  "message": "max completion tokens reached before generating a valid document: the output was truncated to fit max_completion_tokens and is missing required content. Increase max_completion_tokens. See 'failed_generation' for the truncated output. Error: jsonschema: '' does not validate with /required: missing properties: 'closing_question', 'closing_visual_query', 'cta', 'topic', 'title', 'description', 'hashtags', 'tags'",
-  "observed_at": 1798294508.5944514,
-  "failed_generation_excerpt": "{\"source_id\":\"79425\",\"scenes\":[{\"text\":\"Ev i\u015fleri hi\u00e7 bu kadar h\u0131zl\u0131 m\u0131?\",\"visual_query\":\"kic\"},{\"text\":\"Domestik teknoloji, ev i\u015flerine harcanan s\u00fcreyi azaltt\u0131\u011f\u0131n\u0131 iddia ediyor, ancak bu iddian\u0131n kan\u0131tlar\u0131 tart\u0131\u015fmal\u0131.\",\"visual_query\":\"app\"},{\"text\":\"Bu teknoloji, \u00e7ama\u015f\u0131r kurutma ve bula\u015f\u0131k makineleri gibi aletleri kapsar.\",\"visual_query\":\"mic\"}]}",
+  "run_id": "51996632372",
+  "http_status": 401,
+  "code": "invalid_api_key",
+  "message": "Invalid API Key",
+  "observed_at": 1798313225.1488664,
+  "failed_generation_excerpt": "",
   "retry_after": null
 }
