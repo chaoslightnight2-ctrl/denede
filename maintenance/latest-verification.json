@@ -1,11 +1,11 @@
 {
-  "source_run": "51958945775",
-  "verified_at": "2026-12-26T14:20:07.961645+00:00",
+  "source_run": "51996632372",
+  "verified_at": "2026-12-26T19:27:43.256541+00:00",
   "videos": [],
   "errors": [
     {
       "index": 1,
-      "error": "No described asset matches scene 3: silicon wafer"
+      "error": "401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions"
     }
   ],
   "accepted_count": 0,
