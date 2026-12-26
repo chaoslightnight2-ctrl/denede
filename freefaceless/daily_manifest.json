@@ -1,9 +1,9 @@
 [
   {
-    "run_id": "51958945775",
+    "run_id": "51996632372",
     "slot": "2300",
     "niche": "Günlük hayat ve eşyalar",
     "ok": false,
-    "error": "No described asset matches scene 3: silicon wafer"
+    "error": "401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions"
   }
 ]
