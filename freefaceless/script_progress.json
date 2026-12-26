@@ -1,40 +1,40 @@
 {
-  "run_id": "51874165314",
+  "run_id": "51958945775",
   "attempt": 1,
   "stage": "received_unvalidated",
   "raw_groq_package": {
-    "source_id": "79425",
+    "source_id": "27709",
     "scenes": [
       {
-        "text": "Çamaşır makinesi ne kadar zaman kazandırır?",
-        "visual_query": "wash"
+        "text": "Akıllı telefonların kalbinde gizli bir element?",
+        "visual_query": "smartphone interior"
       },
       {
-        "text": "Kaynak, ev aletlerinin iş süresini azalttığını iddia ettiğini, ancak bunun kanıtının tartışmalı olduğunu söylüyor.",
-        "visual_query": "time"
+        "text": "Cevap: Silikon, yani silisyum, çoğu elektronik devrenin temel yarı iletkenidir ve evimizde yaygındır.",
+        "visual_query": "circuit board"
       },
       {
-        "text": "Kendi kendine yeten evler, enerji verimliliği için ev teknolojisinin bir örneğidir.",
-        "visual_query": "home"
+        "text": "Silisyumdan sonra, gallium arsenide lazer diyot ve güneş hücresinde kullanılır.",
+        "visual_query": "laser diode"
       }
     ],
-    "closing_question": "Siz de denediniz mi?",
-    "closing_visual_query": "home",
+    "closing_question": "Siz hangi cihazda silisyumu görüyorsunuz?",
+    "closing_visual_query": "silicon wafer",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "title": "Ev Aletleri Zaman Kazandırır mı? Tartışmalı Gerçek!",
-    "description": "Ev teknolojileri, ev işlerine harcanan zamanı azaltma iddiası taşıyor. Ancak bu iddia bilimsel olarak tartışmalı.",
+    "topic": "günlük hayat ve eşyalar",
+    "title": "Akıllı telefonların kalbinde hangi element? Silisyum!",
+    "description": "Silisyum, çoğu elektronik devrenin temel yarı iletkenidir. Akıllı telefonlar ve bilgisayarlar bu element sayesinde çalışır.",
     "hashtags": {
-      "primary": "evteknolojisi",
-      "secondary": "günlükhayat"
+      "primary": "yarıiletken",
+      "secondary": "teknoloji"
     },
     "tags": [
-      "çamaşırmakinesi",
-      "evotomasyonu",
-      "enerjiverimliliği",
-      "kendiyeten",
-      "evişzamanı"
-    ],
-    "topic": "evteknolojisi"
+      "silisyum",
+      "yarıiletken",
+      "elektronik",
+      "akıllı telefon",
+      "devre"
+    ]
   },
   "reference_sources": [
     {
