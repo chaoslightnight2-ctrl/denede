@@ -1,65 +1,65 @@
 {
-  "run_id": "51844006520",
+  "run_id": "51874165314",
   "attempt": 1,
-  "stage": "prepared_without_editor",
+  "stage": "received_unvalidated",
   "raw_groq_package": {
-    "source_id": "9550",
+    "source_id": "79425",
     "scenes": [
       {
-        "text": "Elektrik, evimizdeki ışıkları gerçekten nasıl besler?",
-        "visual_query": "home lighting"
+        "text": "Çamaşır makinesi ne kadar zaman kazandırır?",
+        "visual_query": "wash"
       },
       {
-        "text": "Elektrik, yüklü maddelerin varlığı ve hareketiyle ortaya çıkan doğal bir fiziksel olgudur.",
-        "visual_query": "electric current"
+        "text": "Kaynak, ev aletlerinin iş süresini azalttığını iddia ettiğini, ancak bunun kanıtının tartışmalı olduğunu söylüyor.",
+        "visual_query": "time"
       },
       {
-        "text": "Elektrik aynı zamanda manyetik alanlarla da etkileşir ve elektromanyetizmanın bir parçasıdır.",
-        "visual_query": "magnetic field"
+        "text": "Kendi kendine yeten evler, enerji verimliliği için ev teknolojisinin bir örneğidir.",
+        "visual_query": "home"
       }
     ],
-    "closing_question": "Elektrik hakkında ne düşünüyorsun?",
-    "closing_visual_query": "question mark",
+    "closing_question": "Siz de denediniz mi?",
+    "closing_visual_query": "home",
     "cta": "İlginç Gerçekler kanalına abone ol",
-    "topic": "günlük bilim",
-    "title": "Elektrik nedir? Yüklü maddelerin hareketiyle oluşur",
-    "description": "Elektrik, yüklü maddelerin varlığı ve hareketiyle ortaya çıkar. Bu fiziksel olgu günlük yaşamımızda ışık ve ısı gibi enerji biçimlerinde kullanılır.",
+    "title": "Ev Aletleri Zaman Kazandırır mı? Tartışmalı Gerçek!",
+    "description": "Ev teknolojileri, ev işlerine harcanan zamanı azaltma iddiası taşıyor. Ancak bu iddia bilimsel olarak tartışmalı.",
     "hashtags": {
-      "primary": "elektrik",
-      "secondary": "bilim"
+      "primary": "evteknolojisi",
+      "secondary": "günlükhayat"
     },
     "tags": [
-      "elektrik",
-      "fizik",
-      "enerji",
-      "günlük yaşam",
-      "bilim"
-    ]
+      "çamaşırmakinesi",
+      "evotomasyonu",
+      "enerjiverimliliği",
+      "kendiyeten",
+      "evişzamanı"
+    ],
+    "topic": "evteknolojisi"
   },
   "reference_sources": [
     {
-      "id": "32587",
-      "title": "Veganism",
-      "url": "https://en.wikipedia.org/wiki/Veganism",
-      "text": "Veganism is the practice of abstaining from the use of animal products and the consumption of animal source foods, and an associated philosophy that rejects the commodity status of animals. A person who practices veganism is known as a vegan; the word is also used to describe foods and materials that are compatible with veganism. Ethical veganism excludes all forms of animal use, whether in agriculture for labour or food (e.g., meat, fish and other animal seafood, eggs, honey, and dairy products such as milk or cheese), in clothing and fashion (e.g., leather, wool, fur, and some cosmetics), in entertainment (e.g., rodeos, bullfighting, zoos, circuses, dolphinariums and horse racing), in services (e.g., mounted police, working animals, K9s and animal testing), and in medicine (e.g., bile bear farms, wildlife trade). People who follow a vegan diet for the benefits to the environment, their health, or for religion are regularly also described as vegans. Although individuals have been renouncing the consumption of products of animal origin since ancient times, the term \"veganism\" itself was coined in 1944 by Donald and Dorothy Watson. The aim was to differentiate it from vegetarianism, which rejects the consumption of meat but accepts the consumption of other products of animal origin, such as milk, honey, dairy products, and eggs. Interest in veganism increased significantly in the 2010s."
+      "id": "79425",
+      "title": "Domestic technology",
+      "url": "https://en.wikipedia.org/wiki/Domestic_technology",
+      "text": "Domestic technology is the incorporation of applied science into the home. There are multiple aspects of domestic technology. On one level, there are home appliances, home automation and other devices commonly used in the home, such as clothes dryers and washing machines. On another level, domestic technology recognizes the use of applied science to construct homes to achieve a particular goal, such as energy efficiency or self-sufficiency. For more information, read about self-sufficient homes. It has been claimed that domestic technology has led to decreases in the time people spend on household work, although the factual basis of this claim is disputed."
     },
     {
-      "id": "26903",
-      "title": "Solar System",
-      "url": "https://en.wikipedia.org/wiki/Solar_System",
-      "text": "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The Solar System is an isolated single-star planetary system (not part of a larger star system) within the Milky Way Galaxy. The system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, creating the Sun and a protoplanetary disk from which the orbiting bodies assembled. Since 1961 the Solar System has been explored by interplanetary spaceflight, reaching the Outer Solar System by 1973 and exiting the heliosphere by 2012. The Sun accounts for 99.86% of the Solar System's total mass. Inside the Sun's core, hydrogen is fused into helium, releasing energy that is emitted through the Sun's photosphere. This creates the heliosphere and a decreasing temperature gradient across the Solar System. The next most massive objects of the system are the eight planets, which by definition dominate the orbits they occupy. Closest to the Sun in order of increasing distance are the terrestrial planets – Mercury, Venus, Earth and Mars. These four planets are part of the inner Solar System. Earth and Mars are the only planets that orbit within the Sun's habitable zone, in which sunlight can keep surface water liquid under atmospheric pressure. Beyond the frost line at about five astronomical units (AU), are the planets of the outer Solar System: two gas giants (Jupiter and Saturn) and two ice giants (Uranus and Neptune). Jupiter and Saturn possess nearly 90% of the non-stellar mass of the Solar System."
+      "id": "252137",
+      "title": "Food science",
+      "url": "https://en.wikipedia.org/wiki/Food_science",
+      "text": "Food science (or bromatology) is the study of food and its chemical properties. Its scope overlaps with agricultural science and nutritional science and extends to the scientific aspects of food safety and food processing, informing the development of food technology. Food science is an interdisciplinary field that integrates concepts from chemistry, physics, physiology, microbiology, and biochemistry. It evolved from early preservation practices such as salting to an organized research-driven field central to modern food production. The field includes several subdisciplines such as food chemistry, food technology, and molecular gastronomy, which examine the composition and processes used to produce and preserve food. Food scientists develop new products, design processing methods to produce these foods, select packaging materials, conduct shelf life and sensory evaluation studies of products using survey panels or potential consumers, and perform microbiological and chemical testing. They may study more fundamental phenomena that are directly linked to the production of food products and its properties."
     },
     {
-      "id": "9550",
-      "title": "Electricity",
-      "url": "https://en.wikipedia.org/wiki/Electricity",
-      "text": "Electricity is physical phenomena associated with the presence and motion of electrically charged matter. Electricity is related to magnetism, both being part of the phenomenon of electromagnetism, as described by Maxwell's equations. Some common phenomena related to electricity include lightning, static electricity, electric heating, and electric discharges. The presence of either a positive or negative electric charge produces an electric field. The motion of electric charge carriers is an electric current and produces a magnetic field. In most applications the force acting on an electrically charged particle follows Coulomb's law. Electric potential is the work done to move an electric charge from one position to another within an electric field, typically measured in volts. Electricity is central in many modern technologies, serving in electric power where electric current is used to energise equipment, and in electronics dealing with electrical circuits involving active components such as vacuum tubes, transistors, diodes and integrated circuits, and associated passive interconnection technologies. The study of electrical phenomena dates back to antiquity, with theoretical understanding progressing slowly until the 17th and 18th centuries. The development of the theory of electromagnetism in the 19th century marked significant progress, leading to electricity's industrial and residential application by electrical engineers by the century's end. This rapid expansion in electrical technology was the driving force behind the Second Industrial Revolution, with electricity's versatility transforming industry and society."
+      "id": "27709",
+      "title": "Semiconductor",
+      "url": "https://en.wikipedia.org/wiki/Semiconductor",
+      "text": "A semiconductor is a material with electrical conductivity between that of a conductor and an insulator. Its conductivity can be modified by adding impurities (\"doping\") to its crystal structure. When two regions with different doping levels are present in the same crystal, they form a semiconductor junction. The term \"semiconductors\" is sometimes used to refer to semiconductor devices such as microchips and computer processors, which work using the physical properties of semiconductors. The behavior of charge carriers, which include electrons, ions, and electron holes, at these junctions is the basis of diodes, transistors, and most modern electronics. Some examples of semiconductors are silicon, germanium, gallium arsenide, and elements near the so-called \"metalloid staircase\" on the periodic table. After silicon, gallium arsenide is the second-most common semiconductor and is used in laser diodes, solar cells, microwave-frequency integrated circuits, and others. Silicon is a critical element for fabricating most electronic circuits. Semiconductor devices can display a range of different useful properties, such as passing current more easily in one direction than the other, showing variable resistance, and having sensitivity to light or heat. Because the electrical properties of a semiconductor material can be modified by doping and by the application of electrical fields or light, devices made from semiconductors can be used for amplification, switching, and energy conversion."
     },
     {
-      "id": "33306",
-      "title": "Water",
-      "url": "https://en.wikipedia.org/wiki/Water",
-      "text": "Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance. It is the main constituent of Earth's streams, lakes, and oceans. Water is also the fluid of all known living organisms, in which it acts as a solvent. Water, being a polar molecule, undergoes strong intermolecular hydrogen bonding which is a large contributor to its physical and chemical properties. It is vital for all known forms of life, despite not providing food energy or being an organic micronutrient. Due to its presence in all organisms, its chemical stability, its worldwide abundance, and its strong polarity relative to its small molecular size, water is often referred to as the \"universal solvent\". Because Earth's surface temperature and pressure is relatively close to water's triple point, water exists on Earth as a solid, a liquid, and a gas. It forms precipitation in the form of rain and aerosols in the form of fog. Clouds consist of suspended droplets of water and ice, its solid state. When finely divided, crystalline ice may precipitate in the form of snow. The gaseous state of water is steam or water vapor. Water covers about 71% of the Earth's surface, with seas and oceans making up most of the water volume (about 96.5%). Small portions of water occur as groundwater (1.7%), in the glaciers and the ice caps of Antarctica and Greenland (1.7%), and in the air as vapor, clouds (consisting of ice and liquid water suspended in air), and precipitation (0.001%)."
+      "id": "23416874",
+      "title": "Sense",
+      "url": "https://en.wikipedia.org/wiki/Sense",
+      "text": "A sense is a biological system used by an organism for sensation, the process of gathering information about the surroundings through the detection of stimuli. During sensation, sense organs collect various stimuli (such as a sound or smell) for transduction, meaning transformation into a form that can be understood by the brain. Sensation and perception are fundamental to nearly every aspect of an organism's cognition, behavior and thought. Although, in some cultures, five human senses were traditionally identified as such (namely sight, smell, touch, taste, and hearing), many more are now recognized. Senses used by non-human organisms are even greater in variety and number. In organisms, a sensory organ consists of a group of interrelated sensory cells that respond to a specific type of physical stimulus. Via cranial and spinal nerves (nerves of the central and peripheral nervous systems that relay sensory information to and from the brain and body), the different types of sensory receptor cells (such as mechanoreceptors, photoreceptors, chemoreceptors, thermoreceptors) in sensory organs transduct sensory information from these organs towards the central nervous system, finally arriving at the sensory cortices in the brain, where sensory signals are processed and interpreted (perceived). Sensory systems, or senses, are often divided into external (exteroception) and internal (interoception) sensory systems. Human external senses are based on the sensory organs of the eyes, ears, skin, nose, and mouth. Internal sensation detects stimuli from internal organs and tissues."
     }
   ],
   "error": null
