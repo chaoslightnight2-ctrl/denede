@@ -1,9 +1,9 @@
 [
   {
-    "run_id": "51874165314",
+    "run_id": "51958945775",
     "slot": "2300",
     "niche": "Günlük hayat ve eşyalar",
     "ok": false,
-    "error": "visual_query 2-6 İngilizce kelime olmalı"
+    "error": "No described asset matches scene 3: silicon wafer"
   }
 ]
