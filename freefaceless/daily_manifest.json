@@ -1,43 +1,9 @@
 [
   {
-    "run_id": "51844006520",
-    "slot": "1900",
-    "niche": "Psikoloji ve insan davranışları",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-26T19:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-26T16:00:00Z",
-    "video_id": "90Y0bJG0tNk",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261225_203913_davran/final.mp4",
-    "topic": "davranış",
-    "title": "İnsan Davranışı Neden Genetik ve Çevreyle Şekillenir?",
-    "narration": "Genetik mi çevre mi davranışını belirler İnsan davranışı genetik miras ve çevresel etkilerin birleşimiyle oluşur beyin yapısını ve öğrenme süreçlerini etkiler Davranış sosyal etkileşimler kişilik ve kültürel faktörlerle de çeşitlenir Sizce hangisi daha etkili İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-26T16:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "51844006520",
-    "slot": "2100",
-    "niche": "Günlük hayatta bilimin açıklamaları",
-    "ok": true,
-    "scheduled_publish_at_turkey": "2026-12-26T21:00:00+03:00",
-    "private_recovery": false,
-    "scheduled_publish_at_utc": "2026-12-26T18:00:00Z",
-    "video_id": "DzhRaA6b0Ic",
-    "path": "/home/runner/work/denede/denede/freefaceless/output/20261225_204312_g-nl-k-bilim/final.mp4",
-    "topic": "günlük bilim",
-    "title": "Elektrik nedir? Yüklü maddelerin hareketiyle oluşur",
-    "narration": "Elektrik evimizdeki ışıkları gerçekten nasıl besler Elektrik yüklü maddelerin varlığı ve hareketiyle ortaya çıkan doğal bir fiziksel olgudur Elektrik aynı zamanda manyetik alanlarla da etkileşir ve elektromanyetizmanın bir parçasıdır Elektrik hakkında ne düşünüyorsun İlginç Gerçekler kanalına abone ol",
-    "publish_at": "2026-12-26T18:00:00Z",
-    "upload_status": "api_insert_confirmed",
-    "processing_status": "readback_scope_unavailable"
-  },
-  {
-    "run_id": "51844006520",
+    "run_id": "51874165314",
     "slot": "2300",
-    "niche": "Teknoloji ve icatlar",
+    "niche": "Günlük hayat ve eşyalar",
     "ok": false,
-    "error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+    "error": "visual_query 2-6 İngilizce kelime olmalı"
   }
 ]
